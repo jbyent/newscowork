@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+reports/
+logs/
+.DS_Store
+.claude/
+_tmp_*.py
+*.log
+reports*.json
+logs*.log

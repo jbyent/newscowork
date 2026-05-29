@@ -1,0 +1,85 @@
+# config/policy.yaml — Claude가 매 실행마다 읽고 적용하는 추천 정책
+# 키워드는 여기에 포함하지 않음 (Routine prompt에서 직접 전달)
+
+filter:
+  # 시간 윈도우 기본값 (Routine prompt에서 --hours로 덮어쓸 수 있음)
+  time_window_hours_default: 24
+
+  # 단신 제외 기준 (본문 길이) — fetch_status가 ok인 경우에만 적용
+  # scrape_failed / blocked 기사는 제목+RSS요약으로 중요도 판단 허용
+  min_body_length: 300
+
+  # 우선 선정 매체 (출처 신뢰도 가중 — 동일 조건이면 이 목록 매체 우선)
+  priority_domains:
+    # 글로벌 주요 매체
+    - reuters.com
+    - ft.com
+    - cnbc.com
+    - techcrunch.com
+    - finance.yahoo.com
+    - scmp.com
+    - nikkei.com
+    - chinadaily.com.cn
+    # EV·자동차 전문 매체
+    - cnevpost.com
+    - electrek.co
+    - electrive.com
+    - insideevs.com
+    - autonews.com
+    - carnewschina.com
+    - autonews.gasgoo.com
+    - yicaiglobal.com
+    - just-auto.com
+    - automotiveworld.com
+    - cbtnews.com
+    # 보도자료 배포 서비스
+    - globenewswire.com
+    - businesswire.com
+    - prnewswire.com
+    # 한국 주요 매체
+    - biz.chosun.com
+    - theguru.co.kr
+    - g-enews.com
+    - thelec.kr
+
+  # 블로그·커뮤니티 등 사전 제외 도메인 (fetch.py에서 1차 필터)
+  exclude_domains:
+    - blog.naver.com
+    - m.blog.naver.com
+    - post.naver.com
+    - cafe.naver.com
+    - tistory.com
+    - brunch.co.kr
+
+selection:
+  max_candidates: 30          # 키워드당 후보 상한
+  recommended_count: 30       # 최종 추천 건수
+  diversity: true             # 같은 사건 중복 회피 (제목 유사도 dedup)
+
+# 5가지 추천 기준 — Claude가 본문을 읽고 종합 판단
+recommendation_criteria:
+  exclude:
+    - B2C 홍보성 보도자료 — 개인 소비자 대상 광고·구매 유도·이벤트 홍보, 시민 대상 복지·생활 정책 안내. B2B 성격(투자자 대상 실적·전략, 기업 대상 정책·규제, 산업 정보 제공)은 제외하지 않음
+    - 동일 사건 중복 보도 — 제목 유사도 높은 그룹에서 가장 신뢰 매체·본문 충실 1건만 채택
+    - 단신 — 본문 300자 미만 (사실상 제목 + 한두 줄)
+    - 블로그·커뮤니티 — fetch.py 단계에서 이미 사전 제외 (예외 없음)
+
+  prefer:
+    - 산업 동향·전망 — 키워드 산업의 시장 분석, 통계, 다수 기업 비교, 트렌드
+    - 특정 브랜드 사실 보도 — 투자·실적·인사·사업 변경·M&A 등 사실 기반
+    - 신제품 발표 (객관 정보 포함) — 사양, 시장 영향, 경쟁 비교 등이 충실한 발표
+    # 단순 "출시했다" 통보는 홍보성으로 분류하여 제외
+
+# 추천 시 가중치 적용 우선순위 (위에서 아래로)
+ranking:
+  - 신선도 (최신 우선)
+  - 출처 신뢰도 (메이저 종합지·경제지 가중)
+  - 본문 충실도 (분석·데이터·인용 포함)
+  - 키워드 적합도 (제목·본문 핵심 위치)
+
+output:
+  report_dir: reports
+  log_dir: logs
+  # run_id = YYYY-MM-DD-HHMM (KST 24시간 형식, 예: 2026-05-08-0700)
+  # 같은 날 여러 라우틴 실행 시 파일 충돌 방지를 위해 시각까지 포함
+  filename_pattern: "{run_id}.html"   # selection: {run_id}.selection.json, log: {run_id}.log
