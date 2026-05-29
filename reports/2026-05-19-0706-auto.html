@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-19</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-19 · 07:06 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>전기차, 자율주행, 자동차, electric vehicle, autonomous driving, automotive, 电动车, 自动驾驶, 新能源汽车, 電気自動車, 自動運転, EV</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 148건 / 후보 81건 / 추천 15건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>현대차·기아, 인도 최고 공과대학 7곳과 전기차 핵심기술 공동 개발 - 서울경제</h3>
+      <div class="news-meta">
+        <span class="source">서울경제</span>
+        <span>·</span>
+        <span>2026-05-18 14:34</span>
+<span>·</span><span>www.sedaily.com</span>      </div>
+      <a class="news-link" href="https://www.sedaily.com/article/20045366" target="_blank" rel="noopener">https://www.sedaily.com/article/20045366</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차·기아가 IIT 델리 등 인도 최고 공과대학 7곳과 전기차 핵심기술 공동 연구 협약 체결 (5/15)</li><li>배터리·전동화 역량 강화 목적, 현지 39개 대학 연구원 참여 예정</li><li>인도 시장 맞춤형 EV 기술 개발 가속화 및 현지 대학 협력 공식화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">기업간 협력·계약 사실 보도 | 신뢰 매체(sedaily.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>日 자동차 7개사 실적 명암… 토요타 등 4개사 감익·스즈키 역대 최고 &#39;2위 등극’ - 글로벌이코노믹</h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-18 09:29</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/article/Global-Biz/2026/05/202605180915553838e7e8286d56_1" target="_blank" rel="noopener">https://www.g-enews.com/article/Global-Biz/2026/05/202605180915553838e7e8286d56_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>2026년 3월기 결산: 토요타·마즈다·혼다·닛산 등 4개사 영업이익 감소, 혼다·닛산 적자</li><li>미국 관세 인상 여파가 직격탄, 스즈키만 인도 호조로 역대 최고 실적·일본 내 2위 부상</li><li>미 관세·중동 불안 등 불확실성 속 EV 전환 비용 대응 능력이 관건으로 부상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">실적·재무 사실 보도 | 산업 동향·시장 통계 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>부산 터널 차량 화재가 남긴 질문…글로벌 기업의 한국 시장 책임과 ESG...</h3>
+      <div class="news-meta">
+        <span class="source">세계일보</span>
+        <span>·</span>
+        <span>2026-05-18 14:59</span>
+<span>·</span><span>www.segye.com</span>      </div>
+      <a class="news-link" href="https://www.segye.com/newsView/20260518511690?OutUrl=naver" target="_blank" rel="noopener">https://www.segye.com/newsView/20260518511690?OutUrl=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>메르세데스-벤츠 CEO 칼레니우스, 한국 방문 중 삼성SDI와 차세대 EV 플랫폼용 하이니켈 배터리 공급 계약 체결</li><li>LG그룹과 배터리·디스플레이 협력 관계도 재확인, 한국산 핵심 부품 의존 지속</li><li>부산 터널 화재 이후 글로벌 완성차 기업의 한국 시장 ESG 책임·대응 방식 주목</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">기업간 협력·계약 사실 보도 | 신뢰 매체(segye.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>&#39;전기차&#39; 공포에 비명 터졌는데…파격 전망에 한국도 웃는다 - 한국경제</h3>
+      <div class="news-meta">
+        <span class="source">한국경제</span>
+        <span>·</span>
+        <span>2026-05-18 08:00</span>
+<span>·</span><span>www.hankyung.com</span>      </div>
+      <a class="news-link" href="https://www.hankyung.com/article/2026051718371" target="_blank" rel="noopener">https://www.hankyung.com/article/2026051718371</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>글로벌 EV·AI 수요 증가로 배터리 소재 가격이 반등 조짐, 리튬·코발트 등 주요 광물 회복세</li><li>한국 배터리 소재 업체들이 &#39;전기차 공포&#39; 이후 실적 회복 가시화 전망</li><li>IEA·시장조사기관, 2026년 하반기부터 글로벌 EV 판매 가속화 예측 제시</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함 | 신뢰 매체(hankyung.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>&#39;슈퍼카 성지&#39;였는데…한국인들, 갑자기 지갑 닫은 이유는 - 한국경제</h3>
+      <div class="news-meta">
+        <span class="source">한국경제</span>
+        <span>·</span>
+        <span>2026-05-18 06:00</span>
+<span>·</span><span>www.hankyung.com</span>      </div>
+      <a class="news-link" href="https://www.hankyung.com/article/2026051719351" target="_blank" rel="noopener">https://www.hankyung.com/article/2026051719351</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>2026년 1~4월 한국 슈퍼카 판매 급감: 람보르기니 -37%, 페라리도 두 자릿수 하락</li><li>원·달러 환율 급등과 고물가로 초고가 수입차 소비 심리 위축, 수입차 전체 판매도 약세</li><li>업계, 하반기 신모델 출시 및 할부 조건 완화로 반등 기대하나 단기 회복 불투명</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함 | 신뢰 매체(hankyung.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>Absurdly Fast EV Chargers Are Coming To America, But Cars Aren&#39;t Ready - InsideEVs</h3>
+      <div class="news-meta">
+        <span class="source">InsideEVs</span>
+        <span>·</span>
+        <span>2026-05-17 21:20</span>
+<span>·</span><span>insideevs.com</span>      </div>
+      <a class="news-link" href="https://insideevs.com/news/796063/megawatt-ev-chargers-america-alpitronic-abb-kempower/" target="_blank" rel="noopener">https://insideevs.com/news/796063/megawatt-ev-chargers-america-alpitronic-abb-kempower/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Next-generation EV chargers capable of 500–1,000 kW are being deployed in the US, far exceeding most EVs&#39; 200–350 kW acceptance limits</li><li>Automakers lag behind charger technology; most 2026 vehicles are not certified for ultra-fast speeds</li><li>Industry calls for standardization of charging protocols as infrastructure investment accelerates</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함 | 신뢰 매체(insideevs.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>Robotaxis coming to London pose a threat to traditional cabbies who memorize 25,000 streets to earn licenses - CBS News</h3>
+      <div class="news-meta">
+        <span class="source">CBS News</span>
+        <span>·</span>
+        <span>2026-05-18 08:17</span>
+<span>·</span><span>www.cbsnews.com</span>      </div>
+      <a class="news-link" href="https://www.cbsnews.com/news/london-black-cab-robotaxi-ai-60-minutes/" target="_blank" rel="noopener">https://www.cbsnews.com/news/london-black-cab-robotaxi-ai-60-minutes/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Wayve robotaxis have begun operating in London, threatening the iconic black cab trade whose drivers memorize 25,000 streets</li><li>UK autonomous vehicle regulation allows commercial robotaxi deployments; Wayve backed by SoftBank and Microsoft</li><li>London cabbies warn of economic displacement, calling for regulatory oversight as AV services expand</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">기술 개발 사실 보도 | 자율주행 상용화 동향</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>Can electric trucks win over Australia’s fossil fuel diehards? Or is diesel here for the long haul? - The Guardian</h3>
+      <div class="news-meta">
+        <span class="source">The Guardian</span>
+        <span>·</span>
+        <span>2026-05-18 00:05</span>
+<span>·</span><span>www.theguardian.com</span>      </div>
+      <a class="news-link" href="https://www.theguardian.com/environment/2026/may/18/can-electric-trucks-win-over-australias-fossil-fuel-die-hards-or-is-diesel-here-for-the-long-haul" target="_blank" rel="noopener">https://www.theguardian.com/environment/2026/may/18/can-electric-trucks-win-over-australias-fossil-fuel-die-hards-or-is-diesel-here-for-the-long-haul</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Chinese EV maker Windrose&#39;s all-electric prime mover outperformed diesel rivals in Australian trials</li><li>Australian fleet operators show growing interest in electric trucks despite diesel-dominant culture; total cost of ownership favors EVs</li><li>Government incentives and falling battery costs are driving commercial EV adoption even in fossil-fuel-heavy markets</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>O’Reilly Automotive (ORLY) Q1 Revenue Rises 10% to $4.56B on Strong Comp Sales - Insider Monkey</h3>
+      <div class="news-meta">
+        <span class="source">Insider Monkey</span>
+        <span>·</span>
+        <span>2026-05-18 13:17</span>
+<span>·</span><span>www.insidermonkey.com</span>      </div>
+      <a class="news-link" href="https://www.insidermonkey.com/blog/oreilly-automotive-orly-q1-revenue-rises-10-to-4-56b-on-strong-comp-sales-1763882/" target="_blank" rel="noopener">https://www.insidermonkey.com/blog/oreilly-automotive-orly-q1-revenue-rises-10-to-4-56b-on-strong-comp-sales-1763882/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>O&#39;Reilly Automotive Q1 2026 revenue rose 10% YoY to $4.56B, with comparable-store sales up 3.6%</li><li>Aftermarket auto parts demand remains resilient as consumers delay new vehicle purchases amid high prices</li><li>Strong DIY and professional installer demand; company reaffirms full-year guidance</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">실적·재무 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>ニデックが中国合弁解消へ EV駆動装置、永守氏の「拡大路線」転換 - 日本経済新聞</h3>
+      <div class="news-meta">
+        <span class="source">日本経済新聞</span>
+        <span>·</span>
+        <span>2026-05-18 11:00</span>
+<span>·</span><span>www.nikkei.com</span>      </div>
+      <a class="news-link" href="https://www.nikkei.com/article/DGXZQOUF148AT0U6A510C2000000/" target="_blank" rel="noopener">https://www.nikkei.com/article/DGXZQOUF148AT0U6A510C2000000/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>ニデックがEV向けeアクスル（駆動装置）事業で中国合弁を解消へ、永守重信氏の「拡大路線」を転換</li><li>中国市場での価格競争激化とEV需要鈍化が背景、収益改善を優先する方針に切り替え</li><li>会計不正問題を抱える中での戦略見直し、中国以外のEVサプライチェーン再編も加速か</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">M&amp;A·기업결합 사실 보도 | 신뢰 매체(nikkei.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>小糸製作所、乗用車向けLiDARの開発凍結 自動運転市場が鈍化 - 日本経済新聞</h3>
+      <div class="news-meta">
+        <span class="source">日本経済新聞</span>
+        <span>·</span>
+        <span>2026-05-18 12:17</span>
+<span>·</span><span>www.nikkei.com</span>      </div>
+      <a class="news-link" href="https://www.nikkei.com/article/DGXZQOUC1817X0Y6A510C2000000/" target="_blank" rel="noopener">https://www.nikkei.com/article/DGXZQOUC1817X0Y6A510C2000000/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>小糸製作所が乗用車向けLiDARセンサーの開発を凍結、自動運転市場の成長鈍化が理由</li><li>商用車・トラック向けは継続するが、個人向けADASへの先行投資を抑制する方針に転換</li><li>LiDAR各社の需要見通し下方修正が続く中、日本サプライヤーにも選択と集中の圧力</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">기술 개발 사실 보도 | 신뢰 매체(nikkei.com)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>中国の自動運転EVトラック「DeepWay」、プレIPOで累計3.1億ドル調達 異例の国際資本が集結 - Yahoo!ニュース</h3>
+      <div class="news-meta">
+        <span class="source">自動運転ラボ / Yahoo!ニュース</span>
+        <span>·</span>
+        <span>2026-05-18 12:07</span>
+<span>·</span><span>news.yahoo.co.jp</span>      </div>
+      <a class="news-link" href="https://news.yahoo.co.jp/articles/21564b07b06dfa443f911e2112ac416b402cc48d" target="_blank" rel="noopener">https://news.yahoo.co.jp/articles/21564b07b06dfa443f911e2112ac416b402cc48d</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>中国の自動運転EVトラックメーカー「DeepWay（深向科技）」がプレIPOで追加資金調達、累計3.1億ドル超</li><li>アラブ首長国連邦などの国際資本も参画する異例の資本構成、量産段階の隊列走行車両を保有</li><li>中国発の自動運転商用車がグローバル市場を視野に資金調達を加速、IPO準備に本格着手</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">투자·자금조달 사실 보도 | IPO·자금조달 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>4月车市继续承压：新能源汽车与出口成车企突围关键 - 新浪财经</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-17 23:54</span>
+<span>·</span><span>finance.sina.com.cn</span>      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/wm/2026-05-17/doc-inhyfsuy4392466.shtml" target="_blank" rel="noopener">https://finance.sina.com.cn/wm/2026-05-17/doc-inhyfsuy4392466.shtml</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>中汽协数据：4月全国汽车产销量分别为257.5万辆和252.6万辆，同比承压</li><li>新能源汽车和出口成车企突围关键，NEV渗透率持续走高，出口维持高位</li><li>行业竞争加剧背景下，车企差异化布局新能源和海外市场成为主要应对策略</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>加拿大经销商等不及了：中国车会让人大开眼界 - 新浪新闻_手机新浪网</h3>
+      <div class="news-meta">
+        <span class="source">新浪新闻</span>
+        <span>·</span>
+        <span>2026-05-18 10:32</span>
+<span>·</span><span>news.sina.com.cn</span>      </div>
+      <a class="news-link" href="https://news.sina.com.cn/zx/2026-05-18/doc-inhyevrp3624698.shtml" target="_blank" rel="noopener">https://news.sina.com.cn/zx/2026-05-18/doc-inhyevrp3624698.shtml</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>随加拿大逐步向中国电动汽车开放市场，加拿大经销商迫不及待等待中国车型引进</li><li>中国EV价格竞争力强、科技配置丰富，预计将对北美本地品牌形成显著冲击</li><li>贸易政策转变背景下，中国车企加快布局北美市场，经销商反应积极</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>“分化”格局显现 新能源车企蓄力向上_热点 - 湖南红网</h3>
+      <div class="news-meta">
+        <span class="source">湖南红网</span>
+        <span>·</span>
+        <span>2026-05-18 10:35</span>
+<span>·</span><span>economy.rednet.cn</span>      </div>
+      <a class="news-link" href="https://economy.rednet.cn/content/646049/52/15923334.html" target="_blank" rel="noopener">https://economy.rednet.cn/content/646049/52/15923334.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>财报季收官：统计13家整车上市公司中，10家营收同比增长（占比77%）</li><li>造车新势力零跑、小鹏、蔚来营收涨幅最高，但盈利承压与规模扩张并存格局明显</li><li>各车企在技术、渠道、品牌等维度加大投入，新能源行业竞争进入规模与利润双重分化阶段</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·시장 통계 포함</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://mainichi.jp/articles/20260517/k00/00m/040/070000c" target="_blank" rel="noopener">野ざらし100台超 公金投入の万博EVバスに厳しい追及の目 - 毎日新聞</a> — 毎日新聞
+<span class="note">(万博EV버스 190대 방치 문제, 공금 낭비 논란)</span>      </li>
+      <li>
+        <a href="https://www.autocar.jp/post/1243064" target="_blank" rel="noopener">フォルクスワーゲン新型EV版『ゴルフ』 2020年代末まで投入せず 現行ラインナップで「十分」とCEO明かす - AUTOCAR JAPAN</a> — AUTOCAR JAPAN
+<span class="note">(VW, EV 골프 2020년대말까지 출시 연기)</span>      </li>
+      <li>
+        <a href="https://www.thedrive.com/news/ai-governed-ev-charging-could-extend-battery-life-nearly-23" target="_blank" rel="noopener">AI-Governed EV Charging Could Extend Battery Life Nearly 23% - The Drive</a> — The Drive
+<span class="note">(AI 기반 EV 충전 관리로 배터리 수명 23% 연장 연구)</span>      </li>
+      <li>
+        <a href="https://thedriven.io/2026/05/18/toyota-offers-another-big-discount-on-bz4x-after-slashing-prices-by-10000-last-year/" target="_blank" rel="noopener">Toyota offers another big discount on bZ4X after slashing prices by $10,000 last year - The Driven</a> — The Driven
+<span class="note">(토요타 bZ4X, 호주서 1만달러 추가 할인)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>16</strong>건 스크랩 실패</div>
+      <div><strong>1</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 148건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>본문 &lt; 300자 (단신): 33건</li><li>B2C 홍보·시민 정책: 12건</li><li>스크랩 실패 + 본문 없음: 16건</li><li>중복 제거 (동일 사건): 6건</li><li>예상CG·투기성 기사 제외: 2건</li><li>최종 후보 81건 → 15건 선별</li>    </ul>
+    <p>→ 후보 81건 중 15건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-19
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-12</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-12 · 08:03 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>로봇산업, 휴머노이드</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 96건 / 후보 13건 / 추천 5건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>삼성, &#39;로봇 전쟁&#39; 선전포고… NASA·혼다 출신 영입하고 연봉 5억 쏜다</h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-12 03:30</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/view.php?ud=202605112004361302bd56fbc3c_1" target="_blank" rel="noopener">https://www.g-enews.com/view.php?ud=202605112004361302bd56fbc3c_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성전자 DX부문 &#39;미래로봇TF&#39; 긴급 충원 — NASA·혼다 출신 로봇 엔지니어 영입에 연봉 5억원 이상 제시</li><li>비밀 프로젝트 &#39;Shallow-π&#39; 최초 공개 — 반도체·스마트폰에 이어 &#39;피지컬 AI&#39;를 삼성의 세 번째 성장 동력으로 육성</li><li>잠재적 파업 위기 속에서도 핵심 로봇 부품 내재화 추진, 제조용→홈·리테일 로봇으로 사업 확장 계획</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 삼성전자의 휴머노이드 로봇 전략 인사·조직 동향과 비공개 프로젝트 첫 공개. 본문 충실도 높음.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>구글 vs 메타 vs 오픈AI…글로벌 로봇, 숨가쁜 OS 경쟁</h3>
+      <div class="news-meta">
+        <span class="source">네이트</span>
+        <span>·</span>
+        <span>2026-05-11 17:59</span>
+<span>·</span><span>m.news.nate.com</span>      </div>
+      <a class="news-link" href="https://m.news.nate.com/view/20260511n28123?mid=m05&amp;list=recent&amp;cpcd=" target="_blank" rel="noopener">https://m.news.nate.com/view/20260511n28123?mid=m05&amp;list=recent&amp;cpcd=</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>보스턴다이내믹스·구글 딥마인드 협업 등 로봇 하드웨어·AI 빅테크 합종연횡 가속화</li><li>&#39;소프트웨어 정의 로봇(SDR)&#39; 개념 부상 — 스마트폰 OS처럼 로봇 OS 생태계 선점이 승부처</li><li>구글·메타·오픈AI·피규어AI·보스턴다이내믹스 등이 로봇 AI 운영체계 주도권 경쟁 본격화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 다수 글로벌 기업 비교 분석, 로봇 OS 경쟁 트렌드를 심층 조명. 본문 3564자로 충실.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>삼성·현대차·LG, 피지컬 AI 기업 &#39;컨피그인텔리전스&#39; 투자</h3>
+      <div class="news-meta">
+        <span class="source">더트래커</span>
+        <span>·</span>
+        <span>2026-05-12 07:14</span>
+<span>·</span><span>thetracker.co.kr</span>      </div>
+      <a class="news-link" href="https://thetracker.co.kr/View.aspx?No=4073998" target="_blank" rel="noopener">https://thetracker.co.kr/View.aspx?No=4073998</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성벤처투자 주도로 현대차 ZER01NE·LG테크놀로지벤처스·GS퓨처스·SK텔레콤 등 참여, 약 400억원 시드 펀딩 완료</li><li>컨피그인텔리전스는 로봇 행동 데이터 직접 수집·학습으로 범용 로봇 지능 모델 개발 — 베트남 하노이 로봇 데이터센터 운영</li><li>국내 대기업 CVC 5곳 이상 동시 참여 — 한국 피지컬 AI 스타트업 생태계 조성 본격 신호탄</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 삼성·현대차·LG 등 복수 대기업 투자 참여로 높은 뉴스 가치. M&amp;A·투자 분야 사실 기반 보도.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>중국 휴머노이드 로봇, 일반 소비자 시장 열렸다</h3>
+      <div class="news-meta">
+        <span class="source">로봇신문</span>
+        <span>·</span>
+        <span>2026-05-11 11:46</span>
+<span>·</span><span>www.irobotnews.com</span>      </div>
+      <a class="news-link" href="https://www.irobotnews.com/news/articleView.html?idxno=46297" target="_blank" rel="noopener">https://www.irobotnews.com/news/articleView.html?idxno=46297</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>유니트리 양팔 휴머노이드 &#39;R1&#39; 저가 모델 2만6900위안(약 574만원)에 출시 — 한때 수십만 위안이던 가격이 1만 위안대까지 하락</li><li>베이징 왕푸징 오프라인 직영점 개장일 대규모 인파 몰리며 즉시 구매 사례 발생</li><li>중국 글로벌 타임즈, &#39;올해 가격 인하 물결로 소비자 시장 진입 현실화&#39; 공식 보도</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 중국 휴머노이드 가격 파괴 및 소비자 시장 개화. 구체적 가격 데이터·현장 사례 포함, 글로벌 파급력 큰 트렌드.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>달 탐사도 AI 전쟁…中, 휴머노이드 로봇으로 달 남극 &#39;정복&#39; 나선다</h3>
+      <div class="news-meta">
+        <span class="source">디지털투데이</span>
+        <span>·</span>
+        <span>2026-05-11 16:40</span>
+<span>·</span><span>www.digitaltoday.co.kr</span>      </div>
+      <a class="news-link" href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=664581" target="_blank" rel="noopener">https://www.digitaltoday.co.kr/news/articleView.html?idxno=664581</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>홍콩과기대, 2029년 중국 달 탐사 &#39;창어 8호&#39;에 투입될 100kg급 AI 로버 개발 — 사람형 상체와 4족 하체 구조</li><li>중국의 &#39;로봇 굴기&#39;가 지상 제조·물류를 넘어 달 남극 탐사로 확장 — 미·중 기술 패권 경쟁 우주까지 확산</li><li>휴머노이드 로봇의 전략적 응용 범위가 산업현장을 넘어 극한 환경으로 확대되는 글로벌 흐름 상징</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 로봇 산업의 새로운 응용 영역(우주 탐사)을 다루며 미·중 경쟁 맥락에서 독창적 시각 제공. 본문 2860자.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.irobotnews.com/news/articleView.html?idxno=46293" target="_blank" rel="noopener">유비테크 연구용 휴머노이드 &#39;Walker DEX&#39; 출시 큰 의미</a> — 로봇신문
+<span class="note">(Walker DEX 연구 플랫폼 상세 분석, 본문 충실)</span>      </li>
+      <li>
+        <a href="https://v.daum.net/v/20260512060847616" target="_blank" rel="noopener">현대글로비스, 휴머노이드 투입 현실화…재평가 기대</a> — 다음뉴스
+<span class="note">(KB증권 리포트 — 보스턴다이내믹스 지분 11.3% 보유)</span>      </li>
+      <li>
+        <a href="https://www.cctoday.co.kr/news/articleView.html?idxno=2229935" target="_blank" rel="noopener">카이로스, K-휴머노이드 시대를 여는 공통 플랫폼</a> — 충청투데이
+<span class="note">(한국기계연구원 휴머노이드 KAIROS 심층 기고)</span>      </li>
+      <li>
+        <a href="https://www.newspim.com/news/view/20260512000038" target="_blank" rel="noopener">中 체화지능 기업 Vbot, 1083억 투자유치 성공</a> — 뉴스핌
+<span class="note">(중국 Vbot 프리A 5억 위안 완료)</span>      </li>
+      <li>
+        <a href="https://www.irobotnews.com/news/articleView.html?idxno=46302" target="_blank" rel="noopener">제논, 시니어케어 휴머노이드 &#39;젠피&#39; 피지컬 AI 시연 성료</a> — 로봇신문
+<span class="note">(KB금융그룹과 협업, AI 엑스포 코리아 2026 시연)</span>      </li>
+      <li>
+        <a href="https://www.eroun.net/news/articleView.html?idxno=80323" target="_blank" rel="noopener">포항, AI로봇 도시 대전환 본격화…포항AI로봇기업협의회 가동</a> — 이로운넷
+<span class="note">(포항시 로봇 특화단지 유치 추진)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>2</strong>건 스크랩 실패</div>
+      <div><strong>0</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 96건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>본문 &lt; 300자 (단신): 약 18건 제외</li><li>동일 사건 중복 제거: ETF 수익률 기사 6건→1건, 포항 로봇협의회 기사 7건→1건, 케이엔알 슈퍼휴머노이드 3건→1건, CBC뉴스 스크랩 불량 2건 제외</li><li>홍보성/PR 성격 기사: 4건 제외</li><li>키워드 적합도 부족(선거·금융·문화 기사): 10건 이상 제외</li><li>최종 선별: 5건 (국내 2건, 중국 2건, 글로벌 1건)</li>    </ul>
+    <p>→ 후보 13건 중 5건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-12
+  </footer>
+
+</div>
+</body>
+</html>

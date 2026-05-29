@@ -1,0 +1,444 @@
+{
+  "date": "2026-05-19",
+  "time": "12:53 KST",
+  "field": "auto",
+  "keywords": ["전기차", "자율주행", "자동차", "electric vehicle", "autonomous driving", "automotive", "电动车", "自动驾驶", "新能源汽车", "電気自動車", "自動運転", "EV"],
+  "hours": 24,
+  "total": 1019,
+  "candidates": 160,
+  "articles": [
+    {
+      "title": "카카오모빌리티, HD현대사이트솔루션과 함께 물류 현장에 피지컬 AI 도입",
+      "source_name": "조선비즈",
+      "domain": "biz.chosun.com",
+      "url": "https://biz.chosun.com/it-science/ict/2026/05/19/7LMFIUES4BAO5ITWPXUZRZV5RQ/",
+      "published_at": "2026-05-19 11:31",
+      "lang": "ko",
+      "summary": [
+        "카카오모빌리티·HD현대사이트솔루션, 피지컬 AI 기반 무인 물류 플랫폼 공동 개발 협약 체결",
+        "무인 지게차 시작으로 AGV·AMR 등 이기종 무인 이동체를 단일 플랫폼에서 통합 관리하는 체계 구축",
+        "자율주행·물류·모빌리티 기술 융합을 통한 물류 현장 피지컬 AI 도입 가속화"
+      ],
+      "reason": "모빌리티·물류 기업의 피지컬 AI 협력 사실 보도. 자율주행 기술의 산업 현장 적용 동향."
+    },
+    {
+      "title": "현대모비스, 美 실리콘밸리서 로보틱스 파트너 모색",
+      "source_name": "조선비즈",
+      "domain": "biz.chosun.com",
+      "url": "https://biz.chosun.com/industry/car/2026/05/19/4P4DKWUKANHHHFYITYF3UTB5XE/",
+      "published_at": "2026-05-19 11:08",
+      "lang": "ko",
+      "summary": [
+        "현대모비스, 실리콘밸리 '모빌리티 데이' 개최해 로보틱스·피지컬 AI 글로벌 기술 파트너 모집",
+        "자율주행·SDV·전동화 성과 공유 및 북미·유럽·아시아로 오픈이노베이션 무대 확장",
+        "현대차그룹 로보틱스 전략의 일환으로 글로벌 스타트업과 기술 동맹 구축 가속화"
+      ],
+      "reason": "현대차그룹 핵심 부품사의 글로벌 로보틱스 전략 사실 보도. 자율주행·SDV 산업 동향."
+    },
+    {
+      "title": "현대차·기아, '2026 발명의 날' 개최…미래 모빌리티 핵심 특허 발굴",
+      "source_name": "비즈니스플러스",
+      "domain": "www.businessplus.kr",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=111977",
+      "published_at": "2026-05-19 13:10",
+      "lang": "ko",
+      "summary": [
+        "현대차·기아, 17회 사내 특허 경연대회 '2026 발명의 날' 개최…글로벌 R&D 부문 신설로 시상 범위 확대",
+        "미래 모빌리티 시장 선점을 위한 핵심 기술 확보와 R&D 조직 발명 문화 확산 목적",
+        "글로벌 연구개발 지식재산권(IP) 확대가 주요 목표로, 연구원의 우수 신기술 발명 출원 적극 지원"
+      ],
+      "reason": "현대차그룹의 특허 전략 및 R&D 투자 사실 보도. 미래 모빌리티 기술 확보 동향."
+    },
+    {
+      "title": "'AI 학습' 시킨 노동자…'일자리 대체' 부메랑 맞을까",
+      "source_name": "내일신문",
+      "domain": "www.naeil.com",
+      "url": "https://www.naeil.com/news/read/589136",
+      "published_at": "2026-05-19 13:02",
+      "lang": "ko",
+      "summary": [
+        "중국에서 인공지능 신체화(Embodied Intelligence) 붐으로 인간 행동 데이터 수집·학습 신직업 부상",
+        "가사 노동·사무직 등 평범한 노동자들이 AI '현실 세계 교사' 역할로 소득을 얻는 새 시장 형성",
+        "자율주행 데이터 수집 일자리가 확산되는 반면, 해당 데이터가 자신의 일자리를 대체할 수 있다는 우려도 증가"
+      ],
+      "reason": "자율주행 AI 학습 데이터 경제의 부상을 사실 기반으로 심층 보도. 산업 노동 구조 변화 동향."
+    },
+    {
+      "title": "머스크가 진 오픈AI 소송, 테슬라와 스페이스X에는 어떤 충격이 오나?",
+      "source_name": "베타뉴스",
+      "domain": "www.betanews.net",
+      "url": "https://www.betanews.net/article/view/beta202605190050",
+      "published_at": "2026-05-19 13:02",
+      "lang": "ko",
+      "summary": [
+        "미국 연방법원 배심원단, 머스크의 오픈AI 소송 패소 판결…오픈AI의 영리 전환·기업공개 법적 부담 완화",
+        "테슬라는 자율주행·로보택시·옵티머스를 AI 기업 서사로 묶어 평가받는 만큼, 오픈AI 성장이 투자자 심리에 간접 영향",
+        "소송 과정에서 머스크가 오픈AI를 테슬라와 결합하려 했다는 주장 재조명되며 AI 전략 관계 복잡성 부각"
+      ],
+      "reason": "테슬라 자율주행 전략에 영향을 미치는 AI 법적 분쟁 사실 보도. 자동차·AI 산업 교차점."
+    },
+    {
+      "title": "金 총리 \"새만금 사업, 국가 균형발전 선도 사례 돼야\"",
+      "source_name": "민주신문",
+      "domain": "www.iminju.net",
+      "url": "http://www.iminju.net/news/articleView.html?idxno=164021",
+      "published_at": "2026-05-19 12:50",
+      "lang": "ko",
+      "summary": [
+        "김민석 국무총리, 새만금을 로봇·데이터센터·수소·태양광 산업 전진기지로 육성하겠다는 구상 재확인",
+        "현대차그룹의 새만금 투자 프로젝트를 국가 균형발전 핵심 거점 프로젝트로 규정하며 정부 전폭 지원 방침 표명",
+        "새만금을 미래 첨단산업 중심지로 키우는 선도 사례로 제시, 수도권 집중·지역 소멸 위기 대응 전략"
+      ],
+      "reason": "현대차그룹 새만금 투자와 정부 정책 연계 사실 보도. 자동차·산업 정책 동향."
+    },
+    {
+      "title": "XPENG rolls out first mass-produced Robotaxi vehicle",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "http://autonews.gasgoo.com/articles/icv/xpeng-rolls-out-first-mass-produced-robotaxi-vehicle-2056563599542243329",
+      "published_at": "2026-05-19 11:35",
+      "lang": "en",
+      "summary": [
+        "XPENG officially rolled out China's first mass-produced Robotaxi in Guangzhou on May 18, using a full-stack in-house automotive platform",
+        "Powered by proprietary Turing AI chips; plans to trial on public roads before year-end",
+        "Marks a key milestone in China's autonomous vehicle commercialization race against Tesla FSD"
+      ],
+      "reason": "Factual breaking news on China's first robotaxi mass production. Major autonomous driving industry milestone."
+    },
+    {
+      "title": "BYD is driving the Song Ultra EV over 2,700 miles to prove its new battery and 5-min charging",
+      "source_name": "Electrek",
+      "domain": "electrek.co",
+      "url": "https://electrek.co/2026/05/18/byd-drives-ev-2700-miles-to-prove-new-battery-5-min-charging/",
+      "published_at": "2026-05-19 06:18",
+      "lang": "en",
+      "summary": [
+        "BYD conducting a 2,700-mile road test of Song Ultra EV to validate new Blade Battery and 5-minute Flash Charging technology",
+        "Aims to prove ultra-fast charging viability at scale, setting new industry benchmarks ahead of commercial rollout",
+        "BYD's aggressive real-world testing strategy positions it at the forefront of the global EV charging speed race"
+      ],
+      "reason": "Factual report on BYD's new battery and fast charging technology validation. Key EV tech development news."
+    },
+    {
+      "title": "Tesla Model Y becomes Colombia's top-selling car amid 304% EV surge",
+      "source_name": "Electrek",
+      "domain": "electrek.co",
+      "url": "https://electrek.co/2026/05/18/tesla-model-y-colombia-best-selling-car-ev-surge-regulator/",
+      "published_at": "2026-05-19 04:56",
+      "lang": "en",
+      "summary": [
+        "Tesla Model Y became Colombia's best-selling vehicle just months after launch amid a 304% EV market surge",
+        "Colombian regulators flagged 1,800 delayed deliveries and misleading Supercharger coverage claims",
+        "Demonstrates Tesla's rapid penetration in emerging Latin American EV markets with high growth potential"
+      ],
+      "reason": "Data-backed factual report on Tesla's EV market penetration in Latin America with regulatory context."
+    },
+    {
+      "title": "BMW has a plan to 'keep the brand young' — A cheaper EV",
+      "source_name": "Electrek",
+      "domain": "electrek.co",
+      "url": "https://electrek.co/2026/05/18/bmw-will-launch-cheaper-ev-to-keep-brand-young/",
+      "published_at": "2026-05-19 04:50",
+      "lang": "en",
+      "summary": [
+        "BMW plans to launch an electric 1 Series as a more affordable EV to attract younger buyers and maintain brand relevance",
+        "Strategy to expand EV lineup into accessible price segments to compete with Chinese and mainstream EV makers",
+        "Part of BMW's broader electrification push amid intensifying competition in the premium-to-mass EV market"
+      ],
+      "reason": "Factual report on BMW's EV product strategy targeting new demographics. Key OEM electrification move."
+    },
+    {
+      "title": "$130 A Year For EV Drivers? Lawmakers Push Federal Road-Use Fee As Advocacy Groups Push Back",
+      "source_name": "InsideEVs",
+      "domain": "insideevs.com",
+      "url": "https://insideevs.com/news/796222/ev-fee-gas-tax-house-bill-2026/",
+      "published_at": "2026-05-19 04:42",
+      "lang": "en",
+      "summary": [
+        "US lawmakers proposed a $130 annual fee on EV drivers to fund highway maintenance, filling the gap from lost gas tax revenue",
+        "The bipartisan bill targets EVs as they currently bypass the 18.4 cents/gallon federal gas tax used for road funding",
+        "EV advocacy groups push back, arguing the fee is disproportionate given EVs' lower road damage compared to heavier ICE vehicles"
+      ],
+      "reason": "B2B-relevant US EV policy legislation that directly impacts EV market demand and total cost of ownership."
+    },
+    {
+      "title": "Musk says Tesla unsupervised FSD will be 'widespread' in the US by year-end — again",
+      "source_name": "Electrek",
+      "domain": "electrek.co",
+      "url": "https://electrek.co/2026/05/18/musk-unsupervised-fsd-widespread-us-end-of-year-smart-mobility-summit/",
+      "published_at": "2026-05-19 01:22",
+      "lang": "en",
+      "summary": [
+        "Musk claimed unsupervised Tesla FSD will be 'widespread' in the US by year-end at Smart Mobility Summit",
+        "Only 38 robotaxis currently deployed; similar promises have been made repeatedly over the past decade",
+        "Electrek analysis: credibility concerns persist given history of broken FSD timelines, but commercial pressure to deliver is mounting"
+      ],
+      "reason": "Factual report on Tesla's FSD commercialization status with critical industry context. Key autonomous driving benchmark."
+    },
+    {
+      "title": "Ford bets on 5 new vehicles, including EVs and Bronco, to spark Europe comeback",
+      "source_name": "Electrek",
+      "domain": "electrek.co",
+      "url": "https://electrek.co/2026/05/18/ford-5-new-vehicles-evs-bronco-europe/",
+      "published_at": "2026-05-18 23:35",
+      "lang": "en",
+      "summary": [
+        "Ford plans to introduce 5 new vehicles for Europe including an electrified Bronco and several new EVs",
+        "Strategy aimed at recovering European market share lost to Chinese brands and other aggressive EV competitors",
+        "Signals Ford's renewed commitment to European electrification alongside its US-focused product strategy"
+      ],
+      "reason": "Factual report on Ford's European EV product strategy. Key OEM market positioning move."
+    },
+    {
+      "title": "2026 ANE Congress: How the Chinese are reshaping Europe's auto market",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/events/congress/ane-congress-2026-china-panel-0519/",
+      "published_at": "2026-05-19 13:00",
+      "lang": "en",
+      "summary": [
+        "Automotive News Europe Congress (June 10) to feature top executives from Dataforce, Ayvens discussing China's rapid auto market expansion in Europe",
+        "Panelists will analyze pricing pressure, market share shifts, and the impact of EU tariffs on Chinese EV brands",
+        "Chinese brands' aggressiveness is fundamentally reshaping competition dynamics for established European and global OEMs"
+      ],
+      "reason": "Industry-level analysis of Chinese automakers' European expansion backed by executive-level market data. Key strategic trend."
+    },
+    {
+      "title": "Chinese firm Xpeng builds driverless cabs, challenging Tesla's FSD software",
+      "source_name": "South China Morning Post",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/business/china-evs/article/3354034/chinese-firm-xpeng-builds-driverless-cabs-likely-challenge-teslas-fsd-software-ai-race",
+      "published_at": "2026-05-19 11:08",
+      "lang": "en",
+      "summary": [
+        "Xpeng began mass production of autonomous cabs powered by proprietary chips, positioning as a direct challenger to Tesla's FSD in the AI race",
+        "Plans to trial robotaxi technology on public roads before year-end, potentially becoming the first Chinese robotaxi at commercial scale",
+        "Xpeng's vertical integration (own chips + software) mirrors Tesla's strategy, intensifying the US-China autonomous vehicle competition"
+      ],
+      "reason": "SCMP's authoritative analysis of Xpeng's robotaxi vs Tesla FSD competitive dynamics. Critical AV industry development."
+    },
+    {
+      "title": "Nissan Eyes Exporting Chinese-Made Electric Vehicles to Canada",
+      "source_name": "Bloomberg",
+      "domain": "www.bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-05-19/nissan-eyes-exporting-chinese-made-electric-vehicles-to-canada",
+      "published_at": "2026-05-19 11:01",
+      "lang": "en",
+      "summary": [
+        "Nissan considering exporting EVs built at its Dongfeng joint venture in China to the Canadian market",
+        "Leverages China's lower manufacturing costs and faster development pace to strengthen Canadian EV competitiveness",
+        "Signals Japanese OEMs' strategic use of Chinese manufacturing capacity to offset domestic cost disadvantage globally"
+      ],
+      "reason": "Bloomberg factual report on Nissan's China-to-Canada EV export strategy. Key Japanese OEM supply chain shift."
+    },
+    {
+      "title": "Tesla Raises Model Y Prices for First Time in Two Years, Signaling Strategy Shift",
+      "source_name": "AUTO Connected Car News",
+      "domain": "www.autoconnectedcar.com",
+      "url": "https://www.autoconnectedcar.com/2026/05/tesla-raises-model-y-prices-for-first-time-in-two-years-signaling-strategy-shift/",
+      "published_at": "2026-05-19 10:12",
+      "lang": "en",
+      "summary": [
+        "Tesla quietly raised prices on several Model Y variants, the first such increase in roughly two years",
+        "Analysts interpret the move as departure from aggressive discounting strategy that has defined Tesla's recent commercial playbook",
+        "May signal improved demand confidence or margin recovery efforts; Tesla declined to comment on the rationale"
+      ],
+      "reason": "Factual report on Tesla's pricing strategy shift with analyst context. Key indicator of EV market demand dynamics."
+    },
+    {
+      "title": "Mexico Targets Auto Supply Chain Growth Amid Import Strain",
+      "source_name": "Mexico Business News",
+      "domain": "mexicobusiness.news",
+      "url": "https://mexicobusiness.news/automotive/news/mexico-targets-auto-supply-chain-growth-amid-import-strain",
+      "published_at": "2026-05-19 09:06",
+      "lang": "en",
+      "summary": [
+        "Mexico targets deeper auto supply chain integration as import dependence and high input costs limit local value capture",
+        "Policy push to attract more Tier-1 supplier investment and increase domestic content ratios in vehicle production",
+        "Strategic move to strengthen Mexico's position as North America's key auto manufacturing hub amid shifting trade dynamics"
+      ],
+      "reason": "Factual report on Mexico's automotive supply chain policy. Relevant for global OEM sourcing and nearshoring trends."
+    },
+    {
+      "title": "港股汽车股延续跌势 小鹏股价创年内新低 理想汽车两日跌超18%",
+      "source_name": "新浪财经",
+      "domain": "finance.sina.cn",
+      "url": "https://finance.sina.cn/hkstock/gggd/2026-05-19/detail-inhykxfr2377072.d.html",
+      "published_at": "2026-05-19 13:00",
+      "lang": "zh",
+      "summary": [
+        "홍콩 자동차주 급락: 샤오펑 5%↓ 연간 최저치, 리샹 이틀간 18%↓…기본면 악화·수익 전망 역전·숏 세력 강화 삼중 압력",
+        "연초 이후 연료차 대규모 가격 인하(4월 평균 2.3만 위안, 17.2%) 지속으로 수요 부진과 수익 압박 동시 심화",
+        "중기적으로는 수출 증가와 스마트 드라이빙 기술 발전이 구조적 기회로 평가됨"
+      ],
+      "reason": "中国 주요 전기차 기업의 주가 급락과 시장 동향을 데이터 기반으로 보도. 산업 투자 심리 지표."
+    },
+    {
+      "title": "中国车企再拿下一欧洲车厂！",
+      "source_name": "新浪财经",
+      "domain": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/roll/2026-05-19/doc-inhykxfr2381039.shtml",
+      "published_at": "2026-05-19 12:48",
+      "lang": "zh",
+      "summary": [
+        "중국 자동차 기업이 또 다른 유럽 자동차 공장을 인수하며 현지화 생산 전략 가속화 [본문 미수집]",
+        "EU 관세 장벽 회피를 위한 유럽 현지 생산 확대 전략의 일환으로 해석",
+        "아이온, 링크앤코에 이어 중국차 기업들의 유럽 공장 인수가 연속적으로 이루어지는 추세"
+      ],
+      "reason": "중국 자동차 기업의 유럽 생산 거점 확보 사실 보도. 글로벌 자동차 산업 M&A 동향. [본문 미수집]"
+    },
+    {
+      "title": "比亚迪荣登2026凯度BrandZ全球汽车品牌榜第五",
+      "source_name": "21财经",
+      "domain": "www.21jingji.com",
+      "url": "https://www.21jingji.com/article/20260519/herald/f4f0c5f55217ecbb79c52eafc2eb2545.html",
+      "published_at": "2026-05-19 12:44",
+      "lang": "zh",
+      "summary": [
+        "BYD가 2026 칸타르 BrandZ 글로벌 자동차 브랜드 랭킹 5위에 오르며 중국 자동차 기업 최고 순위 기록 [본문 미수집]",
+        "토요타·메르세데스·BMW 등 프리미엄 브랜드와 어깨를 나란히 하며 글로벌 브랜드 인지도 급상승",
+        "BYD의 글로벌 판매 확대와 기술 이미지 강화가 브랜드 가치 상승의 핵심 동인"
+      ],
+      "reason": "BYD 글로벌 브랜드 가치 순위 사실 보도. 중국 EV 브랜드의 국제적 위상 변화 지표. [본문 미수집]"
+    },
+    {
+      "title": "绿色转型促增长 4月份我国新能源汽车销量同比增长9.7%",
+      "source_name": "搜狐网",
+      "domain": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1024569794_121948416",
+      "published_at": "2026-05-19 12:43",
+      "lang": "zh",
+      "summary": [
+        "중국 국가통계국 발표: 2026년 4월 신에너지차 판매량 전년 동월 대비 9.7% 증가 [본문 미수집]",
+        "녹색 전환 정책에 힘입어 신에너지차 시장 성장세 지속, 수출 증가가 성장 주요 동인",
+        "정부 이구환신(以旧换新) 보조금 정책이 소비 촉진에 기여"
+      ],
+      "reason": "중국 정부 공식 통계 기반 신에너지차 판매 동향 보도. 핵심 시장 지표. [본문 미수집]"
+    },
+    {
+      "title": "英伟达将颠覆汽车行业秩序",
+      "source_name": "日経中文网",
+      "domain": "cn.nikkei.com",
+      "url": "https://cn.nikkei.com/industry/icar/62129-2026-05-19-05-00-13.html",
+      "published_at": "2026-05-19 11:42",
+      "lang": "zh",
+      "summary": [
+        "닛케이 분석: 엔비디아가 자동차 산업의 기존 질서를 변혁시킬 것으로 전망 [본문 미수집]",
+        "자동차 AI 칩·소프트웨어 플랫폼 시장에서 엔비디아의 영향력이 확대되며 기존 Tier-1 부품사 위상 위협",
+        "OEM들의 엔비디아 플랫폼 채택 증가로 자동차 산업 밸류체인 재편 가속화"
+      ],
+      "reason": "닛케이의 엔비디아 자동차 산업 진출 영향 분석. 핵심 기술 플레이어 변화 동향. [본문 미수집]"
+    },
+    {
+      "title": "据报道，小米电动汽车为第二品牌开拓增程式电动车市场，已接洽新的电池供应商",
+      "source_name": "富途牛牛",
+      "domain": "news.futunn.com",
+      "url": "https://news.futunn.com/post/73296409/xiaomi-ev-reportedly-taps-new-battery-suppliers-for-second-brand",
+      "published_at": "2026-05-19 11:23",
+      "lang": "zh",
+      "summary": [
+        "샤오미 전기차, 두번째 브랜드(Skynomad)로 증정식(EREV) 시장 공략…Sunwoda·CALB를 신규 배터리 공급업체로 접촉",
+        "기존 BYD 배터리 의존도를 낮추고 공급망 다각화 추진, 첫 모델 배터리 공급업체 선정 작업 진행 중",
+        "중국 스마트폰 강자의 자동차 사업 다각화로 EREV 세그먼트 경쟁 심화 예상"
+      ],
+      "reason": "샤오미 전기차 사업 확장 전략 사실 보도. 중국 EV 시장 신규 플레이어 동향."
+    },
+    {
+      "title": "27年连胜终结，本田69 年来首次亏了",
+      "source_name": "虎嗅",
+      "domain": "www.huxiu.com",
+      "url": "https://www.huxiu.com/article/4859461.html",
+      "published_at": "2026-05-19 10:54",
+      "lang": "zh",
+      "summary": [
+        "혼다, 27년 연속 흑자 기록 종결…상장 이래 69년 만에 처음으로 적자 기록 [본문 미수집]",
+        "EV 사업 부진과 가솔린차 동반 약세가 주원인, 약 4,000억엔(25억5,000만달러) 영업손실 전망",
+        "일본 주요 자동차 제조사의 실적 악화가 한국·중국 경쟁사에 기회 요인으로 작용 가능"
+      ],
+      "reason": "혼다의 역사적 첫 적자 사실 보도. 글로벌 자동차 산업 구도 변화의 핵심 지표. [본문 미수집]"
+    },
+    {
+      "title": "米レンタカー会社 ビジネスモデル崩壊か　自動運転タクシー用インフラ会社に変身",
+      "source_name": "自動運転ラボ",
+      "domain": "jidounten-lab.com",
+      "url": "https://jidounten-lab.com/u_62381",
+      "published_at": "2026-05-19 12:34",
+      "lang": "ja",
+      "summary": [
+        "파산 렌터카 대기업 Hertz, 자회사 'Oro Mobility' 설립 후 Uber와 전략 파트너십 체결…로보택시 인프라 기업으로 전환",
+        "기존 '차량 임대' 모델에서 로보택시 충전·정비·청소·데포 관리 담당 모빌리티 인프라 기업으로 비즈니스 모델 전환",
+        "2026년 하반기 SF 베이에리어 로보택시 운영 지원 목표로 자율주행 산업 밸류체인 재편 진입"
+      ],
+      "reason": "로보택시 인프라 비즈니스 모델의 실제 사례 사실 보도. 자율주행 산업 생태계 변화 동향."
+    },
+    {
+      "title": "4000億円超の赤字で迫られるホンダのEV戦略見直し、\"V6大型ハイブリッド\"が復活のカギか",
+      "source_name": "Motor Fan",
+      "domain": "motor-fan.jp",
+      "url": "https://motor-fan.jp/article/1489650/",
+      "published_at": "2026-05-19 12:00",
+      "lang": "ja",
+      "summary": [
+        "혼다, 4,000억엔 이상 적자(69년 첫 적자) 기록으로 EV 중심 전략 전면 재검토…V6 대형 하이브리드 파워트레인 부활 검토",
+        "이전 연도 1조2,000억엔 영업이익 대비 급격한 수익성 악화, 한국 시장 완전 철수 계획 등 구조조정 병행",
+        "EV 전략 실패 후 하이브리드 강화로 회귀하는 흐름이 도요타 전략과의 수렴을 의미하는지 주목"
+      ],
+      "reason": "혼다의 EV 전략 재검토와 하이브리드 복귀 전략 사실 보도. 일본 OEM의 전동화 방향 전환 핵심 사례."
+    },
+    {
+      "title": "自動運転市場規模は2033年までに6,686億4,000万ドルに達すると予測",
+      "source_name": "Newscast",
+      "domain": "newscast.jp",
+      "url": "https://newscast.jp/smart/news/3213673",
+      "published_at": "2026-05-19 11:58",
+      "lang": "ja",
+      "summary": [
+        "Astute Analytica 보고서: 자율주행 시장 2024년 1,702억달러 → 2033년 6,686억달러 성장 예측 (CAGR 17.63%)",
+        "센서 기술 발전, 주요 플레이어 대규모 투자 확대, 각국 규제 정비가 성장 핵심 동인",
+        "10년간 시장 세그먼트 분석과 주요 플레이어 포지셔닝을 포함한 포괄적 예측 보고서"
+      ],
+      "reason": "공인 리서치 기관의 자율주행 시장 규모 데이터 기반 보고서. 산업 투자 판단을 위한 핵심 통계."
+    },
+    {
+      "title": "TRC／レベル4自動運転の施設内走行実現に向け高精度3次元地図データ整備を完了",
+      "source_name": "トラックニュース",
+      "domain": "www.trucknews.biz",
+      "url": "https://www.trucknews.biz/article/s051902/",
+      "published_at": "2026-05-19 11:37",
+      "lang": "ja",
+      "summary": [
+        "TRC(물류 시설)가 레벨4 자율주행 시설 내 주행 실현을 위한 고정밀 3D 지도 데이터 정비 완료",
+        "도심 최대급 물류 시설 내 완전 자율주행(레벨4) 구현 기반 기술 확보로 물류 자동화 가속화",
+        "자율주행 기술의 공공 도로 외 물류 시설 내 상용화 사례로 산업 적용 범위 확대 시사"
+      ],
+      "reason": "레벨4 자율주행의 물류 시설 내 상용화 사례 사실 보도. 자율주행 기술 실증 동향."
+    },
+    {
+      "title": "日本郵政／郵便・物流事業で電気自動車配備、システム投資など総額3900億円投資",
+      "source_name": "トラックニュース",
+      "domain": "www.trucknews.biz",
+      "url": "https://www.trucknews.biz/article/s051930/",
+      "published_at": "2026-05-19 09:10",
+      "lang": "ja",
+      "summary": [
+        "일본 우정공사, 2026~2028년도 우편·물류 사업에 전기차 배치·시스템 투자 포함 총 3,900억엔 투자 계획 발표",
+        "물류 사업의 EV 전환을 통한 탄소중립 목표 달성 및 배송 효율화 추진",
+        "일본 공기업의 대규모 EV 도입으로 국내 EV 수요 및 충전 인프라 시장에 파급효과 기대"
+      ],
+      "reason": "일본 우정공사의 대규모 EV 도입 투자 계획 사실 보도. B2B 관점의 EV 수요 창출 주요 동향."
+    }
+  ],
+  "additional": [],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 4,
+    "blocked": 0,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "전체 수집: 1,019건 (ko=501, en=224, zh=146, ja=148)",
+    "prefilter 후 후보: 160건 (ko=40, en=40, zh=40, ja=40)",
+    "본문 스크랩 성공: 26건 / 실패 4건 (RSS요약 기반 처리, [본문 미수집] 표시)",
+    "제외: B2C 홍보성·단신·중복·키워드 관련성 낮음·기획성 분석"
+  ]
+}

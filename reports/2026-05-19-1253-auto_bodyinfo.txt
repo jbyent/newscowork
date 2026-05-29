@@ -1,0 +1,150 @@
+﻿=== 1. [ko] 카카오모빌리티, HD현대사이트솔루션과 함께 물류 현장에 피지컬 AI 도입
+domain=biz.chosun.com status=ok pub=2026-05-19T11:31
+URL=https://biz.chosun.com/it-science/ict/2026/05/19/7LMFIUES4BAO5ITWPXUZRZV5RQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+BODY=카카오모빌리티, HD현대사이트솔루션과 함께 물류 현장에 피지컬 AI 도입
+
+=== 2. [ko] 현대모비스, 美 실리콘밸리서 로보틱스 파트너 모색
+domain=biz.chosun.com status=ok pub=2026-05-19T11:08
+URL=https://biz.chosun.com/industry/car/2026/05/19/4P4DKWUKANHHHFYITYF3UTB5XE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+BODY=현대모비스, 美 실리콘밸리서 로보틱스 파트너 모색
+
+=== 3. [ko] 현대차·기아, '2026 발명의 날' 개최…미래 모빌리티 핵심 특허 발굴
+domain=www.businessplus.kr status=ok pub=2026-05-19T13:10
+URL=https://www.businessplus.kr/news/articleView.html?idxno=111977
+BODY=현대자동차·기아는 19일 경기도 화성시 남양연구소에서 사내 특허 경연대회인 '2026 발명의 날' 행사를 개최했다고 밝혔다. 올해로 17회째를 맞은 이 행사는 연구원들의 우수 신기술 발명 출원을 지원하고 미래 핵심 기술을 선제적으로 확보하기 위해 매년 열리고 있다. /사진=현대차·기아 현대자동차·기아가 미래 모빌리티 시장 선점을 위한 핵심 기술 확보와 연구개발(R&D) 조직의 발명 문화 확산에 나섰다. 현대차·기아는 19일 경기도 화성시 남양연구소에서 사내 특허 경연대회인 '2026 발명의 날' 행사를 개최했다고 밝혔다. 올해로 17회째를 맞은 이 행사는 연구원들의 우수 신기술 발명 출원을 지원하고 미래 핵심 기술을 선제적으로 확보하기 위해 매년 열리고 있다. 글로벌 연구개발 지식재산권(IP) 확대도 주요 목적 가운데 하나다. 현대차·기아는 올해 행사에서 지식재산처의 2026년 기조인 '모두가 발명가인 나라, 꿈이 실현되는 대한민국'에 맞춰 글로벌 R&D 부문을 신설하는 등 시상 범
+
+=== 4. [ko] ‘AI 학습’ 시킨 노동자…‘일자리 대체’ 부메랑 맞을까
+domain=www.naeil.com status=ok pub=2026-05-19T13:02
+URL=https://www.naeil.com/news/read/589136?ref=naver
+BODY=중국에서 ‘인공지능 신체화(Embodied Intelligence, 물리적 형태를 가진 AI)’ 붐이 일면서 인간의 행동 데이터를 수집해 AI에게 학습시키는 새로운 형태의 일자리가 부상하고 있다. 특히 현실 세계의 육체적 행동 데이터를 수집하는 업무는 진입장벽이 낮아 전업주부 등을 중심으로 빠르게 시장이 형성되는 추세다. 이와 동시에 사무직군에서도 ‘AI 에이전트’ 시스템 개발을 위한 데이터 수집이 광범위하게 이뤄지며 변화가 생기고 있다. 평범한 보통 사람들이 AI의 ‘현실 세계 교사’ 역할을 하며 소득을 얻고 있지만 한편에서는 이 데이터 학습이 궁극적으로 자신들의 일자리를 대체하는 부메랑이 될 수 있다는 불안감도 함께 커지는 모양새다. 중국 제일재경(이차이)은 가사 노동 등 현실 세계의 작업 데이터를 수집해 돈을 버는 새로운 직군이 생겨나고 있다고 15일 보도했다. 이러한 일자리는 인공지능 신체화 기업, 데이터 수집 업체, 인력 파견 회사 등이 제공하며, 근무지는 해당 기업
+
+=== 5. [ko] 머스크가 진 오픈AI 소송, 테슬라와 스페이스X에는 어떤 충격이 오나?
+domain=www.betanews.net status=ok pub=2026-05-19T13:02
+URL=https://www.betanews.net/article/view/beta202605190050
+BODY=일론 머스크가 오픈AI와 샘 올트먼을 상대로 제기한 소송에서 패소하면서 글로벌 AI 전쟁의 법적 불확실성이 일단 오픈AI 쪽에 유리하게 정리됐다. 미국 캘리포니아 오클랜드 연방법원 배심원단은 머스크가 오픈AI의 비영리 설립 취지 훼손과 부당이득을 주장한 소송에서 오픈AI와 올트먼, 그레그 브록먼 측의 손을 들어줬다. 핵심 판단은 머스크가 소송을 너무 늦게 제기했다는 점이었다. 이번 판결의 직접 수혜자는 오픈AI다. 머스크는 소송을 통해 올트먼과 브록먼의 퇴진, 오픈AI 영리 부문에서 비영리 부문으로의 거액 이전, 수천억 달러 규모의 손해배상 성격 조치를 요구했다. 이 주장이 받아들여졌다면 오픈AI의 지배구조와 자본조달 계획은 크게 흔들릴 수 있었다. 그러나 배심원단이 오픈AI 측 책임을 인정하지 않으면서, 오픈AI는 기업공개와 대규모 자금 조달을 추진할 수 있는 법적 부담을 상당 부분 덜게 됐다. 소송의 패소가 머스크에게 곧바로 테슬라나 스페이스X의 영업 위기로 이어지는 것은 아니다
+
+=== 6. [ko] 金 총리 "새만금 사업, 국가 균형발전 선도 사례 돼야"
+domain=www.iminju.net status=ok pub=2026-05-19T12:50
+URL=http://www.iminju.net/news/articleView.html?idxno=164021
+BODY=김민석(왼쪽) 국무총리가 3일 전북 군산시 새만금개발청을 방문해 모두발언을 하고 있다. (사진=전북사진기자단 공동취재) 2025.09.03. ⓒ 뉴시스 민주신문=김루하 기자｜김민석 국무총리는 새만금을 미래 첨단산업 중심지로 육성하겠다는 구상을 밝히며 정부 차원의 전폭 지원 방침을 재확인했다. 현대차그룹 투자 프로젝트를 계기로 새만금을 국가 균형발전의 핵심 거점으로 키우겠다는 계획이다. 김 총리는 19일 전북 군산시 새만금개발청에서 열린 '새만금·전북 대혁신 TF' 3차 회의에 참석해 "머지않아 새만금은 로봇과 데이터센터, 수소, 태양광 산업의 전진기지가 될 것"이라며 "새로운 미래 산업 전략 거점으로 거듭날 수 있도록 만들겠다"고 말했다. 그는 이번 사업의 의미에 대해 "단순한 투자 유치 차원을 넘어선 국가적 프로젝트"라고 규정했다. 김 총리는 "이번 프로젝트는 반드시 성공해야 한다. 수도권 집중과 지역 소멸 위기 속에서 지역 성장과 일자리를 동시에 만들어내는 선도 사례가 돼야 한다
+
+=== 7. [en] XPENG rolls out first mass-produced Robotaxi vehicle - Gasgoo
+domain=autonews.gasgoo.com status=ok pub=2026-05-19T11:35
+URL=http://autonews.gasgoo.com/articles/icv/xpeng-rolls-out-first-mass-produced-robotaxi-vehicle-2056563599542243329
+BODY=Home / ICV / XPENG rolls out first mass-produced Robotaxi vehicle XPENG XPENG rolls out first mass-produced Robotaxi vehicle Monika From Gasgoo | May 19 , 2026 10:32 BJT f SHARE TWEET in SHARE SHARE Scan for mobile Gasgoo Munich- XPENG Inc. officially rolled out its first mass-produced Robotaxi vehicle in Guangzhou on May 18, marking what the company describes as China's first Robotaxi production program developed entirely through a full-stack in-house automotive platform. Image source: XPENG Th
+
+=== 8. [en] BYD is driving the Song Ultra EV over 2,700 miles to prove its new battery and 5-min charging - Electrek
+domain=electrek.co status=ok pub=2026-05-19T06:18
+URL=https://electrek.co/2026/05/18/byd-drives-ev-2700-miles-to-prove-new-battery-5-min-charging/
+BODY=BYD is going where no EV has gone before to put its new Blade Battery and 5-minute Flash Charging tech...
+
+=== 9. [en] Tesla Model Y becomes Colombia’s top-selling car amid 304% EV surge - Electrek
+domain=electrek.co status=ok pub=2026-05-19T04:56
+URL=https://electrek.co/2026/05/18/tesla-model-y-colombia-best-selling-car-ev-surge-regulator/
+BODY=Tesla's Model Y became Colombia's best-selling vehicle just months after launch, but regulators flagged 1,800 delayed deliveries and misleading Supercharger claims.
+
+=== 10. [en] BMW has a plan to ‘keep the brand young’ — A cheaper EV - Electrek
+domain=electrek.co status=ok pub=2026-05-19T04:50
+URL=https://electrek.co/2026/05/18/bmw-will-launch-cheaper-ev-to-keep-brand-young/
+BODY=BMW wants to stay relevant, and an electric 1 Series may do the trick. The 1 Series will return as...
+
+=== 11. [en] $130 A Year For EV Drivers? Lawmakers Push Federal Road-Use Fee As Advocacy Groups Push Back - InsideEVs
+domain=insideevs.com status=ok pub=2026-05-19T04:42
+URL=https://insideevs.com/news/796222/ev-fee-gas-tax-house-bill-2026/
+BODY=Home News News Congress Wants You To Pay $130 A Year Just To Drive An Electric Car Lawmakers want EV drivers to "pay their fair share" to fund highways. But is $130 actually fair? Photo by: Out of Spec Testing (YouTube) Tim Levin By : Tim Levin May 18, at 3:42pm ET Add InsideEVs as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment A proposed bill would slap EV drivers with a $130 annual fee. The federal gas tax raises money for highways, but EV 
+
+=== 12. [en] Musk says Tesla unsupervised FSD will be ‘widespread’ in the US by year-end — again - Electrek
+domain=electrek.co status=ok pub=2026-05-19T01:22
+URL=https://electrek.co/2026/05/18/musk-unsupervised-fsd-widespread-us-end-of-year-smart-mobility-summit/
+BODY=Elon Musk claimed unsupervised Tesla FSD will be 'widespread' in the US by year-end, but with only 38 robotaxis deployed, his decade of broken self-driving promises continues.
+
+=== 13. [en] Ford bets on 5 new vehicles, including EVs and Bronco, to spark Europe comeback - Electrek
+domain=electrek.co status=ok pub=2026-05-18T23:35
+URL=https://electrek.co/2026/05/18/ford-5-new-vehicles-evs-bronco-europe/
+BODY=Ford will introduce five new vehicles, including an electrified Bronco and several new EVs, as part of its plans to...
+
+=== 14. [en] 2026 ANE Congress: How the Chinese are reshaping Europe's auto market - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-19T13:00
+URL=https://www.autonews.com/events/congress/ane-congress-2026-china-panel-0519/
+BODY=Top executives will discuss how the Chinese are reshaping Europe's auto market at the Automotive News Europe Congress on June 10. Panelists from Dataforce, Ayvens and more will discuss the rapid expansion of Chinese automakers into the region.
+
+=== 15. [en] Chinese firm Xpeng builds driverless cabs, challenging Tesla’s FSD software - South China Morning Post
+domain=www.scmp.com status=ok pub=2026-05-19T11:08
+URL=https://www.scmp.com/business/china-evs/article/3354034/chinese-firm-xpeng-builds-driverless-cabs-likely-challenge-teslas-fsd-software-ai-race
+BODY=Advertisement Electric & new energy vehicles Business China EVs Chinese firm Xpeng builds driverless cabs, likely to challenge Tesla’s FSD software in AI race The EV maker has embarked on mass production of the robotaxis using its own chips and plans to trial the tech before the end of the year 2 -MIN READ 2 -MIN Listen Daniel Ren in Shanghai Published: 10:08am, 19 May 2026 Updated: 11:35am, 19 May 2026 Chinese electric vehicle (EV) maker Xpeng has begun mass production of autonomous cabs powere
+
+=== 16. [en] Nissan Eyes Exporting Chinese-Made Electric Vehicles to Canada - Bloomberg.com
+domain=www.bloomberg.com status=ok pub=2026-05-19T11:01
+URL=https://www.bloomberg.com/news/articles/2026-05-19/nissan-eyes-exporting-chinese-made-electric-vehicles-to-canada
+BODY=Industries Transportation Nissan Eyes Exporting Chinese-Made Electric Vehicles to Canada Facebook X LinkedIn Email Link Gift Facebook X LinkedIn Email Link Gift Gift this article Contact us: Provide news feedback or report an error Confidential tip? Send a tip to our reporters Site feedback: Take our Survey New Window Facebook X LinkedIn Email Link Gift By Chester Dawson May 19, 2026 at 1:43 AM UTC Bookmark Save Nissan Motor Co. is considering exporting cars built at a joint venture with its Chi
+
+=== 17. [en] Tesla Raises Model Y Prices for First Time in Two Years, Signaling Strategy Shift - AUTO Connected Car News
+domain=www.autoconnectedcar.com status=ok pub=2026-05-19T10:12
+URL=https://www.autoconnectedcar.com/2026/05/tesla-raises-model-y-prices-for-first-time-in-two-years-signaling-strategy-shift/
+BODY=Tesla Raises Model Y Prices for First Time in Two Years, Signaling Strategy Shift May 18, 2026 by Lynn Walford Tesla quietly raised prices on several Model Y variants last week, the first such increases in roughly two years, a move that analysts and industry observers say signals a meaningful departure from the aggressive discounting that has defined the company’s recent commercial playbook. Tesla offered no explanation for the increases and declined to comment. The adjustments apply to the prem
+
+=== 18. [en] Mexico Targets Auto Supply Chain Growth Amid Import Strain - Mexico Business News
+domain=mexicobusiness.news status=ok pub=2026-05-19T09:06
+URL=https://mexicobusiness.news/automotive/news/mexico-targets-auto-supply-chain-growth-amid-import-strain
+BODY=Mexico seeks to deepen auto supply chains as import dependence and high input costs limit local value capture
+
+=== 19. [zh] 港股汽车股延续跌势 小鹏股价创年内新低 理想汽车两日跌超18% - 新浪财经
+domain=finance.sina.cn status=ok pub=2026-05-19T13:00
+URL=https://finance.sina.cn/hkstock/gggd/2026-05-19/detail-inhykxfr2377072.d.html?oid=WA%200812%202782%205310%20Biaya%20Borongan%20Tenaga%20Pasang%20Keramik%20Lantai%20Murah%20Panjatan%20Kulon%20Progo&vt=4
+BODY=港股汽车股延续跌势 小鹏股价创年内新低 理想汽车两日跌超18% 新浪港股 新浪港股官方账号 05.19 11:41 关注 港股分时 港股汽车股延续跌势，其中，小鹏集团跌超5%，股价创年内新低，理想汽车、蔚来跌超4%，其中，理想汽车在前一交易日重挫逾14%的基础上继续走弱，近两个交易日累计跌幅已超过18%。 消息上，今日港股汽车板块再度承压下跌，是行业基本面恶化、盈利预期反转、市场做空力量增强三重压力叠加的结果。短期看，汽车股仍面临需求疲软与盈利压力的双重考验；中期看，机构看好出口高增与智驾技术迭代带来的结构性机会。 市场上多款燃油车均开启了新一轮降价。乘联分会秘书长崔东树最新披露的数据显示，2026年4月份，常规燃油车新车降价车型均价13.1万元的降价力度算术平均达到2.3万元，降价力度达到17.2%。今年1~4月份，常规燃油车新车降价车型均价23.6万元的降价力度算术平均达到3.4万元，降价力度达到14.6%。 个股消息上，一周前，理想全新一代L9 Livis版刚以50.98万元的定价高调上市。华尔街分析师们认为新款 L9 Livis 版定价过高以及公司基本面持续承压：2025 年净
+
+=== 20. [zh] 中国车企再拿下一欧洲车厂！ - 新浪财经
+domain=finance.sina.com.cn status=ok pub=2026-05-19T12:48
+URL=https://finance.sina.com.cn/roll/2026-05-19/doc-inhykxfr2381039.shtml
+BODY=ï¼æ¥æºï¼çµå¨ç¥å®¶ï¼ ç® å ï¼å½å æ°è½æºæ±½è½¦å¸åºç«äºå å§ï¼å¯¹äºæ°è½æºè½¦ä¼æ¥è¯´ï¼åºå£å·²ç»æä¸ºä¸å¾ä¸åçéé¡¹ãä½æ¯ï¼å¯¹äºæ¬§æ´²è¿æ ·çå¸åºåå­å¨å ³ç¨å£åï¼ä¸ºäºå°½å¿«è½å°æ¬å°åçäº§ä»¥è§é¿å ³ç¨å£åï¼è¿æ¥ï¼ä¸­å½è½¦ä¼å¨æ¬§æ´²é¢ç¹âæ¿åâã ç»§é è½¦æ°å¿åå°é¹æ±½è½¦ãé¶è·æ±½è½¦ç­ä¹åï¼èçè½¦ä¼ä¸é£æ±½è½¦ä¹å¨æ¬§æ´²æ¿ä¸ä¸åº§æ±½è½¦å¶é å·¥åãè¿æ¥ï¼æ®æ³å½å¹¿æ­çµå°ï¼France Infoï¼ å 
+
+=== 21. [zh] 比亚迪荣登2026凯度BrandZ全球汽车品牌榜第五 - 21财经
+domain=www.21jingji.com status=scrape_failed pub=2026-05-19T12:44
+URL=https://www.21jingji.com/article/20260519/herald/f4f0c5f55217ecbb79c52eafc2eb2545.html
+BODY=比亚迪荣登2026凯度BrandZ全球汽车品牌榜第五  21财经
+
+=== 22. [zh] 绿色转型促增长 4月份我国新能源汽车销量同比增长9.7% #绿色转型 #新能源汽车 #国新办新闻发布会 - 搜狐网
+domain=m.sohu.com status=scrape_failed pub=2026-05-19T12:43
+URL=https://m.sohu.com/a/1024569794_121948416?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+BODY=绿色转型促增长 4月份我国新能源汽车销量同比增长9.7% #绿色转型 #新能源汽车 #国新办新闻发布会  搜狐网
+
+=== 23. [zh] 英伟达将颠覆汽车行业秩序 - 日经中文网
+domain=cn.nikkei.com status=scrape_failed pub=2026-05-19T11:42
+URL=https://cn.nikkei.com/industry/icar/62129-2026-05-19-05-00-13.html?start=1
+BODY=英伟达将颠覆汽车行业秩序  日经中文网
+
+=== 24. [zh] 据报道，小米电动汽车为第二品牌开拓增程式电动车市场，已接洽新的电池供应商。 - 富途牛牛
+domain=news.futunn.com status=ok pub=2026-05-19T11:23
+URL=https://news.futunn.com/post/73296409/xiaomi-ev-reportedly-taps-new-battery-suppliers-for-second-brand
+BODY=Sunwoda和 CALB 将为小米新子品牌 Skynomad 的首款车型供应电池。详情请访问 CnEVPost。
+
+=== 25. [zh] 27年连胜终结，本田69 年来首次亏了 - 虎嗅
+domain=www.huxiu.com status=scrape_failed pub=2026-05-19T10:54
+URL=https://www.huxiu.com/article/4859461.html
+BODY=27年连胜终结，本田69 年来首次亏了  虎嗅
+
+=== 26. [ja] 米レンタカー会社 ビジネスモデル崩壊か　自動運転タクシー用インフラ会社に変身 - 自動運転ラボ
+domain=jidounten-lab.com status=ok pub=2026-05-19T12:34
+URL=https://jidounten-lab.com/u_62381
+BODY=自動運転ラボ ＞ 海外ニュース 米レンタカー会社 ビジネスモデル崩壊か 自動運転タクシー用インフラ会社に変身 新たなビジネスモデルになるか Someya - 2026年5月19日 07:00 関連キーワード Lucid Uber アメリカ インフラ タクシー ハーツ レンタカー ロボタクシー 監修記事 自動運転 自動運転タクシー Tweet Follow @jidountenlab 出典：uber 2020年に経営破綻したレンタカー大手ハーツが、 自動運転タクシー の「縁の下の力持ち」として再起を模索している。2026年4月30日、ハーツは子会社「Oro Mobility（オロ・モビリティ）」を設立し、Uberとの戦略的提携を発表。かつて「クルマを貸す会社」として知られた同社は、ロボタクシーの充電・整備・清掃・デポ管理を担うモビリティ・インフラ企業へと、そのビジネスモデルをアップデートしようとしている。 Oroが担うのは「運転」ではなく「維持・管理」だ。Uberのロボタクシーの充電・整備・清掃・デポ管理を一手に引き受け、2026年後半のSFベイエリアでの稼働開始を目指す。「誰もいない自
+
+=== 27. [ja] 4000億円超の赤字で迫られるホンダのEV戦略見直し、“V6大型ハイブリッド”が復活のカギか - Motor Fan
+domain=motor-fan.jp status=ok pub=2026-05-19T12:00
+URL=https://motor-fan.jp/article/1489650/
+BODY=4000億円超の赤字で迫られるホンダのEV戦略見直し、“V6大型ハイブリッド”が復活のカギか 2026.05.19 12:00 by APOLLO アキュラ RSX この記事の画像をもっと見る（全9枚） ホンダは、上場以来69年間毎年黒字を計上してきたが、今回初めて赤字を計上。韓国市場からは完全に撤退する計画を発表しており、今やホンダは新たな戦略を策定する以外に選択肢がない状況といえるだろう。 ホンダは、通期業績と経営戦略を発表した。 ホンダ 次世代ハイブリッド 同社は、上場以来69年間毎年黒字を計上してきたが、今回初めて赤字を計上したのだ。 ここ数ヶ月、EV事業の失敗がクローズアップされているが、ガソリン車も苦境に立たされている。海外メディアによると、2026年3月期決算で約4000億円（25億5000万ドル）の営業損失を計上する見込みということだ。​​この予想は、前年度に計上した1兆2000億円の営業利益から大幅な減少となる。 ただし、実際の数字は予想よりも良くなる場合も悪くなる場合もあるようだ。というのも、税引き後損失は3600億円から6300億円（23億ドルから40億ドル）と予
+
+=== 28. [ja] 自動運転市場規模は2033年までに6,686億4,000万ドルに達すると予測 - Newscast.jp
+domain=newscast.jp status=ok pub=2026-05-19T11:58
+URL=https://newscast.jp/smart/news/3213673
+BODY=自動運転市場規模は2033年までに6,686億4,000万ドルに達すると予測 2026-05-19 11:58 Astute Analytica Co. Ltd. Astute Analyticaは最近、自動運転 市場を詳細かつ包括的に分析したレポートを発表しました。この調査は2024年から2033年までの10年間にわたる予測を網羅し、市場全体の規模を徹底的に推定しています。さらに、現在の自動車業界を形作るダイナミクスとトレンドを捉え、現在の産業環境を批判的に評価しています。 この最新版は、市場発展を牽引する活動に関する貴重な洞察を提供し、主要な業界関係者の役割に焦点を当てています。有望な成長機会を特定し、自動車市場の正確な規模を推定しています。さらに、主要市場セグメントを分析し、主要プレーヤーと新興プレーヤーの両方をプロファイルし、様々な地域における市場環境を詳細に分析しています。 自動運転市場は2024年に1,702.2億米ドルと評価され、2025～2033年の予測期間中に17.63%のCAGRで成長し、2033年までに6,686.4億米ドルの市場評価額に達すると予測されています。
+
+=== 29. [ja] TRC／レベル4自動運転の施設内走行実現に向け高精度3次元地図データ整備を完了 - トラックニュース
+domain=www.trucknews.biz status=ok pub=2026-05-19T11:37
+URL=https://www.trucknews.biz/article/s051902/
+BODY=都心最大級の物流施設であ
+
+=== 30. [ja] 日本郵政／郵便・物流事業で電気自動車配備、システム投資など総額3900億円投資 - トラックニュース
+domain=www.trucknews.biz status=ok pub=2026-05-19T09:10
+URL=https://www.trucknews.biz/article/s051930/
+BODY=日本郵政は5月15日、2026年度～2028&
+

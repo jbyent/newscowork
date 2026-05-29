@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-13</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-13 · 11:13 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>자동차, Automotive, 汽车, 自動車</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 72건 / 후보 19건 / 추천 15건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>자동차 부품 공정에 AI 적용하니 불량률 20% &#39;뚝&#39;</h3>
+      <div class="news-meta">
+        <span class="source">지디넷코리아</span>
+        <span>·</span>
+        <span>2026-05-12 14:22</span>
+<span>·</span><span>zdnet.co.kr</span>      </div>
+      <a class="news-link" href="https://zdnet.co.kr/view/?no=20260512142258" target="_blank" rel="noopener">https://zdnet.co.kr/view/?no=20260512142258</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>자동차 엔진·구동·전장 부품 제조사 명화공업이 AI 전문기업 원프레딕트와 협력해 연마기·조립기 가동 데이터 분석 체계 구축</li><li>숙련공 의존 사후 정비에서 AI 기반 &#39;선제적 예지보전 체계&#39;로 전환, 공정 불량률 20% 이상 감소</li><li>산업통상부 &#39;산업 AI 솔루션 실증·확산&#39; 사업 참여 사례로, 제조업 AI 전환 실제 성과 확인</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자동차 부품 제조 현장의 AI 도입 실증 성과를 구체적 수치로 보도한 기술·산업 동향 기사. 단순 발표가 아닌 실제 불량률 개선 데이터를 포함해 충실도 높음.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>&#34;울산 자동차산업, AX·피지컬 AI 중심으로 재편을&#34;</h3>
+      <div class="news-meta">
+        <span class="source">경상일보</span>
+        <span>·</span>
+        <span>2026-05-13 00:00</span>
+<span>·</span><span>www.ksilbo.co.kr</span>      </div>
+      <a class="news-link" href="https://www.ksilbo.co.kr/news/articleView.html?idxno=1056604" target="_blank" rel="noopener">https://www.ksilbo.co.kr/news/articleView.html?idxno=1056604</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>울산 자동차의 날 미래자동차산업 세미나에서 ETRI 유대승 실장이 피지컬 AI 기반 자율제조 전략 제언</li><li>데이터 파이프라인·디지털 트윈·기업 간 시스템 연계가 미래차 전환 핵심 실행 전략으로 제시</li><li>AI 전환(AX) 필요성 확인 단계를 넘어 실제 제조 현장 구현 방법론으로 논의가 이동</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">울산 자동차산업의 AI·피지컬AI 전환 전략을 전문가 시각으로 분석한 산업 동향 기사. 단순 행사 보도를 넘어 구체적 기술 방향성을 제시.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>광주 전역에 자율주행차 200대 투입…&#39;대한민국 자율주행팀&#39; 출범</h3>
+      <div class="news-meta">
+        <span class="source">서울경제</span>
+        <span>·</span>
+        <span>2026-05-13 11:11</span>
+<span>·</span><span>www.sedaily.com</span>      </div>
+      <a class="news-link" href="https://www.sedaily.com/article/20043474" target="_blank" rel="noopener">https://www.sedaily.com/article/20043474</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>국토교통부가 광주 전역(500.97㎢)을 자율주행 실증구역으로 지정, &#39;대한민국 자율주행팀&#39; 공식 출범</li><li>현대자동차가 SDV(소프트웨어 중심 자동차) 200대를 6월부터 연내 공급, 무선 업데이트(OTA) 기반 운영</li><li>중앙·지방정부·민간기업 &#39;원팀&#39; 모델로 실제 생활권에서 자율주행 상용화 실증 시작</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자율주행 상용화를 위한 정부·현대차 협력의 구체적 실행 단계 보도. 투입 규모·지역·차량 사양 등 사실 정보가 충실한 자율주행 산업 동향 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>&#34;美 현대차 공장서 인간과 로봇 함께 작업 중&#34;…현지 언론 조명</h3>
+      <div class="news-meta">
+        <span class="source">서울이코노미뉴스</span>
+        <span>·</span>
+        <span>2026-05-13 11:10</span>
+<span>·</span><span>www.seouleconews.com</span>      </div>
+      <a class="news-link" href="http://www.seouleconews.com/news/articleView.html?idxno=91200" target="_blank" rel="noopener">http://www.seouleconews.com/news/articleView.html?idxno=91200</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 조지아주 현대차 메타플랜트(HMGMA)에서 인간 1700명·로봇 1000대가 함께 근무하는 &#39;미래 공장&#39; 실험 중</li><li>4족보행 로봇 &#39;스팟&#39; 검수 투입, 단순작업 위주 로봇 배치로 &#39;인간 중심&#39; 자동화 지향</li><li>애틀랜타저널컨스티튜션(AJC) 등 현지 언론이 제조업 자동화의 새 모델로 집중 보도</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">현대차 미국 공장의 인간-로봇 협업 모델을 현지 언론이 조명한 사실 기반 보도. 자동차 제조업 자동화 트렌드의 최전선 사례.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>현대차·기아, 오픈소스 SW 관련 특허분쟁 대비 OIN 2.0 가입</h3>
+      <div class="news-meta">
+        <span class="source">우먼타임스</span>
+        <span>·</span>
+        <span>2026-05-13 11:08</span>
+<span>·</span><span>www.womentimes.co.kr</span>      </div>
+      <a class="news-link" href="https://www.womentimes.co.kr/news/articleView.html?idxno=102938" target="_blank" rel="noopener">https://www.womentimes.co.kr/news/articleView.html?idxno=102938</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차·기아가 글로벌 오픈소스 특허 네트워크 &#39;OIN 2.0&#39;에 가입, SDV·클라우드·커넥티드 서비스 영역 보호 강화</li><li>OIN은 리눅스 기반 오픈소스 생태계 특허분쟁 예방 목적의 글로벌 네트워크로 2026년 1월 보호범위 확대</li><li>미래 모빌리티 핵심 영역(SDV)에서 오픈소스 활용 증가에 따른 선제적 리스크 관리 전략</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">SDV 전환을 가속화하는 현대차·기아의 법적 리스크 관리 전략을 담은 사실 기반 보도. 자동차 산업의 소프트웨어화 흐름과 연계.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>울산 산업, 금속에서 첨단소재로 전환…109억 투입 코팅소재 기술 확보</h3>
+      <div class="news-meta">
+        <span class="source">헤럴드경제</span>
+        <span>·</span>
+        <span>2026-05-13 11:13</span>
+<span>·</span><span>biz.heraldcorp.com</span>      </div>
+      <a class="news-link" href="https://biz.heraldcorp.com/article/10736935" target="_blank" rel="noopener">https://biz.heraldcorp.com/article/10736935</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>울산시, 산업부 &#39;지역전략기반구축사업&#39; 선정으로 국비 65억 포함 109억 투입해 첨단코팅소재 기술 확보 추진</li><li>기존 자동차·조선 중심 금속소재 → 고강도 플라스틱·경량복합소재 중심 산업구조 전환 목표</li><li>미래차·친환경 선박·UAM 등 미래 모빌리티 소재 수요 대응 전략</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자동차 산업 중심지 울산의 소재 산업 구조 전환을 다룬 산업 동향 기사. 구체적 투자 규모와 정책 배경이 포함된 충실한 보도.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>&#39;자동차의날&#39; 금탑산업훈장에 장재훈 현대차 부회장…자동차 수출 50년 사상 최대</h3>
+      <div class="news-meta">
+        <span class="source">경향신문</span>
+        <span>·</span>
+        <span>2026-05-12 22:00</span>
+<span>·</span><span>www.khan.co.kr</span>      </div>
+      <a class="news-link" href="https://www.khan.co.kr/article/202605122200005" target="_blank" rel="noopener">https://www.khan.co.kr/article/202605122200005</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>제23회 자동차의날 행사에서 장재훈 현대차 부회장이 산업계 최고 포상 금탑산업훈장 수상</li><li>한국 자동차 수출 50주년 기념, 지난해 누적 수출 7600만대·720억 달러 사상 최대 실적 달성</li><li>대규모 국내 투자와 미래차 핵심기술 확보 공로 인정, 유공자 36명 정부 포상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자동차 산업 최고 포상 수여와 한국 자동차 수출 50년 이정표를 결합한 사실 기반 보도. 산업 전체 성과를 조명하는 의미 있는 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>China April auto sales fall for seventh month, exports soar</h3>
+      <div class="news-meta">
+        <span class="source">Automotive World</span>
+        <span>·</span>
+        <span>2026-05-12 16:30</span>
+<span>·</span><span>www.automotiveworld.com</span>      </div>
+      <a class="news-link" href="https://www.automotiveworld.com/news/china-april-auto-sales-fall-for-seventh-month-exports-soar/" target="_blank" rel="noopener">https://www.automotiveworld.com/news/china-april-auto-sales-fall-for-seventh-month-exports-soar/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 4월 국내 승용차 판매가 7개월 연속 감소, 전년 대비 21.6% 하락해 140만 대에 그침</li><li>내수 부진에도 수출은 급증, 중국 자동차 제조사들이 수출을 핵심 돌파구로 활용 중</li><li>7개월 연속 내수 감소는 중국 자동차 시장 구조적 변화의 신호로, 글로벌 공급 확대 압력 증대</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 자동차 시장의 7개월 연속 내수 감소와 수출 급증이라는 산업 구조 변화를 구체적 수치로 분석한 시장 동향 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>美国议员要求彻底禁绝中国汽车 — 跨党《联网车辆安全法案》提出</h3>
+      <div class="news-meta">
+        <span class="source">Deutsche Welle 中文</span>
+        <span>·</span>
+        <span>2026-05-12 20:34</span>
+<span>·</span><span>www.dw.com</span>      </div>
+      <a class="news-link" href="https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E8%A6%81%E6%B1%82%E5%BD%BB%E5%BA%95%E7%A6%81%E7%BB%9D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6/a-77129717" target="_blank" rel="noopener">https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E8%A6%81%E6%B1%82%E5%BD%BB%E5%BA%95%E7%A6%81%E7%BB%9D%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6/a-77129717</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 하원 의원 2명이 초당파 법안 제출, 중국산 자동차의 미국 시장 입성을 법률로 전면 차단 시도</li><li>《연결차량안전법》은 &#39;데이터 안보&#39;를 명분으로 중국 자동차 및 중국 연계 부품 모두 금지 대상 포함</li><li>트럼프의 중국차 제조사 미국 공장 유치 발언과 정반대 방향의 입법 움직임으로 정책 혼선 부각</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 자동차의 미국 시장 접근을 차단하는 초당파 법안을 독일 주요 언론이 보도. 글로벌 자동차 무역 질서에 직접 영향을 주는 정책 동향.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>启境汽车获超10亿元战略增资，宁德时代、博世等参投</h3>
+      <div class="news-meta">
+        <span class="source">界面新闻</span>
+        <span>·</span>
+        <span>2026-05-13 10:52</span>
+<span>·</span><span>www.jiemian.com</span>      </div>
+      <a class="news-link" href="https://www.jiemian.com/article/14419248.html" target="_blank" rel="noopener">https://www.jiemian.com/article/14419248.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>광저우·화웨이 합작 고급 신에너지차 브랜드 &#39;치징(启境)자동차&#39;가 10억 위안 초과 전략 증자 유치</li><li>CATL(글로벌 동력배터리 1위), 보쉬 산하 투자플랫폼, 국유기업 자본 등 핵심 산업 자본 참여</li><li>CATL의 완성차 다운스트림 진출 전략의 일환으로, 공급망과 산업 협력 시너지 확보 목적</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">광기(廣汽)·화웨이 합작 신에너지차 기업에 CATL·보쉬 등이 전략 투자 참여한 M&amp;A 사실 보도. 중국 전기차 산업 생태계의 수직 통합 흐름을 보여주는 중요 딜.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>汽车早报：特斯拉将向柏林电池工厂投资2.5亿美元，Waymo召回3791辆自动驾驶车</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 09:33</span>
+<span>·</span><span>cj.sina.cn</span>      </div>
+      <a class="news-link" href="https://cj.sina.cn/articles/view/5182171545/134e1a99902002ew3k" target="_blank" rel="noopener">https://cj.sina.cn/articles/view/5182171545/134e1a99902002ew3k</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>테슬라가 독일 베를린 기가팩토리 배터리 셀 생산 시설 확장에 2억5천만 달러 추가 투자, 생산능력 2배 확대</li><li>웨이모(Waymo)가 미국에서 자율주행차 3791대 리콜, 소프트웨어 결함 대응</li><li>중국 자동차 유통협회 발표: 4월 말 딜러 재고 약 260만 대로 전년 대비 34% 급증, 시장 공급 과잉 심화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 자동차 주요 이슈(테슬라 투자, 웨이모 리콜, 중국 재고 과잉)를 하나의 기사에 집약한 종합 동향 보도. 다수 기업의 동향을 비교할 수 있는 가치 있는 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>用技术定标准：中国汽车成为全球产业新坐标</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 08:04</span>
+<span>·</span><span>finance.sina.com.cn</span>      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/jjxw/2026-05-13/doc-inhxsxzu9476257.shtml" target="_blank" rel="noopener">https://finance.sina.com.cn/jjxw/2026-05-13/doc-inhxsxzu9476257.shtml</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>2025년 중국 자동차 수출 709.8만 대(전년 대비 21.1% 증가), 3년 연속 사상 최대로 글로벌 산업 주도권 이동</li><li>중국차가 단순 가격 경쟁력을 넘어 기술 표준을 선도하는 &#39;글로벌 산업 새 좌표&#39;로 부상</li><li>전문가들이 이를 일시적 수출 데이터가 아닌 글로벌 자동차 산업 판도 변화의 명확한 신호로 분석</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 자동차의 글로벌 기술 표준화 전략과 수출 급증을 다각도로 분석한 심층 보도. 글로벌 자동차 산업 재편의 핵심 트렌드를 다루는 충실한 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>마쓰다, EV 출시 2년 연기·투자 대폭 삭감…하이브리드로 전략 선회</h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-12 19:53</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/mazda/an-mazda-delays-ev-launch-pivots-to-hybrids-4q-earnings-financial-results-profit-0512/" target="_blank" rel="noopener">https://www.autonews.com/mazda/an-mazda-delays-ev-launch-pivots-to-hybrids-4q-earnings-financial-results-profit-0512/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>마쓰다가 전기화 예산을 삭감하고 첫 전용 BEV 출시를 최소 2029년 이후로 2년 연기</li><li>중국산 EV를 활용하고 신형 하이브리드 3종을 투입하는 방향으로 전동화 전략 전환</li><li>EV 수요 둔화와 개발 비용 부담에 직면한 글로벌 자동차 업체들의 전략 재조정 흐름의 연장선</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 자동차사의 EV 전략 후퇴를 구체적 수치(2년 지연, 예산 삭감)로 보도한 Automotive News 기사. EV vs 하이브리드 전략 논쟁의 실제 사례.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>전남도-광주시, 통합특별시 자율주행자동차 시범운행지구 조례안 입법예고</h3>
+      <div class="news-meta">
+        <span class="source">전남매일</span>
+        <span>·</span>
+        <span>2026-05-13 11:08</span>
+<span>·</span><span>www.jeonmae.co.kr</span>      </div>
+      <a class="news-link" href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1255945" target="_blank" rel="noopener">https://www.jeonmae.co.kr/news/articleView.html?idxno=1255945</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>전남·광주 통합특별시 출범(7월 1일) 앞두고 자율주행자동차 시범운행지구·태양광·풍력 관련 조례안 입법예고</li><li>512건 통합 제정·179건 폐지 등 자치법규 전면 재편, 미래 모빌리티 인프라 법적 기반 구축</li><li>규제자유화 특별법 위임사항 포함, 자율주행 실증을 위한 지역 단위 제도적 환경 마련</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자율주행 시범운행지구 조례 제정 등 미래 모빌리티 관련 입법 동향을 다룬 사실 보도. 자동차 산업 규제 환경 변화를 추적하는 데 유용한 기사.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>日本精工(NSK)とNTNが経営統合で合意、自動車用軸受け世界最大規模へ</h3>
+      <div class="news-meta">
+        <span class="source">netdenjd.com</span>
+        <span>·</span>
+        <span>2026-05-12 15:40</span>
+<span>·</span><span>www.netdenjd.com</span>      </div>
+      <a class="news-link" href="https://www.netdenjd.com/archives/664616" target="_blank" rel="noopener">https://www.netdenjd.com/archives/664616</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>일본 자동차용 베어링(軸受け) 국내 양대 기업 NSK·NTN이 경영통합에 합의, 2027년 10월 지주회사 설립 예정</li><li>통합 시 자동차용 베어링 세계 최대 규모의 기업 탄생, 글로벌 공급망에서의 경쟁력 대폭 강화</li><li>일본 자동차 부품 산업 재편의 신호탄으로, EV 전환에 따른 부품사 생존 전략의 일환으로 해석</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">일본 자동차 핵심 부품(베어링) 업계의 대형 M&amp;A로 글로벌 자동차 공급망에 직접 영향. EV 전환기 부품사 재편 트렌드를 보여주는 중요 딜.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.autonews.com/manufacturing/an-usmca-tariffs-us-canada-talks-0512/" target="_blank" rel="noopener">Canada combats U.S. auto tariffs during USMCA review</a> — Automotive News
+<span class="note">(본문 165자로 단신 기준 미달. USMCA 재검토 과정에서 캐나다의 미국 자동차 관세 대응 전략을 다루는 중요 무역 이슈.)</span>      </li>
+      <li>
+        <a href="https://tech.ifeng.com/c/8t4rXtzFLPF" target="_blank" rel="noopener">新能源摧枯拉朽！4月份国内汽车销量前十名仅剩1款油车</a> — 凤凰网科技
+<span class="note">(본문 26자 단신. 중국 4월 자동차 판매 TOP10 중 내연기관차 1종만 남았다는 강렬한 신에너지차 전환 지표.)</span>      </li>
+      <li>
+        <a href="https://www.chosun.com/economy/auto/2026/05/13/ESOI7PST3BH6DKZV2G4LDS5FOA/" target="_blank" rel="noopener">50년간 자동차 누적 수출 7600만대…지난해 720억 달러 사상 최대 실적</a> — 조선일보
+<span class="note">(본문 82자 단신. 자동차의날 맥락에서 한국 자동차 수출 50년 이정표를 요약한 기사.)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>8</strong>건 스크랩 실패</div>
+      <div><strong>1</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 72건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>단신(본문 300자 미만): 16건 제외</li><li>동일 사건 중복(르노코리아 자동차날 표창 6건 → 1건, 울산·전국 자동차날 행사 5건 → 1건): 9건 제외</li><li>홍보성·무관(자동차극장 할인, 렌트카 프로모션, FIFA뮤지엄 등): 8건 제외</li><li>scrape_failed 및 본문 부재로 판단 불가: 8건 제외(일부 제목·요약으로 선별)</li><li>키워드 연관성 부족(삼성전자 파업, 청년교육 등): 5건 제외</li>    </ul>
+    <p>→ 후보 19건 중 15건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-13
+  </footer>
+
+</div>
+</body>
+</html>

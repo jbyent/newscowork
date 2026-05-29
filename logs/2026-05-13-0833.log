@@ -1,0 +1,13 @@
+
+=== keyword: 로봇산업 (lang=ko) ===
+  google rss entries: 102
+  google collected: 18
+  naver api items: 100
+[scrape error] https://www.korea.kr/news/policyNewsView.do?newsId=148964204&call_from=naver_news: ('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None))
+  naver collected: 30
+
+=== keyword: 휴머노이드 (lang=ko) ===
+  google rss entries: 102
+  google collected: 17
+  naver api items: 100
+  naver collected: 23

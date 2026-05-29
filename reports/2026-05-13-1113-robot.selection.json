@@ -1,0 +1,238 @@
+{
+  "date": "2026-05-13",
+  "time": "11:13 KST",
+  "keywords": ["로봇", "휴머노이드", "Robot"],
+  "hours": 24,
+  "total": 119,
+  "candidates": 28,
+  "articles": [
+    {
+      "title": "카카오모빌리티가 '로봇 플랫폼사'로 진화하는 이유",
+      "source_name": "지디넷코리아",
+      "domain": "zdnet.co.kr",
+      "url": "https://zdnet.co.kr/view/?no=20260513095613",
+      "published_at": "2026-05-13 10:26",
+      "summary": [
+        "카카오모빌리티가 로봇을 직접 제조하지 않고 이기종 로봇을 통합 제어하는 운영 플랫폼 사업에 집중 선언",
+        "택시 배차 알고리즘을 로봇 배정에 적용해 배송·청소·무인지게차·휴머노이드를 하나의 플랫폼으로 연결",
+        "로봇 산업의 무게추가 제조 중심에서 운영 중심으로 이동하는 패러다임 전환 분석"
+      ],
+      "reason": "로봇 서비스 플랫폼 사업 전략 심층 보도; 기존 모빌리티 역량을 로봇으로 전이하는 구체적 사업 모델 제시"
+    },
+    {
+      "title": "유진투자증권 \"로봇 산업의 시계, 다시 돌아간다\"",
+      "source_name": "로봇신문",
+      "domain": "www.irobotnews.com",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=46323",
+      "published_at": "2026-05-12 13:53",
+      "summary": [
+        "유진투자증권 103페이지 분량 로봇 산업 분석 보고서, 2026년을 휴머노이드 '초기 양산 원년'으로 규정",
+        "물리적 AI 기반 공장 자동화 확산, 로봇 공급망 확정으로 본격 산업화 시작 전망",
+        "휴머노이드 외 물류·의료·농업 로봇 수요도 빠르게 확대되는 다각화 흐름 조명"
+      ],
+      "reason": "로봇 산업 전반의 시장 분석·전망 보고서 기반 기사; 산업 동향 기준에 부합"
+    },
+    {
+      "title": "\"반도체 다음 타자\" 하루 새 18% 폭등…외인도 쓸어담았다",
+      "source_name": "다음뉴스",
+      "domain": "v.daum.net",
+      "url": "https://v.daum.net/v/20260513060217330",
+      "published_at": "2026-05-13 06:02",
+      "summary": [
+        "LG전자·두산로보틱스 등 주요 로봇주 하루 만에 18% 내외 급등, 외국인 투자자 집중 순매수",
+        "LG전자가 로봇 사업 가치를 재평가받으며 이달 누적 상승률 29%에 달하는 등 '로봇 대세론' 부각",
+        "코스피 반도체 약세 속 로봇 섹터가 새로운 테마로 부상하며 시장 주도"
+      ],
+      "reason": "로봇 섹터 투자 동향 분석; 기업별 주가 움직임과 외국인 투자 흐름 사실 보도"
+    },
+    {
+      "title": "[영상] \"2분 만에 침실 정리 끝\"…휴머노이드 로봇 2대의 협업",
+      "source_name": "다음뉴스",
+      "domain": "v.daum.net",
+      "url": "https://v.daum.net/v/20260512144302124",
+      "published_at": "2026-05-12 14:43",
+      "summary": [
+        "미국 피규어AI(Figure AI)가 휴머노이드 로봇 2대가 협업해 침실을 2분 안에 정리하는 영상 공개",
+        "코트 걸기·노트북 닫기·헤드폰 정리 등 다양한 가사 작업을 2대가 분업·협력 수행",
+        "휴머노이드 로봇의 가정용 서비스 실용화 가능성을 보여주는 최신 데모"
+      ],
+      "reason": "글로벌 휴머노이드 로봇 스타트업의 신기술 데모 보도; 신제품 발표 기준에 부합"
+    },
+    {
+      "title": "미래 가치 넘어 '돈 벌어다 주는 AI' 마키나락스에 기관투자자까지 몰렸다",
+      "source_name": "더퍼블릭",
+      "domain": "www.thepublic.kr",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=304208",
+      "published_at": "2026-05-13 11:34",
+      "summary": [
+        "피지컬 AI 기업 마키나락스, 코스닥 상장 IPO 수요예측서 1196대 1 경쟁률·증거금 13.9조원으로 올해 최대 기록",
+        "공장 설비·로봇 등 물리적 장비를 최적화하는 피지컬 AI 솔루션으로 실제 수익 창출 입증",
+        "오는 20일 코스닥 상장 예정, 국내외 기관 2427개사 참여로 피지컬 AI 투자 관심 입증"
+      ],
+      "reason": "국내 피지컬 AI·로봇 분야 스타트업 IPO 흥행 사실 보도; 투자 생태계 동향"
+    },
+    {
+      "title": "현대차, 휴머노이드 공장 실험 본격화…로보틱스 제조 전환 가속",
+      "source_name": "위키리크스한국",
+      "domain": "www.wikileaks-kr.org",
+      "url": "http://www.wikileaks-kr.org/news/articleView.html?idxno=187318",
+      "published_at": "2026-05-13 10:13",
+      "summary": [
+        "현대차그룹 메타플랜트 아메리카(HMGMA)에서 보스턴다이내믹스 아틀라스 휴머노이드 도입 검증 작업 본격화",
+        "현지 언론이 '인간과 로봇이 함께 일하는 미래 공장'으로 조명, 로봇 1000대 단순작업 투입 중",
+        "노조 반발·상용화 속도 등 변수 속에서도 제조업 피지컬 AI 전환 가속 전망"
+      ],
+      "reason": "현대차그룹 휴머노이드 제조 현장 도입 현황 사실 보도; 기업 동향 기준에 부합"
+    },
+    {
+      "title": "\"아틀라스·자율주행 독자개발...현대차, 휴머노이드 상용화 선두\" KB증권",
+      "source_name": "파이낸셜뉴스",
+      "domain": "www.fnnews.com",
+      "url": "https://www.fnnews.com/news/202605121747038781",
+      "published_at": "2026-05-13 05:59",
+      "summary": [
+        "KB증권, 현대차그룹을 완성차 업체 중 휴머노이드 상용화 최선두로 평가",
+        "보스턴다이내믹스가 2035년 연 150만대 판매·시장 점유율 10% 달성 전망",
+        "자율주행 독자 개발 병행으로 피지컬 AI 통합 역량에서 경쟁사 대비 차별화 부각"
+      ],
+      "reason": "주요 증권사의 현대차그룹 로보틱스 사업 심층 분석; 기업 전략 및 시장 전망 보도"
+    },
+    {
+      "title": "로봇산업진흥원, 휴머노이드 부품 실증·상용화 지원",
+      "source_name": "이데일리",
+      "domain": "www.edaily.co.kr",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03371846645448592&mediaCodeNo=257",
+      "published_at": "2026-05-13 08:32",
+      "summary": [
+        "한국로봇산업진흥원이 KTL·KETI와 협력해 휴머노이드 로봇 부품 실증·시험인증 지원 체계 구축",
+        "국내 중소 부품기업의 성능 검증과 사업화 지원 강화로 휴머노이드 공급망 내재화 목표",
+        "휴머노이드 시장 확대에 선제 대응하는 국내 로봇 생태계 조성 정책 현황"
+      ],
+      "reason": "국내 휴머노이드 부품 생태계 구축 정책 현황 보도; 산업 동향 기준에 부합"
+    },
+    {
+      "title": "Robot Orders Hold Steady in Q1 2026 as Demand Broadens Across Non-Automotive Industries",
+      "source_name": "Robotics Tomorrow",
+      "domain": "www.roboticstomorrow.com",
+      "url": "https://www.roboticstomorrow.com/news/2026/05/12/robot-orders-hold-steady-in-q1-2026-as-demand-broadens-across-non-automotive-industries/26555/",
+      "published_at": "2026-05-12 23:41",
+      "summary": [
+        "A3 data shows Q1 2026 robot orders held steady, with notable gains in life sciences, electronics, and food/consumer sectors beyond traditional automotive",
+        "Demand diversification signals a structural broadening of robotics adoption across industries",
+        "Report reinforces the multi-sector growth narrative for industrial automation in 2026"
+      ],
+      "reason": "미국 로봇 산업협회(A3) 공식 분기 통계 기반 시장 동향 보도; 자동차 이외 수요 확산 트렌드"
+    },
+    {
+      "title": "If You Have $650,000 and Don't Buy This Giant Mecha Robot You're a Fool",
+      "source_name": "WIRED",
+      "domain": "www.wired.com",
+      "url": "https://www.wired.com/story/unitree-gd01-mecha-robot/",
+      "published_at": "2026-05-13 07:51",
+      "summary": [
+        "China's Unitree Robotics unveiled the GD01, a $650,000 production-ready manned mecha robot that can transform between 2-legged and 4-legged configurations",
+        "The CEO piloted the robot in a viral video, smashing through a wall to demonstrate its strength and agility",
+        "Unitree, known for low-cost consumer robots, signals its move upmarket into large-scale industrial and professional applications"
+      ],
+      "reason": "중국 최대 로봇 기업 유니트리의 세계 최초 양산형 유인 메카 로봇 발표; 신제품 발표 기준에 부합"
+    },
+    {
+      "title": "农业机器人\"突围\"还需\"软硬兼施\"",
+      "source_name": "新浪财经",
+      "domain": "finance.sina.cn",
+      "url": "https://finance.sina.cn/tech/2026-05-13/detail-inhxsxzu9463971.d.html",
+      "published_at": "2026-05-13 10:45",
+      "summary": [
+        "딸기·사과·아스파라거스 수확용 농업 로봇 최신 개발 현황 소개, 소프트웨어와 하드웨어 동시 강화의 필요성 강조",
+        "중국 농업 로봇 시장의 기술 성숙도 부족 및 표준화 부재가 상용화의 주요 장벽으로 지적",
+        "전문가들은 농업 특성에 맞는 AI 소프트웨어 개발 없이는 하드웨어 발전만으로 한계가 있다고 강조"
+      ],
+      "reason": "중국 농업 로봇 산업의 현황과 상용화 과제를 종합 분석한 산업 동향 기사"
+    },
+    {
+      "title": "探营杭州国际具身机器人场景应用大赛",
+      "source_name": "新浪财经",
+      "domain": "finance.sina.cn",
+      "url": "https://finance.sina.cn/stock/jdts/2026-05-13/detail-inhxteis9462389.d.html",
+      "published_at": "2026-05-13 11:11",
+      "summary": [
+        "항저우에서 2026 국제 구현 로봇(具身机器人) 시나리오 응용 대회 탐방 취재 공개",
+        "인형 로봇·사족보행 로봇이 체육 경기·구조·순찰 등 실제 적용 시나리오에서 성능 경쟁",
+        "중국에서 구현 로봇의 실제 응용 場(씬) 확대를 위한 경쟁이 본격화하고 있음을 보여주는 현장 르포"
+      ],
+      "reason": "중국 구현 AI 로봇의 실제 응용 분야 경쟁 현황 현장 보도; 산업 동향 기준에 부합"
+    },
+    {
+      "title": "今年度最大級の産業用ロボット専門展 「ROBOT TECHNOLOGY JAPAN 2026」を6月11日から愛知県常滑市で開催",
+      "source_name": "下野新聞",
+      "domain": "www.shimotsuke.co.jp",
+      "url": "https://www.shimotsuke.co.jp/articles/-/1343487",
+      "published_at": "2026-05-12 13:00",
+      "summary": [
+        "일본 최대 규모 산업용 로봇 전문 전시회 ROBOT TECHNOLOGY JAPAN 2026이 6월 11~13일 아이치현 도코나메시에서 개최",
+        "전년 대비 참가 규모 확대, 272개사·1378소간 출전으로 역대 최대 규모 전망",
+        "산업용 로봇·자동화 시스템의 최신 기술 트렌드를 한자리에서 확인할 수 있는 정기 전문 행사"
+      ],
+      "reason": "일본 산업용 로봇 업계 최대 전시회 개최 발표; 로봇 산업 동향 정보 제공"
+    },
+    {
+      "title": "中国の人型ロボット業界でも｢内巻｣が始まった スマホ技術をロボットに転用した､中国ハイテク産業のダイナミズム",
+      "source_name": "東洋経済オンライン",
+      "domain": "toyokeizai.net",
+      "url": "https://toyokeizai.net/articles/-/943984",
+      "published_at": "2026-05-13 06:04",
+      "summary": [
+        "중국 인형 로봇(휴머노이드) 업계에서도 스마트폰 산업과 같은 '내권(내부 과잉 경쟁)' 현상이 시작",
+        "스마트폰 기술을 로봇에 전용하는 중국 하이테크 산업의 특성이 빠른 가격 하락과 대량 공급으로 이어짐",
+        "중국 인형 로봇의 글로벌 경쟁력이 부상하면서 한국·일본 로봇 산업에 미치는 영향에 주목"
+      ],
+      "reason": "중국 휴머노이드 로봇 산업 과잉 경쟁 분석; 글로벌 로봇 산업 지형 변화 트렌드 보도"
+    },
+    {
+      "title": "渋谷「ペッパーパーラー」営業終了 月1万人超を集客した「ロボット共生空間」人気の秘密と軌跡",
+      "source_name": "ロボスタ",
+      "domain": "robotstart.info",
+      "url": "https://robotstart.info/article/2026/05/13/381875.html",
+      "published_at": "2026-05-13 09:30",
+      "summary": [
+        "소프트뱅크 Pepper 로봇 기반의 시부야 '페퍼 파를러(Pepper PARLOR)'가 2026년 5월 6일 영업 종료",
+        "월 1만 명 이상 집객한 로봇 공생 공간으로, 서비스 로봇 사회 실증의 상징적 장소였음",
+        "서비스 로봇의 대중화 가능성과 한계를 동시에 보여준 페퍼 사례의 성과와 과제 심층 정리"
+      ],
+      "reason": "일본 대표 서비스 로봇 사업의 종료를 통한 서비스 로봇 산업 현황 분석; 사실 보도 기준"
+    }
+  ],
+  "additional": [
+    {
+      "title": "코스모로보틱스, 코스닥 데뷔 후 '광풍'… 3거래일 만에 시총 1.3조 돌파",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=304210",
+      "source": "더퍼블릭",
+      "note": "웨어러블 재활 로봇 기업 코스모로보틱스 코스닥 첫날 따따블, 피지컬 AI 대장주 등극 가능성"
+    },
+    {
+      "title": "中 유니트리 IPO 추진…휴머노이드 산업 성장성 시험대",
+      "url": "https://www.hankyung.com/article/202605132657i",
+      "source": "한국경제",
+      "note": "세계 최대 로봇 제조사 유니트리 IPO 추진 소식, 휴머노이드 시장 성장 가늠자"
+    },
+    {
+      "title": "긴트, 한화에어로스페이스 피지컬 AI 사업 참여…스마트 농업에서 방산 로봇 진입",
+      "url": "https://www.etnews.com/20260513000158",
+      "source": "전자신문",
+      "note": "에그테크 스타트업 긴트가 한화에어로스페이스 피지컬 AI 프로그램 참여로 방산 로봇 시장 도전"
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 10,
+    "blocked": 2,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "본문 < 300자 (단신): 22건 제외",
+    "스크랩 실패/차단 (본문 없음): 12건 제외",
+    "로봇 키워드 무관 기사 (부동산·정치·AI과제 등): 8건 제외",
+    "동일 사건 중복 대표 1건 선택 (카카오모빌리티 7건→1건, 유니트리GD01 ko/en 5건→2건, 현대차공장 4건→1건): 14건 제외",
+    "최종 추천 15건 선정 (ko 8건, en 2건, zh 2건, ja 3건)"
+  ]
+}

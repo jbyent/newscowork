@@ -1,0 +1,472 @@
+{
+  "date": "2026-05-28",
+  "time": "07:05 KST",
+  "keywords": ["electric vehicle", "autonomous driving", "automotive"],
+  "hours": 24,
+  "total": 200,
+  "candidates": 189,
+  "articles": [
+    {
+      "title": "Ferrari aims to prove doubters wrong after divisive EV debut",
+      "title_ko": "페라리, 논란의 첫 전기차 데뷔 후 회의론자들 설득 나서",
+      "source_name": "Reuters",
+      "domain": "www.reuters.com",
+      "url": "https://www.reuters.com/business/autos-transportation/ferrari-aims-prove-doubters-wrong-after-divisive-ev-debut-2026-05-27/",
+      "published_at": "2026-05-28 01:21",
+      "summary": [
+        "페라리가 첫 순수 전기차 루체(Luce)를 로마에서 공개했으나 주가가 약 5% 하락하며 시가총액 50억 달러 이상이 증발했고, 디자인과 브랜드 정체성을 둘러싼 투자자·팬 반발이 거셈",
+        "루체는 1,036마력, 가격 약 64만~64만5천 달러, 디자이너는 마크 뉴슨(Marc Newson)이며 4도어 그랜드 투어러 형태로 전통적 페라리 슈퍼카 실루엣에서 탈피",
+        "CEO 베네데토 비냐(Benedetto Vigna)는 회의론자들을 설득하겠다며 루체가 장기 전동화 전략의 핵심임을 강조"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 페라리 첫 EV 출시 및 시장 반응·투자자 반발 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "After Ferrari Luce backlash, Lamborghini CEO says canceling its own EV was the right choice",
+      "title_ko": "페라리 루체 반발 이후, 람보르기니 CEO '자사 EV 취소는 옳은 결정'",
+      "source_name": "CNBC",
+      "domain": "www.cnbc.com",
+      "url": "https://www.cnbc.com/2026/05/27/ferrari-luce-backlash-lamborghini-ceo-ev.html",
+      "published_at": "2026-05-28 02:57",
+      "summary": [
+        "람보르기니 CEO 슈테판 빈켈만(Stephan Winkelmann)은 순수 EV 개발 계획을 취소하고 PHEV 전략에 집중하기로 한 결정이 \"올바른 방향\"이라고 밝힘",
+        "페라리 루체의 시장 냉담한 반응이 기폭제가 돼 럭셔리 수퍼카 브랜드의 전동화 속도와 방식에 대한 논쟁이 재점화됨",
+        "람보르기니는 현재 PHEV 모델(우라칸 STO-E, 레부엘토 등)을 중심으로 전동화 전환 중이며 완전 배터리 전기차는 배제한 상태"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 람보르기니 전략 결정 및 경쟁사 EV 반응 관련 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Waymo suspends robotaxi service in 6 cities after floodwater incidents",
+      "title_ko": "홍수 사고 후 웨이모, 6개 도시 로보택시 서비스 일시 중단",
+      "source_name": "UPI",
+      "domain": "www.upi.com",
+      "url": "https://www.upi.com/Top_News/US/2026/05/27/waymo-floodwaters/6531779913851/",
+      "published_at": "2026-05-28 05:35",
+      "summary": [
+        "웨이모는 폭우·홍수 대응으로 애틀랜타, 내슈빌, 샌안토니오, 휴스턴, 댈러스, 오스틴 등 6개 도시에서 로보택시 서비스를 일시 중단; 애틀랜타에서는 차량이 침수 도로를 반복 진입하는 영상이 공개됨",
+        "4월 20일 샌안토니오에서는 웨이모 무인차량이 살라도 크릭(Salado Creek)으로 휩쓸린 사고 발생(탑승자 없음, 부상 없음); NHTSA가 약 3,800대 리콜을 확인함",
+        "웨이모는 소프트웨어 안전장치를 추가해 폭우·산발적 침수 예보 시 운행을 제한하는 방식으로 기상 대응 운영 체계를 강화한다고 발표"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 웨이모의 홍수 관련 서비스 중단, NHTSA 리콜, 소프트웨어 대응 사실 보도"
+    },
+    {
+      "title": "Waymo's cars reach Virginia, with human drivers behind the wheel",
+      "title_ko": "웨이모, 인간 운전자와 함께 버지니아주 진출",
+      "source_name": "The Verge",
+      "domain": "www.theverge.com",
+      "url": "https://www.theverge.com/transportation/938075/waymo-virginia",
+      "published_at": "2026-05-27 23:05",
+      "summary": [
+        "웨이모 차량들이 버지니아주 알링턴과 알렉산드리아에서 인간 운전자가 탑승한 채 도로 매핑을 시작했으며, 버지니아주는 아직 자율주행차 운행을 허용하지 않음",
+        "버지니아주의 자율주행 관련 법안이 논의 중인 가운데 웨이모는 워싱턴 D.C. 근교 확장을 준비 중",
+        "웨이모는 최근 홍수 사고, 프리웨이 서비스 일시 중단 등 일련의 운영 이슈에도 불구하고 신규 시장 진출을 지속하고 있음"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 웨이모의 버지니아 매핑 착수 및 D.C. 인근 확장 준비"
+    },
+    {
+      "title": "Pony.ai Q1 2026 Financial Results: Robotaxi Quarterly Revenue Hits Record High, Raises Full-Year Targets",
+      "title_ko": "포니AI Q1 2026 실적: 로보택시 분기 매출 역대 최고, 연간 목표 상향",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "https://autonews.gasgoo.com/articles/market-industry/ponyai-q1-2026-financial-results-robotaxi-quarterly-revenue-hits-record-high-raises-full-year-targets-2059600479305392128",
+      "published_at": "2026-05-27 20:40",
+      "summary": [
+        "포니AI Q1 2026 총매출 2억3,600만 위안(+145% YoY); 로보택시 부문 매출 5,912만 위안(+395% YoY) — 이미 2025년 연간 로보택시 매출(1억1,600만 위안)의 절반 이상을 1분기에 돌파",
+        "2026년 연간 로보택시 매출 목표를 2025년 대비 3.5배(기존 3배)로 상향, 플릿 규모 목표도 3,500대 이상(기존 3,000대)으로 상향; 5월 유료 주문 주간 평균은 1월 대비 119% 증가",
+        "운영 국가 9개국(중국·크로아티아·카타르·싱가포르·한국 등); 2027년까지 국내 로보택시 총비용(차량+배터리+자율주행 키트) 23만 위안 이하로 낮추겠다는 원가 목표 공개"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 분기 실적 데이터 및 연간 목표 상향 사실 보도"
+    },
+    {
+      "title": "Tesla Appears To Be Winding Down Unsupervised Robotaxi Operations in Austin, Dallas, and Houston",
+      "title_ko": "테슬라, 오스틴·달라스·휴스턴 무감독 로보택시 운영 축소 조짐",
+      "source_name": "autoevolution",
+      "domain": "www.autoevolution.com",
+      "url": "https://www.autoevolution.com/news/tesla-appears-to-be-winding-down-unsupervised-robotaxi-operations-in-austin-dallas-and-houston-270593.html",
+      "published_at": "2026-05-27 23:38",
+      "summary": [
+        "테슬라가 오스틴, 달라스, 휴스턴에서 운영 중이던 FSD 기반 무감독 로보택시 서비스를 점진적으로 축소하고 있는 것으로 포착됨",
+        "이는 달라스 지역에서 사이버캡(Cybercab) 플릿 확장이 보고되는 것과 동시에 진행 중이어서, 현행 FSD 서비스에서 전용 하드웨어 기반 로보택시로의 전략 전환 가능성을 시사",
+        "웨이모의 텍사스 서비스 일시 중단과 맞물려 자율주행 차량의 극단적 기상 조건 대응 역량이 업계 과제로 부각됨"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 테슬라 로보택시 운영 변화 [본문 미수집]"
+    },
+    {
+      "title": "EU: EV Market Share Climbs to 19.7% as Hybrid Demand Surges",
+      "title_ko": "EU 전기차 시장점유율 19.7% 돌파, 하이브리드 수요도 급증",
+      "source_name": "Electric Cars Report",
+      "domain": "electriccarsreport.com",
+      "url": "https://electriccarsreport.com/2026/05/eu-ev-market-share-hits-19-7-in-2026-as-petrol-car-sales-continue-decline/",
+      "published_at": "2026-05-28 03:43",
+      "summary": [
+        "2026년 1~4월 EU BEV 시장점유율 19.7%(74만6,899대, +33.8% YoY); 이탈리아 +73.1%, 프랑스 +48.2%, 독일 +41.3%로 빠른 성장 기록",
+        "하이브리드가 38.2%(144만7,864대)로 가장 큰 파워트레인 점유율 유지; PHEV는 9.6%(36만4,067대, +26%)로 증가",
+        "휘발유+경유차 합산 점유율 30.2%로 급감(전년 동기 38.1%); 휘발유 -17.7%, 경유 -16.1% 각각 감소"
+      ],
+      "reason": "산업 동향 (사실 근거) — ACEA 공식 통계 기반 EU 전기차 시장 누적 점유율 분석"
+    },
+    {
+      "title": "ACEA: Battery-electric car registrations jump 38% in April",
+      "title_ko": "ACEA: 4월 유럽 순수전기차 등록 38% 급증",
+      "source_name": "electrive",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/27/acea-battery-electric-car-registrations-jump-38-in-april/",
+      "published_at": "2026-05-27 18:08",
+      "summary": [
+        "4월 EU BEV 등록 20만117대(+37.7% YoY); 스웨덴 BEV 점유율 81.9%, 이탈리아 +98.8%, 독일 64,350대(+41.3%); 테슬라 EU 4월 9,169대(+67.2% YoY)",
+        "PHEV +16.4%(9만5,565대); 하이브리드(풀·마일드 포함) +12%(35만9,056대); 휘발유 -16.3%(21만8,485대), 경유 -17.1%(7만3,982대)",
+        "1~4월 누적 BEV 등록 74만6,899대로 시장점유율 15.3%→19.7% 상승; EU 전체 승용차 시장은 +4.2% 성장"
+      ],
+      "reason": "산업 동향 (사실 근거) — ACEA 공식 통계 기반 4월 단월 BEV 등록 데이터 심층 분석"
+    },
+    {
+      "title": "China's EV exports surge 40 percent in April",
+      "title_ko": "4월 중국 전기차 수출 40% 급증",
+      "source_name": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april",
+      "published_at": "2026-05-27 14:36",
+      "summary": [
+        "블룸버그 집계 데이터에 따르면 중국의 4월 전기차 수출이 전년 동월 대비 40% 급증",
+        "지역별로 아시아가 최대 목적지이며 유럽, 중남미 순서로 수요가 높음; 중동 분쟁으로 인한 수요 증가도 수출 성장에 기여한 것으로 파악됨",
+        "EU의 최대 45% 관세에도 불구하고 중국 EV 수출이 증가세를 유지하며 글로벌 완성차업계의 경쟁 압박이 심화됨"
+      ],
+      "reason": "산업 동향 (사실 근거) — 블룸버그 통계 기반 중국 EV 수출 현황 [본문 미수집]"
+    },
+    {
+      "title": "Xiaomi EV Delivers Over 80,000 Units in Q1 2026, Automotive Business Revenue Reaches 19 Billion Yuan",
+      "title_ko": "샤오미 전기차, 2026 Q1 8만 대 이상 인도·자동차 매출 190억 위안 달성",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "https://autonews.gasgoo.com/articles/ev/xiaomi-ev-delivers-over-80000-units-in-q1-2026-automotive-business-revenue-reaches-19-billion-yuan-2059593584695898113",
+      "published_at": "2026-05-27 20:17",
+      "summary": [
+        "샤오미 Q1 2026 EV 인도 8만856대(+6.6% YoY); 스마트 EV·AI 혁신 사업 부문 매출 199억 위안(+6.9% YoY); 4월 23일 기준 누적 인도 65만5천 대 돌파",
+        "SU7가 2~4월 20만 위안 이상 순수전기 세단 부문 1위 유지; YU7 GT가 뉘르부르크링 노르트슐라이페 SUV 랩 레코드 7분22.755초 기록",
+        "유럽 R&D 센터 설립(포르쉐·람보르기니·메르세데스·BMW 출신 인재 채용); VLA+세계모델+잠재공간 추론을 통합한 OneVL 아키텍처를 업계 최초로 공개"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 분기 실적, 모델별 시장 성과, 기술 전략 사실 보도"
+    },
+    {
+      "title": "Trends in electric cars – Global EV Outlook 2026",
+      "title_ko": "IEA 글로벌 EV 아웃룩 2026: 전기차 트렌드 분석",
+      "source_name": "IEA",
+      "domain": "www.iea.org",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars",
+      "published_at": "2026-05-28 00:45",
+      "summary": [
+        "국제에너지기구(IEA)가 연례 글로벌 EV 아웃룩 2026을 발간, 전세계 전기차 판매·시장점유율·배터리 비용·충전 인프라·정책 동향을 종합 분석",
+        "IEA 추정 기준 중국 소형 전기 SUV 생산단가는 주요 선진국 대비 30% 이상 저렴하며, 이를 배경으로 중국이 글로벌 EV 공급망의 핵심 허브로 자리잡음",
+        "2025년 전세계 EV 판매 2,000만 대 이상으로 추정되며, 2026년 판은 각국별 현황과 2030년 이후 시나리오를 업데이트"
+      ],
+      "reason": "산업 동향 (사실 근거) — IEA 공신력 기관 연례 보고서 [본문 미수집]"
+    },
+    {
+      "title": "China unveils new blueprint that could reshape global EV and AI standards",
+      "title_ko": "중국, 글로벌 EV·AI 표준 재편 가능한 새 자동차 산업 청사진 발표",
+      "source_name": "South China Morning Post",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/economy/china-economy/article/3355063/china-unveils-auto-industry-blueprint-set-ev-ai-vehicle-and-semiconductor-standards",
+      "published_at": "2026-05-27 22:30",
+      "summary": [
+        "중국 공업정보화부가 2026년 자동차 표준화 업무계획을 발표, 차량용 반도체·AI·배터리·자율주행·저탄소 등 핵심 기술에 대한 국내 기술 요건 강화 및 국제 표준 선도를 목표로 제시",
+        "자동화 주행 시스템의 AI 모델 테스트·보안 요건 규칙화, 대형 자동차 AI 모델(End-to-End) 가이드라인 개발, 전고체 배터리·충전 시스템 표준 가속화 포함",
+        "중국은 UN 자동차 규정 참여 심화, 신규 국제 표준 적극 추진, 국제 자동차 과학기술 기구 설립 지원을 통해 글로벌 표준 주도권 확대를 노림"
+      ],
+      "reason": "산업 동향 — 중국 정부의 전기차·자율주행·반도체 표준화 전략 발표; 글로벌 산업 규정에 중대한 영향"
+    },
+    {
+      "title": "Stellantis bets big on Silicon Valley start-ups to modernize vehicle software",
+      "title_ko": "스텔란티스, 차량 소프트웨어 현대화 위해 실리콘밸리 스타트업에 대규모 베팅",
+      "source_name": "Detroit Free Press",
+      "domain": "www.freep.com",
+      "url": "https://www.freep.com/story/money/cars/stellantis/2026/05/27/stellantis-software-strategy-applied-intuition-silicon-valley/90267896007/",
+      "published_at": "2026-05-28 03:00",
+      "summary": [
+        "스텔란티스 FaSTLAne 2030 전략은 2030년까지 약 700억 달러 투자, 60개 신모델·50개 리프레시, 29개 BEV 모델 포함; 퀄컴(ADAS), 영국 Wayve(도어투도어 자율주행), Applied Intuition 등 AI 스타트업들과 핵심 파트너십 체결",
+        "중국 EV 업체들의 공세에 맞서 소프트웨어 정의 차량(SDV) 전환을 위해 실리콘밸리 방식의 소프트웨어 개발 문화를 도입하는 전략",
+        "Applied Intuition은 스텔란티스의 핵심 AI·자율주행 시스템 개발에 참여하며, Wayve는 \"대규모 감독 자율주행\" 기능을 스텔란티스 차량에 탑재할 계획"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 스텔란티스의 구체적 투자 규모·전략 파트너십 및 신규 계약 사실 보도"
+    },
+    {
+      "title": "Stellantis to build next-generation electric vehicles in Mulhouse",
+      "title_ko": "스텔란티스, 프랑스 뮬루즈 공장에 차세대 전기차 생산 10억 유로 투자",
+      "source_name": "electrive",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/27/stellantis-to-build-next-generation-electric-vehicles-in-mulhouse/",
+      "published_at": "2026-05-27 18:36",
+      "summary": [
+        "마크롱 프랑스 대통령이 전기화 정상회의(Élysée Palace)에서 스텔란티스가 2029년부터 뮬루즈 공장에 10억 유로 이상을 투자해 차세대 전기차를 생산한다고 발표; 공장은 현재 연간 13만5천대 생산(코로나 이전 20만대 대비 50% 수준)",
+        "프랑스 국가 전기화 로드맵: 2030년까지 신차의 3분의 2를 전기차로, 연간 100만 대 생산 목표; 중거리 이상 고속 충전소 3만 개(화물차 8천 개 포함) 2035년까지 구축 계획",
+        "스텔란티스는 공식 확인 전이나 현재 \"뮬루즈 공장 미래를 검토 중\"이라고 밝혔으며, FaSTLAne 2030 계획에는 29개 BEV 모델이 포함됨"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 스텔란티스 프랑스 생산 투자 발표 및 프랑스 국가 전기화 전략 사실 보도"
+    },
+    {
+      "title": "Trump administration permits Volvo to keep selling connected cars in the US",
+      "title_ko": "트럼프 행정부, 볼보의 미국 커넥티드카 판매 허용",
+      "source_name": "TechCrunch",
+      "domain": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/",
+      "published_at": "2026-05-27 07:55",
+      "summary": [
+        "트럼프 행정부가 중국 지리(Geely Holdings) 계열사인 볼보에 커넥티드카 미국 판매를 계속할 수 있도록 면제를 허용함",
+        "이로써 볼보는 미국 사우스캐롤라이나 공장 확장 계획을 추진할 수 있게 됐으며, 중국 연계 기업에 대한 커넥티드차 규제의 예외 사례로 주목받음",
+        "미국 정부는 자국 도로 및 인프라 데이터 보안을 이유로 중국 연계 커넥티드차에 대한 규제를 강화해왔으나, 볼보와 같은 서구 브랜드에는 유연성을 적용"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 볼보의 규제 면제 및 미국 공장 확장 결정 [본문 미수집]"
+    },
+    {
+      "title": "Solid-state battery maker ProLogium to go public in $3.8 billion deal",
+      "title_ko": "전고체 배터리 업체 프로로지움, 38억 달러 규모 IPO 추진",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/ev/batteries/ane-prologium-public-offer-0527/",
+      "published_at": "2026-05-27 22:48",
+      "summary": [
+        "대만 전고체 배터리 스타트업 프로로지움(ProLogium Technology)이 38억 달러 규모 SPAC IPO를 통해 기업공개를 추진; 차세대 배터리 기업의 증시 상장 행렬에 합류",
+        "프로로지움은 현재 프랑스 됭케르크(Dunkirk)에 유럽 전기차 공급을 위한 공장을 건설 중이며 메르세데스-벤츠 등 주요 OEM과 파트너십을 보유",
+        "전고체 배터리는 에너지 밀도·안전성에서 기존 리튬이온 배터리를 크게 앞서는 차세대 기술로, 양산 실현 여부가 EV 시장의 핵심 변수"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 전고체 배터리 기업의 IPO 계획 및 유럽 공장 건설 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Facing Chinese rivals, Hyundai accelerates robotaxi plans and cost cuts",
+      "title_ko": "중국 경쟁사에 맞서 현대차, 로보택시 계획 가속화·원가절감 추진",
+      "source_name": "Digitimes",
+      "domain": "www.digitimes.com",
+      "url": "https://www.digitimes.com/news/a20260527PD219/hyundai-robotaxi-cost-automakers-price-war.html",
+      "published_at": "2026-05-27 15:14",
+      "summary": [
+        "현대차그룹이 중국 완성차업체들의 글로벌 가격 전쟁에 대응해 자율주행 모빌리티 진출을 가속화하는 동시에 공급업체에 대한 대규모 원가절감을 요구하는 양면 전략을 추진 중",
+        "원가 절감 강도는 현대차의 제조 생태계 구조를 재편할 수준으로, 협력사들의 수익성과 공급망에 큰 영향을 미칠 것으로 예상됨",
+        "자율주행 모빌리티 가속 전략은 웨이모·포니AI 등 선발주자에 비해 뒤처진 자율주행 경쟁력을 중장기적으로 보완하기 위한 포석으로 분석됨"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 현대차의 대중국 전략 대응(로보택시+원가절감) 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Rivian Poured Over $229M Into Autonomy R&D in Q1, CEO Says",
+      "title_ko": "리비안, Q1에 자율주행 R&D에 2억 2,900만 달러 이상 투입",
+      "source_name": "eletric-vehicles.com",
+      "domain": "eletric-vehicles.com",
+      "url": "https://eletric-vehicles.com/rivian/rivian-poured-over-229m-into-autonomy-rd-in-q1-ceo-says/",
+      "published_at": "2026-05-27 20:49",
+      "summary": [
+        "리비안 Q1 2026 총 R&D 지출 4억5,800만 달러(+20% YoY); CEO 스캐링지는 자율주행이 \"압도적 대다수\"를 차지한다고 밝혀 분기 자율주행 R&D 투자액이 2억2,900만 달러 이상임을 시사",
+        "젠2 자율주행 플랫폼은 풀 신경망/엔드투엔드 방식으로 처음부터 재설계; 대형 주행 모델(LDM) 기반 포인트-투-포인트 핸즈프리 주행을 2026년 말 R2·R1 젠2 차량에 제한 출시 예정",
+        "우버와 2031년까지 25개 도시에 5만 대 자율주행 R2 로보택시 배치 계약; VW 조인트벤처로 2026년 20억 달러 수령 예정; 소프트웨어·서비스 매출 2026년 약 60% 성장 가이던스"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 리비안의 자율주행 R&D 투자 규모·기술 로드맵·파트너십 사실 보도"
+    },
+    {
+      "title": "High gas prices helping Honda sell more hybrids as it chases 10% share",
+      "title_ko": "고유가가 혼다 하이브리드 판매 견인, 시장점유율 10% 목표",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/honda/an-honda-tftt-lance-woelfer-0527/",
+      "published_at": "2026-05-28 03:20",
+      "summary": [
+        "혼다 브랜드 Q1 2026 판매에서 하이브리드 비중이 약 3분의 1(~33%)을 차지했으며, 연간 내내 이 비율이 유지될 것으로 전망",
+        "고유가를 배경으로 혼다는 하이브리드를 미국 시장점유율 10% 달성의 핵심 동력으로 보고 하이브리드 라인업 확대를 추진 중",
+        "이 추세는 연비·비용 양면에서 하이브리드가 순수 EV보다 실용적이라는 미국 소비자 인식이 고유가 환경에서 강화되고 있음을 반영"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 혼다 Q1 하이브리드 판매 비중 및 시장점유율 전략 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Kongsberg Automotive to close Shanghai and Shiyan shops",
+      "title_ko": "콩스베르그 오토모티브, 중국 상하이·스야오 공장 폐쇄",
+      "source_name": "Just Auto",
+      "domain": "www.just-auto.com",
+      "url": "https://www.just-auto.com/news/kongsberg-automotive-china-consolidation/",
+      "published_at": "2026-05-28 02:51",
+      "summary": [
+        "노르웨이 자동차 부품업체 콩스베르그 오토모티브(KA)가 상하이·스야오 공장을 5월 30일까지 단계적으로 폐쇄하고 모든 중국 생산을 우시(Wuxi) 제조·기술센터로 통합",
+        "2025년 KA의 상하이 JV(KAMS) 지분 완전 인수 이후 거버넌스 강화 차원의 구조조정; 우시 통합으로 비용 경쟁력·엔지니어링 역량 개선 기대",
+        "FY2025 매출 7억1,280만 유로(-9.5% YoY); Q1 2026 매출 1억7,960만 유로(-5.4%), 그러나 영업이익 550만 유로(전년 동기 220만 유로)로 개선; 약 150명 감원을 포함한 연간 1,500만 유로 절감 계획 거의 완료"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 자동차 부품 공급업체의 중국 구조조정 일정 및 재무 데이터 사실 보도"
+    },
+    {
+      "title": "Nuro Shows Lucid Robotaxi in Testing as Bay Area Launch Looms",
+      "title_ko": "누로, 루시드 로보택시 테스트 영상 공개…베이 에어리어 상용화 임박",
+      "source_name": "eletric-vehicles.com",
+      "domain": "eletric-vehicles.com",
+      "url": "https://eletric-vehicles.com/nuro/nuro-shows-lucid-robotaxi-in-testing-as-bay-area-launch-looms-video/",
+      "published_at": "2026-05-28 00:59",
+      "summary": [
+        "누로(Nuro)가 캘리포니아 마운틴뷰 도심에서 루시드 그래비티(Gravity) 기반 로보택시가 자율주행하는 영상을 공개; 엔비디아 DRIVE AGX Thor 컴퓨터, 솔리드스테이트 라이다·레이다·카메라 탑재; 베이 에어리어 상용 서비스는 2026년 말 목표",
+        "이달 캘리포니아 DMV 무인 테스트 허가(루시드 그래비티 차량 포함으로 확장)와 CPUC 승객 탑승 시범 허가를 동시 취득; 현재 루시드 그래비티 엔지니어링 테스트 차량 75대 배치",
+        "우버가 루시드 구매 약정을 3만5천 대(기존 2만 대)로 증가, 총 루시드 투자액 5억 달러로 확대; 우버의 전체 자율주행 파트너 투자 약정 합계는 100억 달러 초과"
+      ],
+      "reason": "신제품 발표 (객관 정보 포함) — 자율주행 상용화 준비 현황, 규제 허가 및 투자 규모 사실 보도"
+    },
+    {
+      "title": "The world's carmakers are struggling to compete with China",
+      "title_ko": "세계 완성차업체, 중국과의 경쟁에서 고전",
+      "source_name": "BBC",
+      "domain": "www.bbc.com",
+      "url": "https://www.bbc.com/news/articles/c4g8vg72z43o",
+      "published_at": "2026-05-28 07:00",
+      "summary": [
+        "중국 내 외국 브랜드 시장점유율이 2020년 64%에서 2026년 32%로 급락; 화웨이 Maextro S800이 10만 달러 이상 세단에서 포르쉐 파나메라+BMW 7시리즈 합산 판매를 넘어섰으며, 샤오미는 76초에 한 대꼴로 EV를 생산",
+        "IEA 추정 기준 중국 소형 전기 SUV 생산단가는 선진국 대비 30% 저렴; 중국은 315개 이상 수출 제품 카테고리에서 세계 1위(2016년 163개); 대규모 국가 보조금이 경쟁력의 토대",
+        "VW은 샤오펑 소프트웨어 아키텍처에 7억 달러를 지불, 스텔란티스는 동풍과 10억 달러 합작 계약, GM은 중국 사업 수십억 달러 손상차손 인식·Q1 중국 판매 21% 감소 등 대비 엇갈린 대응"
+      ],
+      "reason": "산업 동향 (사실 근거) — BBC 현장 취재 + 복수 기업 실적·통계 기반 글로벌 자동차 시장 구조 변화 분석"
+    },
+    {
+      "title": "Autonomous e-bus by Karsan collides with tram in Gothenburg",
+      "title_ko": "카르산 자율주행 전기버스, 예테보리에서 트램과 충돌",
+      "source_name": "electrive",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/27/autonomous-e-bus-by-karsan-collides-with-tram-in-gothenburg/",
+      "published_at": "2026-05-27 21:23",
+      "summary": [
+        "예테보리 169번 노선에서 운행 시작 1시간 만에 카르산 e-ATAK 자율주행 전기버스(Adastec 자율주행 시스템 탑재)가 뒤따르던 트램과 충돌; 부상자 없음, 도로 약 2시간 통제",
+        "카르산 측은 자율주행 시스템은 정상 작동했으며 충돌은 트램이 충분한 안전거리를 유지하지 못해 발생한 교통사고라고 주장; 원인 조사 진행 중",
+        "독일 하노버에서 동일 모델 테스트 주행이 이번 사고로 이번 주 전면 취소됨; 노르웨이 스타방에르에서는 같은 e-ATAK이 안전 운전자 없이도 운행 허가를 받은 상태"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 자율주행 버스 첫날 사고 및 유럽 AV 공공운행 현황 사실 보도"
+    },
+    {
+      "title": "Samsung Foundry Chiplet Platform Eyes 2027 Production for Robotics, Automotive AI",
+      "title_ko": "삼성 파운드리 칩렛 플랫폼, 2027년 로봇·자동차 AI 양산 목표",
+      "source_name": "Tech Times",
+      "domain": "www.techtimes.com",
+      "url": "https://www.techtimes.com/articles/317234/20260527/samsung-foundry-chiplet-platform-eyes-2027-production-robotics-automotive-ai.htm",
+      "published_at": "2026-05-28 00:33",
+      "summary": [
+        "삼성 파운드리와 케이던스(Cadence)가 로봇공학·자동차 AI용 사전 검증된 칩렛 플랫폼을 2027년 초 테이프아웃하고, 삼성 5nm(SF5A) 공정에서 2027년 하반기 양산을 목표로 추진",
+        "칩렛 방식은 OEM이 ADAS·자율주행에 최적화된 컴퓨팅 모듈을 사전 검증된 빌딩블록으로 빠르게 조립할 수 있어 개발 기간 단축과 리스크 저감에 유리",
+        "자동차 AI 반도체 수요 급증에 맞춰 삼성 파운드리가 핵심 공급 위치를 선점하려는 전략으로, Physical AI 구현의 핵심 인프라 역할 기대"
+      ],
+      "reason": "산업 동향 — 자동차 AI 반도체 공급망; 삼성-캐던스 칩렛 협력 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Elektrobit and ETAS debut integrated ADAS software foundation at Automotive Engineering Exposition 2026",
+      "title_ko": "엘렉트로비트·ETAS, 통합 ADAS 소프트웨어 플랫폼 요코하마에서 공개",
+      "source_name": "PR Newswire",
+      "domain": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/elektrobit-and-etas-debut-integrated-adas-software-foundation-at-automotive-engineering-exposition-2026-302782245.html",
+      "published_at": "2026-05-27 22:00",
+      "summary": [
+        "엘렉트로비트(Elektrobit)와 ETAS(Bosch 자회사)가 EB corbos Linux for Safety Applications(ASIL-B 준수)와 ETAS Vehicle Software Platform Suite ADAS 프로파일을 통합한 완전 사전-통합 ADAS 소프트웨어 파운데이션을 JSAE 요코하마 전시회에서 공개",
+        "OEM·1차 공급사는 OS+미들웨어 개별 조달 대비 통합 리스크를 줄이고 개발 속도를 높일 수 있으며, 현재 차량 소프트웨어 스택에 즉시 도입해 조기 양산 평가 가능",
+        "안전 지원 Linux가 자동차급 결정론적 미들웨어와 결합돼 ADAS 기반 플랫폼으로 기능함을 입증, 소프트웨어 정의 차량의 개방형 운영체제 전환을 촉진"
+      ],
+      "reason": "신제품 발표 (객관 정보 포함) — B2B ADAS 소프트웨어 플랫폼 출시; 기술 사양 및 목표 고객군 명확"
+    },
+    {
+      "title": "China to invest $1.1 billion in Serbia in car parts, AI, robots",
+      "title_ko": "중국, 세르비아에 11억 달러 규모 자동차부품·AI·로봇 투자",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/technology/ane-chinese-invest-serbia-0527/",
+      "published_at": "2026-05-27 23:12",
+      "summary": [
+        "중국 기업 20개 이상이 7월부터 세르비아에 총 11억 달러를 투자해 자동차 부품, AI, 로봇 생산을 시작할 예정",
+        "세르비아는 EU 관세(최대 45%) 우회 가능성과 저렴한 노동력을 배경으로 중국의 유럽 자동차 공급망 교두보로 부상 중",
+        "이는 EU 역내 진출을 위한 중국 자동차 부품·기술 기업들의 동유럽 거점 확보 전략의 일환으로 분석됨"
+      ],
+      "reason": "산업 동향 — 중국의 유럽 자동차 공급망 확장 투자; 구체적 금액·일정 포함 사실 보도 [본문 미수집]"
+    },
+    {
+      "title": "Exclusive: Nio Tells Europe No Model Updates Until Late 2027, No New Swap Stations",
+      "title_ko": "단독: 니오, 유럽에 2027년 말까지 신모델 없고 배터리 스왑 스테이션 추가도 없다 통보",
+      "source_name": "eletric-vehicles.com",
+      "domain": "eletric-vehicles.com",
+      "url": "https://eletric-vehicles.com/nio/exclusive-nio-tells-europe-no-model-updates-until-late-2027-no-new-swap-stations/",
+      "published_at": "2026-05-27 18:26",
+      "summary": [
+        "니오는 5월 26일 네덜란드 고객 행사에서 NT3 플랫폼 모델은 2027년 말~2028년 초 이전에 유럽에 출시하지 않겠으며, 신규 배터리 스왑 스테이션·BaaS 가격 인하도 없다고 명시; 현재 유럽 판매 모델은 모두 NT2.0 세대(2023~2024 모델연도 차량)",
+        "유럽 니오 차량 운전자 지원 소프트웨어는 구버전 규칙 기반 시스템이며, 머신러닝 기반 NWM 도입은 2030년경으로 연기; 4월 기준 유럽 10개국 판매 등록 45대(독일 1대, 네덜란드 0대)",
+        "소프트웨어 업데이트가 6개월 만에 이뤄지고 주로 헝가리·루마니아 등 아직 니오가 판매하지 않는 국가의 언어 지원만 추가; 독일 글로벌 최고가 BaaS 요금 인하 거부로 판매 저해 요인 지속"
+      ],
+      "reason": "특정 브랜드 사실 보도 — 니오의 유럽 전략 동결 결정, 판매 데이터 및 소프트웨어 로드맵 사실 보도"
+    },
+    {
+      "title": "European Car Market Monitor: April 2026",
+      "title_ko": "ICCT 유럽 자동차 시장 모니터: 2026년 4월",
+      "source_name": "ICCT",
+      "domain": "theicct.org",
+      "url": "https://theicct.org/publication/european-car-market-monitor-apr-2026/",
+      "published_at": "2026-05-27 22:12",
+      "summary": [
+        "ICCT(국제청정교통위원회)가 유럽 자동차·밴 시장의 4월 2026년 신규 등록 데이터 및 제조사별 CO2 배출 목표 준수 현황을 담은 월간 모니터를 발간",
+        "4월 EU BEV 등록이 37.7% 증가(ACEA 통계)하는 등 전동화 가속 추세 속, OEM들의 규제 준수 여부가 벌금 리스크 관련 핵심 지표로 주목받고 있음",
+        "ICCT 모니터는 전동화 전환 속도를 정책·규제 관점에서 추적하는 공신력 높은 정기 데이터 소스로 산업 분석가·정책 입안자들의 주요 참고 자료"
+      ],
+      "reason": "산업 동향 (사실 근거) — ICCT 공신력 기관 유럽 시장 CO2 규제 준수 현황 정기 보고서 [본문 미수집]"
+    },
+    {
+      "title": "Uber's $10 Billion Robotaxi Bet Is Turning Lucid Into A Dilution Machine",
+      "title_ko": "우버의 100억 달러 로보택시 전략, 루시드를 주식 희석 기계로 전락시키나",
+      "source_name": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ubers-10-billion-robotaxi-bet-100145813.html",
+      "published_at": "2026-05-27 19:01",
+      "summary": [
+        "우버의 전체 로보택시 파트너 투자 약정이 100억 달러를 초과(Waymo·Nuro-Lucid·Pony.ai·Rivian); 루시드-누로 딜은 3만5천 대 차량, 우버+아야르(사우디) 7억5천만 달러 투자로 우버 지분 약 11.5%까지 확대",
+        "루시드 주가는 YTD -45%, 2021년 SPAC IPO 이후 -92.7%; 투자자들은 추가 자본 투입을 딜루션 리스크로 해석—로보택시 3만5천 대 생산은 순수 캐펙스 집중 제조 업무로 루시드가 현금 소진 최대 부담",
+        "엔비디아(Thor·블랙웰 칩 공급, 고마진 실리콘·AI 인프라)와 우버(플랫폼 자산경량 모델)가 이익의 대부분을 가져가는 구조 반면, 루시드는 제조 실행 리스크를 단독 부담"
+      ],
+      "reason": "산업 동향 (사실 근거) — 로보택시 생태계 투자 구조 분석; 우버·루시드·엔비디아 역할 및 구체 투자액 사실 보도"
+    },
+    {
+      "title": "Why Chinese EVs are losing value twice as fast as rivals in Germany",
+      "title_ko": "독일서 중국 전기차 감가상각 속도, 경쟁차 대비 2배 빠른 이유",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/ev/ane-china-evs-value-loss-german-rivals-0521/",
+      "published_at": "2026-05-27 20:43",
+      "summary": [
+        "독일 시장에서 중국 전동화 차량의 잔존가치(residual value)가 시장 평균 하락폭 대비 2배 속도로 떨어지고 있다는 분석",
+        "전문가들은 부품 수급·정비 접근성·소프트웨어 지원·브랜드 지속성에 대한 소비자 신뢰 부족이 격차의 원인이며, 해소에 수년이 걸릴 것으로 전망",
+        "가격 경쟁력을 갖췄음에도 독일 시장에서의 브랜드 신뢰 결핍이 중국 EV 확장의 구조적 장벽으로 작용 중이며, 타 유럽 시장과 달리 독일은 잔존가치 인식에 민감한 소비자 비중이 높음"
+      ],
+      "reason": "산업 동향 (사실 근거) — 독일 시장 중국 EV 잔존가치 데이터 기반 시장 분석 [본문 미수집]"
+    }
+  ],
+  "additional": [
+    {
+      "title": "Pony.ai Q1 Robotaxi Revenue Surges Nearly Fourfold",
+      "url": "https://autonews.gasgoo.com/articles/news/ponyai-q1-robotaxi-revenue-surges-nearly-fourfold-autonomous-driving-starts-generating-its-own-cash-flow-2059603802884468737",
+      "source": "Gasgoo",
+      "note": "포니AI Q1 재무 결과 기사의 중복 보도 — 상세 실적 기사(#5)로 대체"
+    },
+    {
+      "title": "Tesla Stock Is Rising Again. Europe EV Sales Are Helping.",
+      "url": "https://www.barrons.com/articles/tesla-stock-ev-sales-europe-4a7aaa05",
+      "source": "Barron's",
+      "note": "유럽 EV 판매 반등과 테슬라 주가 회복 연관 — 동일 ACEA 데이터 기사(#7,#8)와 중복성 높아 제외"
+    },
+    {
+      "title": "Automated parking clears regulatory hurdle, but automakers show limited momentum",
+      "url": "https://www.autonews.com/technology/ane-avp-bosch-mercedes-vw-bmw-0520/",
+      "source": "Automotive News",
+      "note": "자동발렛파킹 규제 진전 — 선별 기사 30건 내 AV 주제 이미 충분히 커버되어 제외"
+    },
+    {
+      "title": "Waymo Takes Its Self-Driving Cars to Virginia",
+      "url": "https://www.wired.com/story/waymo-takes-its-self-driving-cars-to-virginia/",
+      "source": "Wired",
+      "note": "The Verge 버지니아 기사(#4)와 동일 사건 중복 보도"
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 1,
+    "blocked": 2,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "B2C 홍보성·개인 소비자 대상 기사 제외: 약 15건 (중고 EV 딜 가이드, 시민 대상 충전소 보조금, 인디애나 EPA 리베이트 등)",
+    "의견·칼럼·기획 분석(데이터 없음) 제외: 약 10건 (Torque News 의견, Forbes 로보택시 예측 칼럼, InsideEVs 주관 의견 등)",
+    "페라리 루체 EV 관련 중복 보도 제외: 약 15건 (BBC, CNN, 가디언, 벌지, 로드앤트랙, wfaa TV 등 동일 사건 커버 제외)",
+    "주식 스크리닝·투자 뉴스레터 제외: 약 10건 (MarketBeat 13F 공시, SimplyWall.st 평가 기사, TradingView 어닝 트랜스크립트 등)",
+    "지역 커뮤니티·학교 관련 기사 제외: 약 5건 (자동차 기술학교 장학금, 지역 충전소 개통 등)",
+    "자율주행 관련 의견/전망성 기사 제외: 약 5건 (오피니언 칼럼, 규제 논의 일반 기사 등)",
+    "기타 저적합성 기사 제외: 약 9건 (해당 언어 외, 매우 짧은 단신 포함)",
+    "한국어 기사 별도 필터(이번 실행 영어 전용): 200건"
+  ]
+}

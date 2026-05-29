@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-08</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-08 · 07:00 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>전기차 배터리, AI 반도체, 자동차 산업</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 31건 / 후보 12건 / 추천 5건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>&#34;여전히 저평가&#34;…삼성전자 시총 1500조·SK하이닉스 1000조 돌파</h3>
+      <div class="news-meta">
+        <span class="source">월요신문</span>
+        <span>·</span>
+        <span>2026-05-07</span>
+<span>·</span><span>wolyo.co.kr</span>      </div>
+      <a class="news-link" href="https://www.wolyo.co.kr/news/articleView.html?idxno=311664" target="_blank" rel="noopener">https://www.wolyo.co.kr/news/articleView.html?idxno=311664</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성전자 시총이 1500조원, SK하이닉스 시총이 1000조원을 각각 돌파하며 사상 최고치를 경신했다.</li><li>AI 빅테크의 D램 5년 장기 계약 체결 움직임이 수요 가시성을 높이고, HBM 중심 메모리 슈퍼사이클 진입을 뒷받침하고 있다.</li><li>증권가에서는 현 주가가 여전히 저평가 수준이라며 추가 상승 여력이 크다고 평가한다.</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">AI 반도체 슈퍼사이클의 직접 수혜 기업인 삼성전자·SK하이닉스의 시총·실적 관련 사실 보도. 투자·사업 변경 관련 기업 동향 우선 기준에 부합.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>AI반도체 실증·상용화 기회 대폭 확대</h3>
+      <div class="news-meta">
+        <span class="source">정책브리핑</span>
+        <span>·</span>
+        <span>2026-05-08</span>
+<span>·</span><span>korea.kr</span>      </div>
+      <a class="news-link" href="https://m.korea.kr/news/pressReleaseView.do?newsId=156744252" target="_blank" rel="noopener">https://m.korea.kr/news/pressReleaseView.do?newsId=156744252</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>정부가 AI 반도체 분야의 실증·상용화 지원 기회를 대폭 확대하는 정책을 발표했다.</li><li>국내 AI 반도체 기업들이 실제 서비스 환경에서 제품을 검증할 수 있는 테스트베드 및 레퍼런스 확보 경로가 넓어진다.</li><li>글로벌 AI 반도체 경쟁에서 비(非)엔비디아 생태계 육성을 위한 정책적 지원이 본격화된다는 점에서 산업 파급 효과가 주목된다.</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">AI 반도체 산업 정책 변화에 대한 정부 공식 사실 보도. 산업 동향·전망 기준에 부합하며 정책브리핑(정부 공식 매체) 신뢰도 높음.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>미국 자동차 고관세 부과 이후 자동차산업 영향 및 시사점</h3>
+      <div class="news-meta">
+        <span class="source">산업연구원(KIET)</span>
+        <span>·</span>
+        <span>2026-05-08</span>
+<span>·</span><span>kiet.re.kr</span>      </div>
+      <a class="news-link" href="https://www.kiet.re.kr/upload/economyDetail/3096/A387F42487_1757564766477_3096.pdf" target="_blank" rel="noopener">https://www.kiet.re.kr/upload/economyDetail/3096/A387F42487_1757564766477_3096.pdf</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>산업연구원이 미국의 자동차·부품 25% 관세 부과 이후 한국 완성차 업계에 미치는 단기·중장기 영향을 분석한 보고서를 발표했다.</li><li>현대차·기아는 가격 인상 없이 판매를 유지하고 있으나 마진 압박이 심화되고 있으며, 한국GM은 흑자에서 적자로 전환됐다.</li><li>전문가들은 미국 현지 생산 확대와 공급망 재편이 불가피하며, 중장기적으로 현지화 전략이 경쟁력 유지의 핵심이 될 것이라고 분석한다.</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">미국 관세 정책이 한국 자동차 산업 전반에 미치는 영향을 데이터 기반으로 분석. 산업 동향·전망, 다수 기업 비교 기준에 부합. 산업연구원 신뢰도 높음.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>렉서스, 3열 전기 SUV &#39;TZ&#39; 세계 최초 공개…항속거리 620km</h3>
+      <div class="news-meta">
+        <span class="source">스타뉴스</span>
+        <span>·</span>
+        <span>2026-05-07</span>
+<span>·</span><span>starnewskorea.com</span>      </div>
+      <a class="news-link" href="https://www.starnewskorea.com/business-life/2026/05/07/2026050715571833713" target="_blank" rel="noopener">https://www.starnewskorea.com/business-life/2026/05/07/2026050715571833713</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>렉서스가 3열 대형 전기 SUV &#39;TZ&#39;를 세계 최초로 공개했으며, 1회 충전 최대 항속거리 620km를 달성했다고 밝혔다.</li><li>배터리 용량·전비 등 기술 사양과 함께 경쟁 모델(EV9·EQS SUV) 대비 항속거리 우위를 제시했다.</li><li>글로벌 럭셔리 전기차 시장에서 일본 프리미엄 브랜드의 반격으로, 배터리 기술 경쟁 구도가 더욱 복잡해질 전망이다.</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">전기차 신제품 발표 기사로 항속거리·배터리 사양·경쟁 모델 비교 등 객관적 정보 충실. &#39;신제품 발표(객관 정보 포함)&#39; 우선 기준에 부합.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>미국, 자동차 부품에 관세 25% 발효 — &#39;완성차 관세보다 역풍 강할 것&#39;</h3>
+      <div class="news-meta">
+        <span class="source">아세안익스프레스</span>
+        <span>·</span>
+        <span>2026-05-03</span>
+<span>·</span><span>aseanexpress.co.kr</span>      </div>
+      <a class="news-link" href="https://www.aseanexpress.co.kr/news/article.html?no=11871" target="_blank" rel="noopener">https://www.aseanexpress.co.kr/news/article.html?no=11871</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국이 자동차 부품 전반에 25% 관세를 발효함에 따라 완성차보다 부품·모듈 공급망에 더 큰 타격이 예상된다는 분석이 나왔다.</li><li>현대모비스·현대트랜시스 등 한국 자동차 부품사들은 미국 현지 생산 비율이 낮아 관세 직격탄을 피하기 어려운 구조다.</li><li>글로벌 완성차 업체들은 관세 부담을 소비자 가격에 전가하거나 공급망을 재편하는 두 경로를 놓고 대응책 마련에 나서고 있다.</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">미국 자동차 부품 관세 발효라는 구체적 사실을 중심으로 한국 공급망 영향과 산업 재편 분석. &#39;산업 동향·전망&#39; 기준에 부합. (조회 기간 경계: 5일 전 기사)</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://news.bizwatch.co.kr/article/market/2026/05/07/0003" target="_blank" rel="noopener">SK증권 파격보고서…삼성전자 50만원·SK하이닉스 300만원 목표가</a> — 비즈워치
+<span class="note">(AI 반도체 HBM 호황 지속 전망, 투자 목표가 중심 보도 (투자 조언 성격))</span>      </li>
+      <li>
+        <a href="https://www.sisajournal-e.com/news/articleView.html?idxno=405605" target="_blank" rel="noopener">전기차 배터리 정보공개 확대·의무화···&#34;충전율 규제 빠져 한계&#34;</a> — 시사저널e
+<span class="note">(5월 시행 의무화 정책 심층 분석 (24시간 초과 기사))</span>      </li>
+      <li>
+        <a href="https://v.daum.net/v/20260506141622543" target="_blank" rel="noopener">코스피 사상 최고치 이끈 반도체 투톱…5월 전망은?</a> — 다음뉴스
+<span class="note">(삼성전자·SK하이닉스 주도 코스피 상승 분석 (투자 칼럼 성격))</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>31</strong>건 스크랩 실패</div>
+      <div><strong>3</strong>건 차단됨</div>
+      <div><strong>4</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 31건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>네트워크 차단(프록시 403)으로 fetch.py 미실행 → WebSearch API 대체 수집 (키워드 3개 × 약 10건)</li><li>블로그·투자정보 도메인 제외 (issue.cyberbabarian.com, finance.thesmileinfo.com 등): 4건</li><li>24시간 초과 기사 제외 (2026-01·03월 등 구기사): 8건</li><li>단신·홍보성 제외 (SK하이닉스 자사 PR, 전기차 보조금 단순 안내 등): 3건</li><li>동일 사건 중복 dedup (삼성·SK하이닉스 관련 유사 기사 3건 → 1건 채택): 3건</li><li>→ 후보 12건 중 5건 최종 추천 선정</li>    </ul>
+    <p>→ 후보 12건 중 5건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-08
+  </footer>
+
+</div>
+</body>
+</html>

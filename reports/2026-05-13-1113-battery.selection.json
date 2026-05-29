@@ -1,0 +1,238 @@
+{
+  "date": "2026-05-13",
+  "time": "11:13 KST",
+  "keywords": ["배터리", "이차전지", "Battery"],
+  "hours": 24,
+  "total": 96,
+  "candidates": 22,
+  "articles": [
+    {
+      "title": "엘앤에프, 폐배터리서 다시 양극재 만든다…CIS케미칼과 리사이클링 동맹",
+      "source_name": "다음뉴스",
+      "domain": "v.daum.net",
+      "url": "https://v.daum.net/v/20260513090617437",
+      "published_at": "2026-05-13 09:06",
+      "summary": [
+        "엘앤에프가 폐배터리 재활용 전문기업 CIS케미칼과 LFP·NCM 리사이클링 협력 MOU 체결",
+        "폐배터리에서 핵심 광물 회수 후 양극재 재생산하는 전 주기 순환경제(클로즈드 루프) 구축 목표",
+        "재활용 원료 공동 확보·기술 협력·ESG 공동 추진 등 4개 분야에서 협력 진행"
+      ],
+      "reason": "국내 이차전지 소재 대표 기업의 배터리 재활용 전략적 제휴 사실 보도; 순환경제 산업 동향에 부합"
+    },
+    {
+      "title": "리튬값 다시 뛴다... 2차전지 소재사들 '재고 악몽' 끝내나",
+      "source_name": "다음뉴스",
+      "domain": "v.daum.net",
+      "url": "https://v.daum.net/v/yxbkbacnS5",
+      "published_at": "2026-05-12 18:00",
+      "summary": [
+        "리튬 가격 상승세 재개, 탄산리튬 현물가 회복 조짐으로 소재사 재고 부담 완화 기대",
+        "수요 회복 기대감과 지정학 리스크(미중 협상)가 복합 작용해 시장 불확실성 상존",
+        "LFP 확산으로 리튬 수요 기반 확대되나 공급 과잉 해소에는 시간 필요 분석"
+      ],
+      "reason": "배터리 핵심 원자재 리튬 가격 동향·시장 분석; 산업 트렌드 및 소재사 영향 종합 보도"
+    },
+    {
+      "title": "김성환 장관, 에이치투·스탠다드에너지 찾아 LDES 현장 점검",
+      "source_name": "투데이에너지",
+      "domain": "www.todayenergy.kr",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=297739",
+      "published_at": "2026-05-13 11:12",
+      "summary": [
+        "산업부 장관이 바나듐 흐름전지(VRFB)·바나듐 이온배터리(VIB) 생산 기업 현장 직접 방문",
+        "장주기 에너지저장장치(LDES) 조기 상용화 및 트랙레코드 확보 지원 방침 발표",
+        "차세대 저장기술 육성 정책 논의, 액체공기 에너지저장 등 다양한 차세대 ESS 기술 검토"
+      ],
+      "reason": "정부의 장주기 ESS 육성 정책 및 차세대 배터리 기술 지원 동향 보도; 산업 정책 사실 보도"
+    },
+    {
+      "title": "호르무즈 봉쇄, 전기차 배터리 직격탄…공급망 '올스톱' 위기",
+      "source_name": "다음뉴스",
+      "domain": "v.daum.net",
+      "url": "https://v.daum.net/v/20260513043904848",
+      "published_at": "2026-05-13 04:39",
+      "summary": [
+        "이란-미국 긴장 고조에 따른 호르무즈 해협 봉쇄 우려가 배터리 핵심 소재 공급망 위협",
+        "리튬·코발트·니켈 등 주요 원자재 수송 차질 시 글로벌 전기차 배터리 생산 대규모 타격 우려",
+        "국내 배터리 3사(삼성SDI·LG엔솔·SK온) 등 공급망 다변화 필요성 부각"
+      ],
+      "reason": "지정학 리스크가 배터리 공급망에 미치는 영향을 분석한 산업 동향 기사"
+    },
+    {
+      "title": "경북 포항시, 세계 최대 배터리 시장 중국에서 기술력 알린다",
+      "source_name": "서울신문",
+      "domain": "www.seoul.co.kr",
+      "url": "https://www.seoul.co.kr/news/society/2026/05/13/20260513500063",
+      "published_at": "2026-05-13 10:25",
+      "summary": [
+        "포항시가 중국 선전 CIBF 2026(세계 최대 배터리 박람회)에 참가해 글로벌 배터리 허브 이미지 강화",
+        "포항 이차전지 산업 기반 및 지역 기업 기술력을 세계 시장에 소개",
+        "국내 이차전지 제조·소재·장비·리사이클링 생태계의 글로벌 경쟁력 홍보 목표"
+      ],
+      "reason": "국내 최대 이차전지 허브 포항의 글로벌 배터리 시장 진출 전략 및 산업 동향 보도"
+    },
+    {
+      "title": "국가배터리순환클러스터, 사용후 배터리 실증연구 본격 지원",
+      "source_name": "전기신문",
+      "domain": "www.electimes.com",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=367964",
+      "published_at": "2026-05-13 09:46",
+      "summary": [
+        "국가배터리순환클러스터가 사용후 배터리 재사용·재활용 실증연구 지원 체계 본격 가동",
+        "배터리 재사용·재활용 기술 검증 플랫폼 구축으로 순환경제 생태계 조성 촉진",
+        "정부 주도 배터리 순환 인프라가 가시화되면서 관련 기업 사업화 기회 확대"
+      ],
+      "reason": "배터리 순환경제 인프라 구축 관련 정책 현황 보도; 산업 생태계 동향에 부합"
+    },
+    {
+      "title": "[2026 재계순위] 7위로 떨어진 포스코, 출구는 '철강·이차전지'",
+      "source_name": "FETV",
+      "domain": "www.fetv.co.kr",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=302028",
+      "published_at": "2026-05-12 19:57",
+      "summary": [
+        "포스코그룹 재계 7위로 하락, 2년 연속 자산 총액 감소세 기록",
+        "대대적 구조개편 진행 중이며 이차전지 소재 사업이 핵심 반등 수단으로 부상",
+        "포스코퓨처엠 중심의 양극재·음극재 사업 경쟁력 강화에 집중 투자 예정"
+      ],
+      "reason": "주요 배터리 소재 기업 포스코의 사업 재편 및 이차전지 전략 사실 보도; 기업 실적·전략 기사"
+    },
+    {
+      "title": "LG에너지솔루션, 중소벤처공단과 K-배터리 오픈이노베이션 추진",
+      "source_name": "업다운뉴스",
+      "domain": "www.updownnews.co.kr",
+      "url": "http://www.updownnews.co.kr/news/articleView.html?idxno=317185",
+      "published_at": "2026-05-13 11:30",
+      "summary": [
+        "LG에너지솔루션과 중진공이 K-배터리 생태계 강화를 위한 오픈 이노베이션 프로그램 공동 추진",
+        "6월 12일까지 배터리 분야 유망 중소벤처기업 발굴·모집",
+        "기술검증·지분투자·정책 연계 등 종합 지원으로 배터리 스타트업 생태계 육성"
+      ],
+      "reason": "배터리 대기업-정책기관 협력을 통한 생태계 확장 전략 사실 보도"
+    },
+    {
+      "title": "Constellation Energy enters 5 GW of nuclear, gas, battery capacity in PJM queue",
+      "source_name": "Utility Dive",
+      "domain": "www.utilitydive.com",
+      "url": "https://www.utilitydive.com/news/constellation-energy-crane-pjm-ercot-earnings/819939/",
+      "published_at": "2026-05-13 00:38",
+      "summary": [
+        "Constellation Energy queued 5 GW of nuclear, gas, and battery storage in PJM Interconnection, signaling major grid-scale expansion",
+        "Data center customers are pausing location decisions pending PJM market clarity, underscoring AI-driven power demand",
+        "Battery storage inclusion reflects growing role of BESS in meeting peak demand alongside baseload nuclear and gas"
+      ],
+      "reason": "미국 대형 에너지사의 5GW 규모 핵·가스·배터리 혼합 그리드 투자 발표; 배터리 저장 산업 트렌드"
+    },
+    {
+      "title": "Stellantis sued over now-discontinued Jeep 4xe battery fire risk",
+      "source_name": "Detroit Free Press",
+      "domain": "www.freep.com",
+      "url": "https://www.freep.com/story/money/cars/stellantis/2026/05/12/stellantis-jeep-4xe-battery-lawsuit/89974702007/",
+      "published_at": "2026-05-13 02:12",
+      "summary": [
+        "Stellantis faces a class-action lawsuit alleging it sold Jeep 4xe plug-in hybrids despite knowing about battery fire risks",
+        "Plaintiffs claim the company withheld information and failed to issue adequate recalls before discontinuing the model",
+        "Case highlights ongoing EV and PHEV battery safety liability issues across the auto industry"
+      ],
+      "reason": "주요 완성차 기업의 EV 배터리 화재 안전성 관련 법적 분쟁 사실 보도; 배터리 안전 이슈"
+    },
+    {
+      "title": "GM brings back some workers at Ohio battery site but restart uncertain",
+      "source_name": "The Detroit News",
+      "domain": "www.detroitnews.com",
+      "url": "https://www.detroitnews.com/story/business/autos/general-motors/2026/05/12/gm-brings-back-some-workers-at-ohio-battery-site-but-restart-uncertain/90049801007/",
+      "published_at": "2026-05-13 05:10",
+      "summary": [
+        "GM's Ultium Cells Ohio battery plant recalled some workers, but full production restart timeline remains unclear",
+        "The joint-venture facility faces challenges tied to slower-than-expected EV demand and cost pressures",
+        "Reflects broader industry caution about scaling EV battery manufacturing amid market uncertainty"
+      ],
+      "reason": "GM 배터리 합작공장 재가동 동향 및 EV 배터리 생산 업계 현황 보도; 기업 사실 보도"
+    },
+    {
+      "title": "订单暴跌，销售放缓，北向、证金重仓，固态电池唯一低估大龙头",
+      "source_name": "新浪财经",
+      "domain": "cj.sina.cn",
+      "url": "https://cj.sina.cn/articles/view/7669966052/1c92a64e400101gj1o?finpagefr=p_103&vt=4",
+      "published_at": "2026-05-12 20:36",
+      "summary": [
+        "중국 고체전지 분야 저평가 대형주 분석: 순이익 8.11억 위안(전년比 +56%), 동시에 주문은 27.6% 급감",
+        "북향자금·증금 등 중국 기관투자자들이 집중 보유, 고체전지 상용화 기대 선반영 상태",
+        "주문 감소와 수익성 개선이 엇갈리는 배터리 업체 현황을 통해 중국 배터리 시장 구조 분석"
+      ],
+      "reason": "중국 고체전지 선도 기업 재무 분석 및 기관투자 동향 보도; 배터리 산업 트렌드 부합"
+    },
+    {
+      "title": "云山动力袁定凯：探索大圆柱固液电池技术 两年内拟完成中试",
+      "source_name": "新浪财经",
+      "domain": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5001869.shtml",
+      "published_at": "2026-05-13 00:21",
+      "summary": [
+        "중국 배터리 스타트업 云山动力가 대형원통형 고액(반고체) 배터리 기술 개발 추진 중",
+        "CIBF 2026 참가를 통해 독자적 반고체 배터리 기술 공개, 2년 내 중간 규모 시험생산 완료 목표",
+        "전해질 안정성과 에너지 밀도를 동시에 높이는 고액 복합 기술 접근법으로 차세대 배터리 시장 도전"
+      ],
+      "reason": "중국 배터리 스타트업의 차세대 반고체 원통형 배터리 개발 현황 보도; 신기술 발표"
+    },
+    {
+      "title": "软银进军储能，押注锌-卤素新型电池",
+      "source_name": "碳索储能网",
+      "domain": "mcn.solarbe.com",
+      "url": "https://mcn.solarbe.com/news/20260513/50022941.html",
+      "published_at": "2026-05-13 09:47",
+      "summary": [
+        "소프트뱅크가 한국 스타트업 Cosmos Lab과 협력해 아연-할로겐(zinc-halogen) 신형 전지 기반 대규모 ESS 사업 진출",
+        "AI 데이터센터 전력 인프라 확보를 위한 전략적 전환으로, 전지 셀부터 시스템까지 일괄 투자",
+        "또 다른 한국 기업 DeltaX와 대용량 저장 시스템 설계 협력 병행"
+      ],
+      "reason": "소프트뱅크의 전략적 ESS 사업 진출 및 한국 기업과의 차세대 배터리 기술 투자 보도"
+    },
+    {
+      "title": "パナソニックＨＤは２年連続の減収減益、最終利益４８・２％減…車載用電池の販売低迷",
+      "source_name": "読売新聞",
+      "domain": "www.yomiuri.co.jp",
+      "url": "https://www.yomiuri.co.jp/economy/20260512-GYT1T00220/",
+      "published_at": "2026-05-12 16:29",
+      "summary": [
+        "파나소닉HD 2년 연속 감수·감익, 최종이익 48.2% 감소 기록",
+        "차재용(EV용) 배터리 판매 부진이 주요 원인으로, 테슬라 의존 사업 구조의 취약성 드러남",
+        "EV 수요 둔화 속에서도 테슬라 시장점유율 회복 기대감으로 배터리 사업 전망은 긍정적 전망"
+      ],
+      "reason": "주요 EV 배터리 기업 파나소닉의 실적 부진 및 원인 분석; 기업 사실 보도"
+    }
+  ],
+  "additional": [
+    {
+      "title": "아이오닉5 신차가 2000만원대?…10월부터 전기차 배터리 구독",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/1258109.html",
+      "source": "한겨레",
+      "note": "현대차의 배터리 구독 모델 출시 예고 기사. 차체와 배터리 분리 판매 구조로 관심 높으나 본문 분량 부족"
+    },
+    {
+      "title": "흑자 배터리 기업만 세제 혜택 LG엔솔, 생산촉진세제 개편 필요성 제기",
+      "url": "https://www.newsis.com/view/NISX20260512_0003626460",
+      "source": "뉴시스",
+      "note": "배터리 업계의 세제 혜택 직접환급 요구 관련 정책 논의 기사"
+    },
+    {
+      "title": "DB증권 더블유씨피, 이차전지 유망 트렌드 다 갖춰...목표가 2만5000원",
+      "url": "https://www.fnnews.com/news/202605131011178333",
+      "source": "파이낸셜뉴스",
+      "note": "이차전지 소재 기업 더블유씨피 신규 커버리지 개시 리포트"
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 12,
+    "blocked": 2,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "본문 < 300자 (단신): 18건 제외",
+    "스크랩 실패/차단 (본문 없음): 14건 제외",
+    "배터리 키워드 무관 기사 (로봇·MS 등): 6건 제외",
+    "동일 사건 중복 대표 1건 선택 (LG엔솔-중진공 7건→1건, 엘앤에프-CIS 4건→1건, 포항CIBF 3건→1건): 11건 제외",
+    "최종 추천 15건 선정 (ko 8건, en 3건, zh 3건, ja 1건)"
+  ]
+}

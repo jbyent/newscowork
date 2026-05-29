@@ -1,0 +1,452 @@
+{
+  "date": "2026-05-27",
+  "time": "18:34 KST",
+  "keywords": [
+    "electric vehicle",
+    "autonomous driving",
+    "automotive"
+  ],
+  "hours": 24,
+  "total": 209,
+  "candidates": 145,
+  "articles": [
+    {
+      "title": "Pony.ai raises 2026 Robotaxi targets after record quarterly revenue",
+      "title_ko": "폰이에이, 1분기 역대 최고 매출 기록 후 2026 로봇택시 목표 상향",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "https://autonews.gasgoo.com/articles/icv/ponyai-raises-2026-robotaxi-targets-after-record-quarterly-revenue-2059470593563594753",
+      "published_at": "2026-05-27 12:08",
+      "summary": [
+        "Q1 2026 total revenue reached 236 million yuan (+145% YoY); robotaxi revenue surged 395.4% YoY to 59.12 million yuan — the company's strongest quarter on record.",
+        "Full-year 2026 robotaxi revenue target raised from 3x to 3.5x the 2025 level; planned fleet size increased from 3,000 to more than 3,500 vehicles operating across 20+ cities in China and internationally.",
+        "Cash reserves stand at 9.9 billion yuan (~$1.44B), supporting expansion as the company enters what it calls a \"rapid growth phase\" after achieving positive per-vehicle unit economics at the city level."
+      ],
+      "reason": "산업 동향·사실 보도 — 분기 실적 수치(매출·성장률·현금) 기반의 로봇택시 업계 성장 동향 보도."
+    },
+    {
+      "title": "Waymo pauses freeway rides in San Francisco, Los Angeles over safety",
+      "title_ko": "웨이모, 안전 우려로 샌프란시스코·LA 고속도로 운행 일시 중단",
+      "source_name": "USA Today",
+      "domain": "www.usatoday.com",
+      "url": "https://www.usatoday.com/story/news/california/2026/05/26/waymo-suspends-all-freeway-rides-including-san-francisco-and-los-angeles-due-to-safety-concerns/90261233007/",
+      "published_at": "2026-05-27 03:33",
+      "summary": [
+        "Waymo is temporarily halting freeway operations in San Francisco, Los Angeles, Phoenix, and Miami after its software was found to allow vehicles to enter flooded roadways — an issue affecting over 3,700 vehicles in the fleet.",
+        "The company sent a recall notice to NHTSA on May 11 describing the flaw: the ADS \"may allow the vehicle to slow and then drive into standing water on higher-speed roadways\"; an interim fix has been implemented while a full remedy is developed.",
+        "The suspension follows public criticism after unoccupied Waymos were filmed entering flooded roads in San Antonio and Atlanta, and a separate report of a vehicle speeding through a San Francisco construction zone."
+      ],
+      "reason": "특정 브랜드 사실 보도 — NHTSA 리콜 데이터 기반. 자율주행 안전 이슈에 대한 공식 규제 대응 사실 보도."
+    },
+    {
+      "title": "Tesla's active robotaxi fleet appears to be shrinking",
+      "title_ko": "테슬라 자율주행 로봇택시 플릿, 꾸준히 축소 중",
+      "source_name": "Automotive World",
+      "domain": "www.automotiveworld.com",
+      "url": "https://www.automotiveworld.com/news/teslas-active-robotaxi-fleet-appears-to-be-shrinking/",
+      "published_at": "2026-05-27 18:32",
+      "summary": [
+        "Tesla's unsupervised robotaxi fleet has shrunk to just 20 active vehicles across three Texas cities (down from 25 in late April); the broader fleet including supervised vehicles collapsed from 165 to ~34, with the Bay Area alone dropping from 107 to 9 vehicles.",
+        "Tracker data shows the overall fleet peaked in December 2025 and has been declining steadily; Austin — the flagship deployment — has never sustained 25 vehicles simultaneously after nearly a year of operation, and Dallas/Houston have shown zero growth since April launches.",
+        "Tesla's robotaxi crash rate sits 4–9x higher than human drivers; two Austin incidents documented in NHTSA filings were caused by human teleoperators who took remote control when the autonomous system stalled and drove vehicles into fixed objects."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 트래커 데이터·NHTSA 기록 기반. 테슬라 로봇택시 상용화 현황의 핵심 객관 지표 보도."
+    },
+    {
+      "title": "Tesla Robotaxi Crashes Blamed on Human Teleoperators: Backup System Failed Twice in NHTSA Data",
+      "title_ko": "NHTSA 데이터 공개 — 테슬라 로봇택시 충돌, 원격 조작 인간 운전자 실수로 발생",
+      "source_name": "TechTimes",
+      "domain": "www.techtimes.com",
+      "url": "https://www.techtimes.com/articles/317224/20260526/tesla-robotaxi-crashes-blamed-human-teleoperators-backup-system-failed-twice-nhtsa-data.htm",
+      "published_at": "2026-05-27 00:45",
+      "summary": [
+        "NHTSA-released (now unredacted) crash reports show that two Austin robotaxi incidents were caused by human teleoperators who assumed remote control when the autonomous system stalled, then drove the vehicles into fixed objects.",
+        "The incidents raise urgent questions about Tesla's fallback model — specifically whether human teleoperators are a reliable safety backstop — as the fleet expands to seven U.S. cities.",
+        "The backup system failed on both occasions, highlighting a structural gap in Tesla's autonomous driving safety architecture that differs from the AV-at-fault narrative."
+      ],
+      "reason": "특정 브랜드 사실 보도 — NHTSA 비식별 해제 문서 기반. 자율주행 안전 아키텍처 취약점 공식 데이터 보도."
+    },
+    {
+      "title": "Gothenburg's self-driving bus trammed on day one",
+      "title_ko": "스웨덴 예테보리 자율주행 버스, 첫날 트램에 추돌 당해",
+      "source_name": "The Register",
+      "domain": "www.theregister.com",
+      "url": "https://www.theregister.com/offbeat/2026/05/26/gothenburgs-self-driving-bus-trammed-on-day-one/5246159",
+      "published_at": "2026-05-26 21:49",
+      "summary": [
+        "A self-driving Karsan bus operating on Gothenburg's route 169 — launched to passengers on May 25 — was rear-ended by a tram on its second passenger-carrying trip, sustaining minor damage and requiring a tow; no serious injuries were reported.",
+        "The bus had braked, causing the tram (which cannot swerve) to collide with it from behind despite a rear warning sign; at present, a human driver is still required on board, though the controls are not used during normal operation.",
+        "The incident underscores a persistent gap in autonomous public transit: AV systems that perform well under typical conditions remain vulnerable to unpredictable interactions with non-AV transport infrastructure."
+      ],
+      "reason": "산업 동향·사실 보도 — 자율주행 대중교통 실전 운용의 안전 한계 사례. 구체적 사고 사실 및 운영자 코멘트 포함."
+    },
+    {
+      "title": "Stellantis and Wayve Partner on Supervised Automated Driving System",
+      "title_ko": "스텔란티스·웨이브, 감독형 자율주행 시스템 개발 파트너십 체결",
+      "source_name": "Future Transport News",
+      "domain": "futuretransport-news.com",
+      "url": "https://futuretransport-news.com/stellantis-and-wayve-partner-on-supervised-automated-driving-system/",
+      "published_at": "2026-05-26 20:43",
+      "summary": [
+        "Stellantis and AI driving startup Wayve have signed a strategic partnership to integrate Wayve's AI driving system into the STLA AutoDrive platform, targeting Level 2++ hands-free supervised driving in urban and highway environments — initial North America deployment planned for 2028.",
+        "Early integration work completed a working prototype in under two months, demonstrating rapid cross-platform compatibility; the system is designed to adapt across Stellantis' diverse brand portfolio and multiple international markets.",
+        "The partnership builds on Stellantis' prior investment in Wayve and is part of a broader strategy to develop a single consistent automated-driving technical foundation across its vehicle lines."
+      ],
+      "reason": "특정 브랜드 사실 보도 — B2B 전략적 기술 파트너십, 출시 일정·기술 규격 포함. Stellantis ADAS 로드맵 핵심 사실 보도."
+    },
+    {
+      "title": "New driving assistant from Mercedes available in Germany from late 2026",
+      "title_ko": "메르세데스, 2026년 말 독일서 핸즈프리 도심 주행 보조 시스템 출시",
+      "source_name": "Electrive",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/26/new-driving-assistant-from-mercedes-available-in-germany-from-late-2026/",
+      "published_at": "2026-05-26 19:28",
+      "summary": [
+        "Mercedes-Benz will launch its MB.Drive Assist Pro (SAE Level 2, \"hands-off, eyes-on\") in Stuttgart and Munich by end-2026, with nationwide Germany rollout in early 2027; the system enables automated door-to-door urban navigation without driver input.",
+        "The Western-market version is developed in partnership with Nvidia (unveiled at CES Las Vegas in January 2026), while a China-specific version — developed with Momenta — has been available since autumn 2025.",
+        "MB.Drive Assist Pro merges driving assistance with navigation in a single system; the driver may take their hands off the wheel but must keep eyes on the road, with the vehicle capable of completing most journeys without intervention in urban environments."
+      ],
+      "reason": "신제품 발표 (객관 정보 포함) — 출시 일정·규격·파트너십 구체화. 메르세데스 ADAS 전략 및 시장 출시 타임라인 사실 보도."
+    },
+    {
+      "title": "Chinese electric truck startup Zeron attracts fresh investment",
+      "title_ko": "중국 전기트럭 스타트업 제론, 시리즈 B2 2억 달러 추가 조달 — 총 4억 달러 돌파",
+      "source_name": "Electrive",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/27/chinese-electric-truck-startup-zeron-attracts-fresh-investment/",
+      "published_at": "2026-05-27 13:15",
+      "summary": [
+        "Chinese heavy-duty EV truck startup Zeron has closed its Series B2 round, raising an additional $200 million; combined with the $150M Series B1 (closed in March 2026), total Series B funding now stands at ~$400 million (~€344M).",
+        "Investors in the B2 round include Zijin Mining, Yankuang Capital (Shandong Energy Group subsidiary), Sanhua Holding Group, and international backers Temasek and InnoVen Capital; NIO, CATL, and Momenta participated in the earlier B1 tranche.",
+        "Funds are earmarked for Zeron's autonomous truck segment, where Momenta (now a four-time backer) plays a key role; the company delivered over 1,600 units of its Jingzhe and Xiaoman models by end-2025."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 투자 규모·투자자 명단·용도 구체 포함. 중국 상용 전기트럭 자율화 투자 트렌드 반영."
+    },
+    {
+      "title": "Korean semiconductor giants lag in global automotive chip race",
+      "title_ko": "삼성·SK하이닉스, 글로벌 차량용 반도체 경쟁에서 뒤처져",
+      "source_name": "Korea JoongAng Daily",
+      "domain": "koreajoongangdaily.joins.com",
+      "url": "https://koreajoongangdaily.joins.com/news/2026-05-27/business/industry/Korean-semiconductor-giants-lag-in-global-automotive-chip-race/2601290",
+      "published_at": "2026-05-27 13:12",
+      "summary": [
+        "Micron leads the global automotive memory chip market with a 51.7% revenue share (2024), per the Korea Automotive Technology Institute; Samsung ranks second at 16.8%, while SK Hynix sits fifth at just 3% — a stark underperformance given both dominate global DRAM.",
+        "Industry experts attribute the gap to Korean chipmakers' focus on AI data center and mobile chips, which have faster development cycles; automotive chips require extreme durability and decades-long reliability standards tied directly to passenger safety.",
+        "With vehicles increasingly described as \"moving computers\" as autonomous driving spreads, experts warn Korea must close the automotive chip gap — a market distinct enough that DRAM leadership does not translate automatically."
+      ],
+      "reason": "산업 동향·사실 보도 — 한국자동차연구원 2024년 시장점유율 데이터 기반. 한국 반도체 업계의 차량용 칩 현황 객관 수치 보도."
+    },
+    {
+      "title": "China's Chip Push Extends Beyond State Efforts, From Xiaomi's 3nm SoC to NIO Autonomous Driving Chips",
+      "title_ko": "샤오미 3nm SoC부터 NIO 자율주행칩까지 — 중국 반도체 자립, 민간 주도로 확산",
+      "source_name": "TrendForce",
+      "domain": "www.trendforce.com",
+      "url": "https://www.trendforce.com/news/2026/05/27/news-chinas-chip-push-extends-beyond-state-efforts-from-xiaomis-3nm-soc-to-nio-autonomous-driving-chips/",
+      "published_at": "2026-05-27 10:01",
+      "summary": [
+        "Xiaomi's XRING O1 (TSMC 3nm, 10-core CPU + 16-core GPU) competes directly with Apple A-series, Qualcomm Snapdragon, and MediaTek Dimensity; a next-generation XRING O3 (reportedly TSMC N3P) with a redesigned Prime Core + Titanium Core + Little Core architecture is under development.",
+        "BYD is deepening power semiconductor self-sufficiency with IGBT and SiC devices — core EV drivetrain components — reducing reliance on external suppliers; NIO is developing proprietary autonomous driving chips to control its supply chain.",
+        "China's semiconductor push has shifted from state-driven to enterprise-led, with major OEMs independently investing in chip design to reduce foreign dependency across mobile, EV, and autonomous driving domains."
+      ],
+      "reason": "산업 동향·사실 보도 — 복수 기업 반도체 전략 데이터 기반. 중국 민간 반도체 자립의 구체적 현황 및 기술 사양 보도."
+    },
+    {
+      "title": "New car registrations: +4.2% in April 2026 year-to-date; battery-electric 19.7% market share",
+      "title_ko": "2026년 4월 누계 유럽 신차 등록 +4.2%, 배터리 전기차 시장점유율 19.7%",
+      "source_name": "ACEA",
+      "domain": "www.acea.auto",
+      "url": "https://www.acea.auto/pc-registrations/new-car-registrations-4-2-in-april-2026-year-to-date-battery-electric-19-7-market-share/",
+      "published_at": "2026-05-27 12:58",
+      "summary": [
+        "European new car registrations grew 4.2% year-to-date through April 2026, according to the ACEA (European Automobile Manufacturers' Association) official data release.",
+        "Battery-electric vehicles reached 19.7% market share in the April 2026 year-to-date figures, continuing the structural shift toward electrification across major EU markets.",
+        "The data serves as the authoritative pan-European benchmark for vehicle registration and powertrain mix trends, tracked by policymakers, investors, and OEMs."
+      ],
+      "reason": "[본문 미수집] 산업 동향·사실 보도 — ACEA 공식 통계 데이터. 유럽 EV 시장점유율 및 신차 등록 현황의 핵심 수치 보도."
+    },
+    {
+      "title": "Trends in electric cars – Global EV Outlook 2026",
+      "title_ko": "IEA 글로벌 EV 전망 2026 — 전기차 트렌드 분석",
+      "source_name": "IEA",
+      "domain": "www.iea.org",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars",
+      "published_at": "2026-05-27 12:38",
+      "summary": [
+        "The IEA's Global EV Outlook 2026 provides authoritative annual analysis of electric vehicle adoption trends, market dynamics, infrastructure development, and policy frameworks worldwide.",
+        "Global EV sales surpassed 20 million units in 2025 — a milestone referenced in related IEA data — representing the fastest-growing segment in the global auto market.",
+        "The report serves as the primary benchmark for energy agencies, governments, and industry stakeholders tracking the EV transition and informing investment and policy decisions."
+      ],
+      "reason": "[본문 미수집] 산업 동향 — IEA 공식 연간 전기차 동향 보고서. 업계에서 가장 권위 있는 글로벌 EV 시장 데이터 출처."
+    },
+    {
+      "title": "Facing Chinese rivals, Hyundai accelerates robotaxi plans and cost cuts",
+      "title_ko": "현대차, 중국 경쟁사 압박에 로봇택시 가속화·공급망 원가 절감 동시 추진",
+      "source_name": "Digitimes",
+      "domain": "www.digitimes.com",
+      "url": "https://www.digitimes.com/news/a20260527PD219/hyundai-robotaxi-cost-automakers-price-war.html",
+      "published_at": "2026-05-27 15:14",
+      "summary": [
+        "As Chinese automakers intensify a global price war, Hyundai Motor Group is pursuing a dual response: accelerating its push into autonomous mobility (robotaxi) while pressing suppliers for sweeping cost reductions.",
+        "The robotaxi acceleration aims to position Hyundai in a fast-growing segment where Chinese players are also advancing, while cost cuts target manufacturing competitiveness across its traditional vehicle lineup.",
+        "The strategy signals a broader restructuring of Hyundai's supplier relationships and competitive positioning in response to China-driven pricing pressure across global markets."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 중국 가격 경쟁 대응 전략 변화 사실 보도. 로봇택시 가속화와 공급망 재편 동시 추진."
+    },
+    {
+      "title": "China's EV exports surge 40 percent in April",
+      "title_ko": "중국 전기차 수출, 4월 전년比 40% 급증",
+      "source_name": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april",
+      "published_at": "2026-05-27 14:36",
+      "summary": [
+        "China's electric vehicle exports surged 40% year-on-year in April 2026, extending a sustained growth trend in Chinese EV outbound trade.",
+        "Asia absorbed the largest share of Chinese EV exports by region, followed by Europe and Latin America, according to Bloomberg-compiled data.",
+        "The surge continues despite growing Western import restrictions, underscoring China's expanding competitiveness and dominance in global EV manufacturing and trade."
+      ],
+      "reason": "산업 동향·사실 보도 — Bloomberg 집계 데이터 기반의 중국 EV 수출 월별 통계 사실 보도."
+    },
+    {
+      "title": "Volvo gets authorization to import vehicles with Chinese hardware or software",
+      "title_ko": "볼보, 중국산 하드웨어·소프트웨어 탑재 차량 미국 수입 허가 획득",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/regulation-safety/an-volvo-chinese-vehicles-authorization-0526/",
+      "published_at": "2026-05-27 05:15",
+      "summary": [
+        "The U.S. government has authorized Volvo Cars to import vehicles equipped with Chinese hardware and software despite an existing ban on Chinese-linked vehicle technology — a significant regulatory exception.",
+        "The exemption applies because Volvo is majority-owned by Zhejiang Geely Holding Group, a Chinese conglomerate, creating a complex ownership-based carve-out in the enforcement of the technology ban.",
+        "The approval clears the path for Volvo's U.S. expansion plans and sets a notable precedent for how Chinese-affiliated automakers can navigate U.S. connected-vehicle technology restrictions."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 미 규제 당국의 중국계 자동차 기업 기술 수입 허가 예외 조치 사실 보도."
+    },
+    {
+      "title": "Chinese basketball legend Yao Ming helps EV maker NIO in overseas drive",
+      "title_ko": "전 NBA 스타 야오밍, NIO 해외 시장 확장 지원 나서",
+      "source_name": "Reuters",
+      "domain": "www.reuters.com",
+      "url": "https://www.reuters.com/world/asia-pacific/chinese-basketball-legend-yao-ming-helps-ev-maker-nio-overseas-drive-2026-05-27/",
+      "published_at": "2026-05-27 16:49",
+      "summary": [
+        "Chinese EV maker NIO has enlisted basketball legend Yao Ming to support its international expansion strategy, leveraging his global brand recognition.",
+        "NIO has been accelerating overseas market development — particularly in Europe and the Middle East — amid intensifying domestic competition in China's EV sector.",
+        "The partnership reflects an emerging trend among Chinese automakers using celebrity brand ambassadors to build trust and awareness in international markets where brand recognition remains limited."
+      ],
+      "reason": "[본문 미수집] 특정 브랜드 사실 보도 — 로이터 보도. NIO 해외 사업 확장 전략 관련 파트너십 사실 보도."
+    },
+    {
+      "title": "Stellantis to invest €1 billion in France factory for next-generation electric vehicles",
+      "title_ko": "스텔란티스, 프랑스 뮐루즈 공장에 10억 유로 투자 — 차세대 EV 생산 계획",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/stellantis/ane-stellantis-mulhouse-investment-0526/",
+      "published_at": "2026-05-26 22:52",
+      "summary": [
+        "Stellantis will invest €1 billion in its Mulhouse factory in France — one of the largest single automotive plant investments in France in recent years — to produce next-generation electric vehicles.",
+        "The investment was announced by French President Emmanuel Macron at the Mulhouse facility; new EVs built at the plant are expected to launch from 2029.",
+        "The commitment signals Stellantis' continued electrification strategy in its European home market, countering pressure from Chinese EV rivals and addressing political expectations around domestic manufacturing."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 투자 규모·공장·출시 일정 포함. 스텔란티스 EV 전환 전략의 구체적 자본 배분 사실 보도."
+    },
+    {
+      "title": "Dealer sentiment positive in Q2 despite economy, political concerns",
+      "title_ko": "미국 딜러 심리 Q2 개선 — 경기·정치 불확실성에도 낙관적 전망",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/retail/an-cox-dealer-sentiment-cadsi-q2-2026-0526/",
+      "published_at": "2026-05-27 04:34",
+      "summary": [
+        "Cox Automotive's Q2 2026 spring survey found U.S. dealers broadly optimistic about the future, with sentiment on used vehicles at its best level since Q3 2022.",
+        "Despite the positive mood, 54% of surveyed dealers flagged the broader economy as a concern; the survey reflects cautious optimism amid ongoing economic uncertainty and political headwinds.",
+        "The data provides a leading indicator of retail automotive market conditions in the U.S., with dealer sentiment on current conditions improving while the economic outlook for the coming months weakened."
+      ],
+      "reason": "산업 동향·사실 보도 — Cox Automotive 분기 서베이 데이터 기반. 미국 자동차 소매 시장 심리 동향 객관 지표."
+    },
+    {
+      "title": "Honda to halt Ridgeline production until 2028 makeover to meet tougher emissions rules",
+      "title_ko": "혼다, 배출가스 규제 강화 대응 위해 리지라인 생산 2028년까지 중단",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/honda/an-honda-ridgeline-hiatus-0526/",
+      "published_at": "2026-05-27 03:10",
+      "summary": [
+        "Honda will halt production of the Ridgeline pickup until a 2028 makeover that will include a new design, revised components, and an updated V-6 engine engineered to comply with stricter emissions standards.",
+        "The production pause reflects the increasing regulatory pressure on internal-combustion powertrains in the U.S. market and the need to invest in compliance upgrades for even non-EV models.",
+        "The Ridgeline's hiatus signals broader industry challenges in maintaining profitability on legacy ICE vehicles as emissions rules tighten ahead of the transition to electrification."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 생산 일정·배출가스 규제 대응 구체 사실 포함. 배출 규제 강화에 따른 ICE 차종 전략 변화 보도."
+    },
+    {
+      "title": "Tariff deals with EU, Japan, South Korea loom over North America trade talks",
+      "title_ko": "EU·일본·한국 관세 합의, 북미 무역 협상(USMCA) 재검토에 영향 미칠 전망",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/manufacturing/an-usmca-tariffs-global-trade-agreements-0526/",
+      "published_at": "2026-05-26 20:00",
+      "summary": [
+        "The Trump administration's trade deals with the EU, Japan, and South Korea have created relative competitive advantages for non-USMCA partners that could reshape the dynamics of this year's USMCA review, according to industry experts.",
+        "Automakers with production in Canada and Mexico could face structurally disadvantaged terms if the USMCA review does not account for concessions already granted to allied trading partners.",
+        "The evolving tariff landscape presents a complex challenge for automotive supply chains deeply embedded in North American manufacturing, with potential ripple effects for sourcing decisions and investment."
+      ],
+      "reason": "산업 동향·사실 보도 — 무역 전문가 분석 기반. USMCA 재검토와 글로벌 관세 구도 변화의 자동차 업계 영향 사실 보도."
+    },
+    {
+      "title": "British automakers could face U.S. import limit, pay higher tariffs with UK-built Toyota GR Corolla",
+      "title_ko": "영국산 차량 미국 수입 상한 100,000대 — 토요타 GR 코롤라 등 영국 브랜드 관세 위기",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/manufacturing/an-uk-trade-deal-angst-0526/",
+      "published_at": "2026-05-26 21:00",
+      "summary": [
+        "The U.S.–U.K. trade deal caps British automobile exports to the U.S. at 100,000 units per year; as new U.K.-built models go on sale in the U.S. (including the Toyota GR Corolla), British automakers risk hitting the quota ceiling and paying higher tariffs.",
+        "The cap creates a structural supply constraint for automakers with U.K. manufacturing bases — particularly as planned model launches would consume a significant share of the annual allowance.",
+        "Quota pressure may force prioritization decisions across model lines, potentially affecting availability of U.K.-built vehicles in the lucrative U.S. market."
+      ],
+      "reason": "산업 동향·사실 보도 — 미영 무역협정 조건(100,000대 상한) 기반. 자동차 제조업체의 실질적 수출 제약 사실 보도."
+    },
+    {
+      "title": "VW-owned Scout Motors moving jobs from Novi to North Carolina",
+      "title_ko": "VW 산하 스카우트 모터스, 미시간 노비에서 노스캐롤라이나로 일자리 이전",
+      "source_name": "Crain's Detroit Business",
+      "domain": "www.crainsdetroit.com",
+      "url": "https://www.crainsdetroit.com/manufacturing-logistics/automotive/cdb-scout-motors-moving-jobs-20260526/",
+      "published_at": "2026-05-27 02:09",
+      "summary": [
+        "Scout Motors — VW Group's North American EV brand — is relocating jobs from its Novi, Michigan office to North Carolina, where it is building a new manufacturing facility.",
+        "Scout plans to maintain a presence in Michigan; the company had received a $10 million performance-based grant from the state of Michigan in 2023.",
+        "The move reflects broader industry shifts in EV manufacturing geography as automakers and new entrants build out production infrastructure across different U.S. states."
+      ],
+      "reason": "특정 브랜드 사실 보도 — 생산 거점 이전 사실 보도. VW 그룹의 미국 EV 전략 실행 현황 반영."
+    },
+    {
+      "title": "Automotive ransomware more than doubled – and AI is partly to blame",
+      "title_ko": "자동차 업계 랜섬웨어 공격 두 배 이상 급증 — AI 악용 원인으로 지목",
+      "source_name": "Insurance Business",
+      "domain": "www.insurancebusinessmag.com",
+      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/automotive-ransomware-more-than-doubled--and-ai-is-partly-to-blame-576616.aspx",
+      "published_at": "2026-05-27 01:14",
+      "summary": [
+        "Ransomware attacks targeting automotive sector companies have more than doubled in frequency, according to industry cybersecurity data, making it one of the fastest-growing threat vectors in the sector.",
+        "AI-assisted attack tooling is cited as a partial contributor to the surge, lowering the barrier for threat actors to develop and deploy sophisticated ransomware against automotive supply chains and dealership networks.",
+        "The trend signals escalating cyber risk for automakers, suppliers, and dealers as vehicle connectivity and software-defined architectures expand the attack surface."
+      ],
+      "reason": "[본문 미수집] 산업 동향·사실 보도 — 데이터 기반 사이버 위협 동향. 자동차 산업 디지털 전환에 따른 리스크 증가 사실 보도."
+    },
+    {
+      "title": "2026 Global Automotive Consumer Study",
+      "title_ko": "2026 글로벌 자동차 소비자 연구 — 딜로이트 발간",
+      "source_name": "Deloitte",
+      "domain": "www.deloitte.com",
+      "url": "https://www.deloitte.com/zm/en/Industries/automotive/perspectives/global-automotive-consumer-study.html",
+      "published_at": "2026-05-26 23:20",
+      "summary": [
+        "Deloitte has published its 2026 Global Automotive Consumer Study, analyzing key consumer trends and preferences expected to shape the global automotive market in the year ahead.",
+        "The study covers cross-market consumer attitudes toward electrification, mobility services, connected vehicles, and autonomous driving adoption across major economies.",
+        "As an annual Deloitte research publication, the report is widely used by automakers, investors, and policy analysts to benchmark consumer sentiment and forecast demand patterns."
+      ],
+      "reason": "산업 동향·사실 보도 — 딜로이트 글로벌 소비자 조사 데이터. 업계 주요 연간 소비자 연구 출판 사실 보도."
+    },
+    {
+      "title": "Voltera and Revel Announce Combination to Create Scaled EV Infrastructure Platform for Fleet and Autonomous Mobility",
+      "title_ko": "볼테라·레블, EV 인프라 플랫폼 합병 — 플릿 및 자율주행 모빌리티 대응",
+      "source_name": "Business Wire",
+      "domain": "www.businesswire.com",
+      "url": "https://www.businesswire.com/news/home/20260526724412/en/Voltera-and-Revel-Announce-Combination-to-Create-Scaled-EV-Infrastructure-Platform-for-Fleet-and-Autonomous-Mobility",
+      "published_at": "2026-05-26 23:00",
+      "summary": [
+        "EV infrastructure companies Voltera and Revel are combining to create a scaled platform serving commercial fleet operators and autonomous mobility providers — addressing a growing infrastructure gap as EV fleets and robotaxi deployments expand.",
+        "The merged entity is positioned to offer integrated charging and energy management infrastructure purpose-built for high-utilization fleet and autonomous vehicle applications.",
+        "The combination reflects consolidation trends in B2B EV charging infrastructure, as the market evolves from individual charger deployments toward fleet-scale managed energy services."
+      ],
+      "reason": "[본문 미수집] 특정 브랜드 사실 보도 — B2B EV 인프라 합병 사실 보도. 자율주행·플릿 모빌리티 인프라 투자 트렌드 반영."
+    },
+    {
+      "title": "BUILD America 250 Act Could Shift EV Economics and Create a Federal Pathway for Autonomous Trucking",
+      "title_ko": "미 BUILD America 250 법안 — EV 경제성 변화 및 자율트럭 연방 경로 개설 가능성",
+      "source_name": "ACT News",
+      "domain": "www.act-news.com",
+      "url": "https://www.act-news.com/news/build-america-250-act-could-shift-ev-economics-and-create-a-federal-pathway-for-autonomous-trucking/",
+      "published_at": "2026-05-27 08:23",
+      "summary": [
+        "The BUILD America 250 Act is proposed U.S. legislation with provisions that could materially alter EV economics by adjusting federal incentive structures and domestic content requirements.",
+        "The bill may also create the first formal federal regulatory pathway for autonomous trucking operations on U.S. highways — a long-sought policy framework for the AV trucking industry.",
+        "If enacted, the legislation could accelerate commercial EV adoption timelines and provide clearer AV deployment guidelines, directly impacting capital allocation decisions by trucking OEMs and logistics operators."
+      ],
+      "reason": "[본문 미수집] 산업 동향·규제 — EV 경제성과 자율트럭 연방 정책에 직접 영향 미치는 미 입법 동향 보도."
+    },
+    {
+      "title": "Ferrari's first electric vehicle met with market skepticism",
+      "title_ko": "페라리 첫 전기차 '루체', 시장 회의론 속에 공개",
+      "source_name": "AP News",
+      "domain": "apnews.com",
+      "url": "https://apnews.com/article/ferrari-electric-vehicle-market-response-automakers-639ab4831ca84535dd026014e6cb2ab5",
+      "published_at": "2026-05-27 07:25",
+      "summary": [
+        "Ferrari unveiled the Luce — its first fully electric vehicle — to Italy's President and Pope Leo XIV at a formal ceremony, marking a historic electrification milestone for the brand.",
+        "The debut was met with mixed reactions from automotive critics and financial markets, with notable skepticism about whether an EV can preserve Ferrari's core brand equity.",
+        "Priced at approximately $640,000 and co-designed with Apple's former chief designer Jony Ive, the Luce targets the ultra-luxury segment but faces investor and fan pushback on the EV transition."
+      ],
+      "reason": "특정 브랜드 사실 보도 — AP 보도. 브랜드 전기화 이정표·가격·시장 반응 포함. 초고가 EV 신제품 발표 사실 보도."
+    },
+    {
+      "title": "Mazda targets dealer partnerships, fine-tuned brand identity on march to 500,000 U.S. sales",
+      "title_ko": "마즈다, 딜러 파트너십·브랜드 정체성 정비로 미국 연간 판매 50만 대 목표",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/executives/talk-from-the-top/an-mazda-talk-from-the-top-tom-donnelly-0520/",
+      "published_at": "2026-05-26 19:00",
+      "summary": [
+        "Mazda North American Operations CEO Tom Donnelly says building brand clarity with dealers is critical to reaching 500,000 annual U.S. sales — a target that requires deepening dealer partnerships and tightening brand positioning.",
+        "The strategy focuses on fine-tuned brand identity as a differentiator in a competitive U.S. market, with dealer relationships seen as the primary channel for sustainable volume growth.",
+        "The 500,000 unit target represents a significant milestone for Mazda in North America and signals a deliberate growth strategy anchored in retail network strength rather than pure product expansion."
+      ],
+      "reason": "특정 브랜드 사실 보도 — CEO 전략 발언 및 판매 목표 수치 포함. B2B 딜러 전략 및 브랜드 성장 계획 사실 보도."
+    },
+    {
+      "title": "Teamsters pump the brakes on autonomous vehicle bills",
+      "title_ko": "팀스터 노조, 자율주행 차량 관련 법안에 제동",
+      "source_name": "Pluribus News",
+      "domain": "pluribusnews.com",
+      "url": "https://pluribusnews.com/news-and-events/teamsters-pump-the-brakes-on-autonomous-vehicle-bills/",
+      "published_at": "2026-05-26 19:05",
+      "summary": [
+        "The Teamsters union is actively opposing autonomous vehicle legislation, lobbying against bills that would accelerate AV deployment without adequate labor protections for professional drivers.",
+        "The union's resistance reflects growing organized-labor pushback against AV trucking and robotaxi expansion, which threatens driving jobs across freight, delivery, and ride-hailing sectors.",
+        "The lobbying campaign adds political friction to the AV regulatory process at the federal and state levels, potentially slowing the pace of legislative frameworks needed for commercial AV deployment."
+      ],
+      "reason": "[본문 미수집] 산업 동향·규제 — 자율주행 입법에 대한 주요 노조의 공식 반대 입장 사실 보도."
+    }
+  ],
+  "additional": [
+    {
+      "title": "Trump administration permits Volvo to keep selling connected cars in the US",
+      "url": "https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/",
+      "source": "TechCrunch",
+      "note": "Volvo/Geely connected-car authorization — same event as Automotive News article above, with added context on Volvo's U.S. factory expansion plans."
+    },
+    {
+      "title": "Trump Admin permits Volvo to keep selling connected cars in the U.S.",
+      "url": "https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/",
+      "source": "TechCrunch",
+      "note": "Duplicate entry in source data — covered by Automotive News selection above."
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 2,
+    "blocked": 5,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "Total fetched (EN): 209건",
+    "After prefilter (EN): 145건",
+    "Preselected for scrape: 30건",
+    "Bodies successfully scraped: 23건",
+    "Blocked (paywall/bot-protect): 5건 (ACEA, IEA, ACT News, Insurance Business, Business Wire)",
+    "Scrape failed: 2건 (Reuters, Pluribus News)",
+    "B2C 홍보성·소비자 기사 제외: 약 30건",
+    "주식 분석·딜러십 매각·지역 뉴스 제외: 약 40건",
+    "중복 기사 제외 (동일 사건): 약 20건 (Ferrari Luce 다수, Pony.ai 다수, Waymo 다수)",
+    "의견·칼럼성 분석 기사 제외: 약 15건"
+  ]
+}

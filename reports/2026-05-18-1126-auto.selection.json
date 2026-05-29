@@ -1,0 +1,226 @@
+{
+  "date": "2026-05-18",
+  "time": "11:26 KST",
+  "keywords": ["전기차", "자율주행", "자동차", "electric vehicle", "autonomous driving", "automotive", "电动车", "自动驾驶", "新能源汽车", "電気自動車", "自動運転", "EV"],
+  "hours": 24,
+  "total": 136,
+  "candidates": 40,
+  "articles": [
+    {
+      "title": "[자율주행 규제] 실증 구역 확대 시급…테슬라와 데이터 격차 1200배 돌파",
+      "source_name": "일간투데이",
+      "domain": "www.dtoday.co.kr",
+      "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=770721",
+      "published_at": "2026-05-18 07:50",
+      "summary": [
+        "한국 자율주행 산업이 과도한 규제·실증 구역 제한으로 테슬라 대비 주행 데이터 격차 1200배 이상 발생, 글로벌 경쟁 도태 위기",
+        "국내 실증 데이터 절대 부족, 법·제도 개선 없이는 자율주행 기술 상용화 불가 경고",
+        "실증 구역 확대 및 규제 완화가 시급하다는 업계·전문가 주장 제기"
+      ],
+      "reason": "자율주행 산업 규제 현황 데이터 기반 분석 기사; 테슬라와의 격차 수치 등 구체 통계 포함, 산업 동향·전망 우선 기준 충족"
+    },
+    {
+      "title": "혼다, 美서 70년 만에 최대 위기…전기차 전략 왜 무너졌나",
+      "source_name": "디지털투데이",
+      "domain": "www.digitaltoday.co.kr",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=666689",
+      "published_at": "2026-05-18 11:20",
+      "summary": [
+        "혼다 북미 EV 전략이 미국 정책 변화·판매 부진·유통 전략 미흡으로 흔들리고 있다는 전문 매체 분석",
+        "캐나다 EV 공장 무기한 동결 등 전략 수정 불가피, EV 목표 대폭 하향",
+        "마케팅·유통망 부족이 테슬라·현대차 대비 열세 원인으로 지목"
+      ],
+      "reason": "혼다 EV 전략 실패 사실 기반 분석 보도; 투자·사업 변경 등 특정 브랜드 사실 보도 기준 충족"
+    },
+    {
+      "title": "테슬라, 로보택시 사고 17건 경위 공개…원격 조종 중 충돌도",
+      "source_name": "디지털투데이",
+      "domain": "www.digitaltoday.co.kr",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=666679",
+      "published_at": "2026-05-18 11:20",
+      "summary": [
+        "테슬라가 NHTSA에 제출한 비공개 로보택시 시험 운행 사고 17건 경위를 처음으로 공개",
+        "2025년 7월~2026년 3월 오스틴 시험 운행 중 발생, 2026년형 모델Y 차량 포함",
+        "다수는 상대 차량 과실이었으나 원격 조종 중 충돌 사례도 포함되어 자율주행 안전 논란 지속"
+      ],
+      "reason": "테슬라 자율주행 사고 데이터 최초 공개 사실 보도; 구체 사고 건수·경위 포함, 특정 브랜드 사실 보도 기준 충족"
+    },
+    {
+      "title": "GM·포드·스텔란티스 사무직 2만개 증발…자동차 업계, AI 재편 본격화",
+      "source_name": "디지털투데이",
+      "domain": "www.digitaltoday.co.kr",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=666660",
+      "published_at": "2026-05-18 11:22",
+      "summary": [
+        "GM·포드·스텔란티스 빅3에서 사무직 2만 개 이상 감원, AI 자동화 전환 가속화",
+        "웨이모(Waymo)는 기술 고도화, 테슬라 로보택시는 원격 운영 중 사고 등 자율주행 명암 공존",
+        "소프트웨어·AI 역량이 자동차 업계 핵심 경쟁력으로 부상, 인력 구조 재편 본격화"
+      ],
+      "reason": "미국 자동차 업계 AI 재편 산업 동향 기사; 다수 기업 비교·통계 포함, 산업 동향·전망 기준 충족"
+    },
+    {
+      "title": "인천공항, 세계 최초로 자율주행 셀프체크인 로봇 운영",
+      "source_name": "세계일보",
+      "domain": "www.segye.com",
+      "url": "https://www.segye.com/newsView/20260518506641?OutUrl=naver",
+      "published_at": "2026-05-18 11:10",
+      "summary": [
+        "인천국제공항공사, 셀프체크인·안내순찰·도슨트 자율주행 로봇 3종 31대를 세계 최초로 상용 운영 시작",
+        "자율주행 기술·생성형 AI·5G 특화망·디지털트윈 접목, 로봇이 여객에게 먼저 다가가 서비스 제공",
+        "종래 고정 키오스크와 달리 로봇이 능동적으로 이동하며 체크인 지원, 공항 디지털화 선도"
+      ],
+      "reason": "자율주행 로봇 세계 최초 공항 상용화 사실 보도; 사양·시장 영향 등 객관 정보 포함, 신제품 발표 기준 충족"
+    },
+    {
+      "title": "인도 전역으로 넓힌 배터리 동맹…현대차·기아, IIT와 미래차 기술 전략 확대",
+      "source_name": "인더스트리뉴스",
+      "domain": "www.industrynews.co.kr",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=81151",
+      "published_at": "2026-05-18 11:26",
+      "summary": [
+        "현대차·기아, 인도 공과대학 7곳(IIT 계열)과 전기차 배터리·전동화·AI 기반 V2G 기술 공동 연구체계 구축",
+        "TVS Motor Company와 인도 맞춤형 3륜 전기차(E3W) 개발·상용화 협력도 추진 중",
+        "올해 1분기 인도 역대 최대 판매 실적과 맞물려 현지화·기술 자립 전략 강화"
+      ],
+      "reason": "현대차·기아 인도 전기차 기술 협력 확대 사실 보도; 구체 대학명·협력 내용 포함, 특정 브랜드 사실 보도 기준 충족"
+    },
+    {
+      "title": "Honda doubles down on hybrids after abandoning EV target and posting huge first loss",
+      "source_name": "The Driven",
+      "domain": "thedriven.io",
+      "url": "https://thedriven.io/2026/05/18/honda-doubles-down-on-hybrids-after-abandoning-ev-target-and-posting-huge-first-loss/",
+      "published_at": "2026-05-18 10:15",
+      "summary": [
+        "Honda posted its first-ever annual net loss and abandoned its aggressive EV sales target, pivoting heavily to hybrids",
+        "The company froze a CAD 15 billion Canadian EV factory project indefinitely and revised its 2040 EV/FCV goal downward",
+        "Honda's new \"Triple Half\" HEV strategy targets three vehicle size segments to compete with Chinese EVs"
+      ],
+      "reason": "Major automaker strategy reversal with specific financial data and product roadmap details; meets brand factual reporting and industry trend criteria"
+    },
+    {
+      "title": "Can electric trucks win over Australia's fossil fuel diehards? Or is diesel here for the long haul?",
+      "source_name": "The Guardian",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/environment/2026/may/18/can-electric-trucks-win-over-australias-fossil-fuel-die-hards-or-is-diesel-here-for-the-long-haul",
+      "published_at": "2026-05-18 00:05",
+      "summary": [
+        "Chinese EV truck maker Windrose's all-electric prime mover outperformed diesel counterparts in real-world Australian field trials",
+        "Fleet operators remain hesitant due to charging infrastructure gaps and range anxiety on remote Australian routes",
+        "Comprehensive market analysis covering fleet operator attitudes, infrastructure data, and policy landscape"
+      ],
+      "reason": "In-depth EV commercial vehicle market analysis with real-world performance data and multiple stakeholder perspectives; meets industry trend criteria"
+    },
+    {
+      "title": "AI-Governed EV Charging Could Extend Battery Life Nearly 23%",
+      "source_name": "The Drive",
+      "domain": "www.thedrive.com",
+      "url": "https://www.thedrive.com/news/ai-governed-ev-charging-could-extend-battery-life-nearly-23",
+      "published_at": "2026-05-18 01:00",
+      "summary": [
+        "New research shows AI-optimized EV charging protocols can extend battery life by up to 22.7% versus standard fast charging",
+        "The system adjusts charging speed and patterns in real time based on battery state, temperature, and grid conditions",
+        "Findings could significantly reduce EV total cost of ownership and improve used EV residual values"
+      ],
+      "reason": "Technology research with quantifiable battery longevity impact and specific improvement data; meets new technology with objective information criteria"
+    },
+    {
+      "title": "Robotaxis coming to London pose a threat to traditional cabbies who memorize 25,000 streets to earn licenses",
+      "source_name": "CBS News",
+      "domain": "www.cbsnews.com",
+      "url": "https://www.cbsnews.com/news/london-black-cab-robotaxi-ai-60-minutes/",
+      "published_at": "2026-05-18 08:17",
+      "summary": [
+        "CBS 60 Minutes reports robotaxis are expanding into London, where traditional cabbies must master 25,000 streets via the grueling \"Knowledge\" test",
+        "Autonomous taxi operators are advancing toward commercial deployment, raising questions about labor displacement and public safety",
+        "London's regulatory framework and public trust remain key hurdles for full robotaxi commercialization"
+      ],
+      "reason": "자율주행 택시 글로벌 확산과 사회경제적 영향 분석; 구체 비교 데이터 포함, 산업 동향·전망 기준 충족"
+    },
+    {
+      "title": "中国电动车出口占比超40%，全球汽车市场格局正如何被重塑？",
+      "source_name": "新浪新闻",
+      "domain": "news.sina.cn",
+      "url": "https://news.sina.cn/bignews/insight/2026-05-17/detail-inhyezxm3568424.d.html",
+      "published_at": "2026-05-17 21:15",
+      "summary": [
+        "2025년 중국 자동차 수출 709.8만 대, 신에너지차 비중 36.8%(261.5만 대)로 세계 수출 점유율 40% 돌파",
+        "기술 파괴·시장 재편·규칙 개정 세 가지 힘으로 중국 주도 재편 국면, 단순 수출국에서 규칙 제정자로 도약",
+        "글로벌 완성차 업체들의 EV 전략 후퇴와 대비되는 중국 EV 업계의 공세적 확장"
+      ],
+      "reason": "중국 EV 수출 산업 동향 분석 기사; 구체적 수출 통계·시장 점유율 포함, 산업 동향·전망 기준 충족"
+    },
+    {
+      "title": "本田69年首次亏损，净亏182亿元，电动化成主因",
+      "source_name": "搜狐网 (华夏时报)",
+      "domain": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1023986925_121925623?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "published_at": "2026-05-18 08:44",
+      "summary": [
+        "혼다 2025 회계연도 순손실 4239억엔(약 182억 위안), 1957년 도쿄증시 상장 이래 첫 연간 적자",
+        "미국 관세로 14.2억 달러 이익 감소 + 전동화 프로젝트 평가절하 3.62억 달러 이중 압박",
+        "사장 미베 토시히로, EV 사업 철수 불가 선언하며 전략 수정 추진 방향 공표"
+      ],
+      "reason": "혼다 재무 실적 중문 사실 보도; 구체 손실 금액·원인 분석 포함, 특정 브랜드 사실 보도 기준 충족"
+    },
+    {
+      "title": "新能源车OTA锁电何解？",
+      "source_name": "新浪财经 (中国经营报)",
+      "domain": "finance.sina.cn",
+      "url": "https://finance.sina.cn/2026-05-18/detail-inhyhckx3077860.d.html?vt=4&cid=76675&node_id=76675",
+      "published_at": "2026-05-18 05:34",
+      "summary": [
+        "중국 신에너지차 업계에서 OTA 업데이트를 통한 배터리 용량 잠금(锁电) 논란 확산",
+        "중국자동차공업협회(中汽协), 소셜미디어에 퍼진 8개 차량사 소환 내용이 사실 무근이라고 공식 해명",
+        "배터리 안전 우선 vs 소비자 충전 용량 불만 간 갈등 지속, 업계 자율 규제 필요성 제기"
+      ],
+      "reason": "중국 EV OTA 배터리 정책 이슈 사실 보도; 중국자동차공업협회 공식 입장 포함, 산업 동향·정책 기준 충족"
+    },
+    {
+      "title": "オートバックスが中国・奇瑞と組んでEV新ブランドを始動！日産リーフ開発者との共闘、2029年までに4車種投入",
+      "source_name": "au Webポータル",
+      "domain": "article.auone.jp",
+      "url": "https://article.auone.jp/detail/1/3/6/211_6_r_20260518_1779052862469691",
+      "published_at": "2026-05-18 06:27",
+      "summary": [
+        "일본 자동차용품 체인 오토백스와 중국 치루이(奇瑞)가 합작사 설립, 2027년부터 중국산 EV를 일본 시장에 투입 예정",
+        "닛산 리프 개발자 출신 엔지니어와 협력, 2029년까지 4차종 출시 계획",
+        "중국 EV 생산·일본 유통·네트워크를 결합한 수평 분업 모델로 일본 내 EV 보급 가속화 목표"
+      ],
+      "reason": "일중 EV 합작 신브랜드 출범 사실 보도; 구체적 일정·차종 계획·협력 구조 포함, 신제품 발표·특정 브랜드 기준 충족"
+    },
+    {
+      "title": "ホンダはHEVで四輪事業を再構築、中国勢に対抗する「トリプルハーフ」とは何か",
+      "source_name": "Yahoo!ニュース (MONOist)",
+      "domain": "news.yahoo.co.jp",
+      "url": "https://news.yahoo.co.jp/articles/c7219caab76e8e131518991b65a043e1dcbc9cd2",
+      "published_at": "2026-05-18 06:00",
+      "summary": [
+        "혼다, 2040년 EV·FCV 100% 목표를 대폭 하향하고 HEV 중심 재건 전략인 2026 비즈니스 업데이트 발표",
+        "소형·중형·대형 세 플랫폼 각 절반을 HEV화하는 트리플 하프 전략으로 중국 EV 업체에 대응",
+        "EV 전환 과속으로 인한 수익성 악화를 HEV로 만회하며 중국 시장 재건 목표"
+      ],
+      "reason": "혼다 EV 전략 수정 구체 내용 일문 보도; 트리플 하프 전략 등 새 방향성 포함, 특정 브랜드 사실 보도 기준 충족"
+    }
+  ],
+  "additional": [
+    {"title": "전기차·AI 수요 증가에…배터리 소재 가격 3년 만에 최고", "url": "https://www.hankyung.com/article/2026051718371", "source": "한국경제", "note": "배터리 소재 가격 3년 최고 동향 기사, 전기차·AI 수요 연계 심층 분석"},
+    {"title": "중고차시장, 역성장 속 법인 비중 늘어난 이유는?", "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=720829", "source": "THE Biz", "note": "중고 전기차 거래 88.4% 급증 등 4월 중고차 시장 통계 분석"},
+    {"title": "현대차그룹, 홍콩 수소사업 본격화…생산·충전·운송 밸류체인 구축", "url": "https://biz.heraldcorp.com/article/10739697?ref=naver", "source": "헤럴드경제", "note": "현대차그룹 홍콩 수소 인프라 MOU 체결, 10개사 참여"},
+    {"title": "JLR and General Motors eye £900m contract to build new range of military trucks", "url": "https://www.theguardian.com/business/2026/may/17/jaguar-land-rover-general-motors-military-contract-trucks", "source": "The Guardian", "note": "JLR·GM, 영국 군용 트럭 £900m 계약 추진 - 자동차 업계 방산 확장"},
+    {"title": "分化格局显现 新能源车企蓄力向上", "url": "https://economy.rednet.cn/content/646049/52/15923334.html", "source": "湖南红网", "note": "2025 중국 신에너지차 기업 13개사 실적 분석, 영업이익 양극화 동향"},
+    {"title": "日本の電気自動車充電インフラ市場規模、2034年までに65億8050万米ドルに到達", "url": "https://newscast.jp/smart/news/1751573", "source": "Newscast.jp", "note": "일본 EV 충전 인프라 시장 2034년 CAGR 16.32% 성장 전망 데이터"}
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 10,
+    "blocked": 1,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "본문 300자 미만 단신 제외: 약 30건",
+    "스크랩 실패(본문 없음) 제외: 10건",
+    "차단됨(blocked) 제외: 1건",
+    "동일 사건 중복(1건으로 통합): 약 12건 (현대차·기아 인도 IIT 관련 8건, 인천공항 자율주행로봇 5건, 혼다 위기 ko/zh/ja 중복, 테슬라 로보택시 사고 중복, 스바루 EV 연기 중복 등)",
+    "키워드 무관·홍보성 제외: 약 20건 (정치 선거, 여행, 소방 사건, ETF 시세, 교통 범칙금, 법인세 등)"
+  ]
+}

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-13</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-13 · 08:33 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>로봇산업, 휴머노이드</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 88건 / 후보 72건 / 추천 5건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>유진투자증권 &#34;로봇 산업의 시계, 다시 돌아간다&#34; - 로봇신문</h3>
+      <div class="news-meta">
+        <span class="source">로봇신문</span>
+        <span>·</span>
+        <span>2026-05-12 13:53</span>
+<span>·</span><span>www.irobotnews.com</span>      </div>
+      <a class="news-link" href="https://www.irobotnews.com/news/articleView.html?idxno=46323" target="_blank" rel="noopener">https://www.irobotnews.com/news/articleView.html?idxno=46323</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>유진투자증권이 103페이지 분량 보고서로 2026년을 &#39;휴머노이드 초기 양산 원년&#39;으로 규정, 산업 구조 실질 전환 진단</li><li>공급망 선점·핵심 부품 기업 선별이 향후 3~5년 로봇 투자의 핵심 변수로 부상 전망</li><li>테슬라·피규어AI 등 주요 기업 공급망 분석, 국내 모터·감속기·센서 기업 수혜 기대감 확산</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 증권사 103페이지 보고서로 2026 휴머노이드 양산 원년·공급망 분석, 수치와 현장 데이터 기반 종합 진단</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>&#34;반도체 다음 타자&#34; 하루 새 18% 폭등…외인도 쓸어담았다</h3>
+      <div class="news-meta">
+        <span class="source">한국경제</span>
+        <span>·</span>
+        <span>2026-05-13 06:01</span>
+<span>·</span><span>www.hankyung.com</span>      </div>
+      <a class="news-link" href="https://www.hankyung.com/article/2026051217781" target="_blank" rel="noopener">https://www.hankyung.com/article/2026051217781</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>LG전자 주가 장중 19만원 돌파 역대 최고가, 레인보우로보틱스 등 로봇주 동반 강세</li><li>LG전자, 2028년 상용화 목표 &#39;집사 휴머노이드&#39; 전략 주목…가전 연동성·가격 접근성 경쟁력</li><li>외국인 투자자 매수세 유입, 보안 이슈 적고 자체 기술력 보유한 가정용 로봇 선점 기대</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: LG전자 주가 신고가 및 집사 휴머노이드 사업 전략 상세 보도, 시장 반응과 경쟁 비교 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>“한국이 키운 산업공식”…중국, AI·로봇·반도체로 역추격 - 글로벌이코노믹</h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-12 15:26</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/article/General-News/2026/05/202605120826129300f7ba87f45b_1" target="_blank" rel="noopener">https://www.g-enews.com/article/General-News/2026/05/202605120826129300f7ba87f45b_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>전기차·배터리·AI·로봇·드론·조선까지 중국 기업이 한국 주력 산업 전반을 전방위 압박</li><li>공급망·인재·산업 생태계 전체의 싸움으로 확대…단순 기술 경쟁을 넘어선 구조적 경쟁</li><li>미·중 AI·반도체·로봇 패권 경쟁 격화 속 글로벌 산업 질서 급속 재편 진단</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 중·미 vs 한국 로봇·AI 산업 전방위 경쟁 분석, 다수 산업 섹터 비교·데이터 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>현대차, 보스턴다이나믹스 IPO 준비…기업가치는 30조원</h3>
+      <div class="news-meta">
+        <span class="source">정기뉴스</span>
+        <span>·</span>
+        <span>2026-05-13 00:00</span>
+<span>·</span><span>www.junggi.co.kr</span>      </div>
+      <a class="news-link" href="https://www.junggi.co.kr/news/articleView.html?idxno=36405" target="_blank" rel="noopener">https://www.junggi.co.kr/news/articleView.html?idxno=36405</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차 보스턴다이나믹스, CEO 포함 지휘부 전원 공석 사태…IPO 준비·아틀라스 양산 일정 차질 우려</li><li>창립 멤버 포함 핵심 경영진 연쇄 이탈, 현대차 &#39;제조 DNA&#39;와 BD &#39;연구 DNA&#39; 내부 갈등 분석</li><li>기업가치 30조원 평가 속 상반기 예비심사 청구 계획, 현재 책임자 부재로 일정 불투명</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 보스턴다이내믹스 IPO 준비와 경영진 이탈 위기 사실 기반 보도, 아틀라스 양산 영향 분석</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>일본, &#39;생각하는 로봇공장&#39;이 대세…피지컬 AI로 제조업 재설계</h3>
+      <div class="news-meta">
+        <span class="source">동포뉴스</span>
+        <span>·</span>
+        <span>2026-05-12 22:40</span>
+<span>·</span><span>www.dongponews.net</span>      </div>
+      <a class="news-link" href="https://www.dongponews.net/news/articleView.html?idxno=57969" target="_blank" rel="noopener">https://www.dongponews.net/news/articleView.html?idxno=57969</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>일본은 &#39;인간형 로봇&#39; 대신 기존 산업용 로봇 지능화 전략 선택…현장 문제해결 중심 현실 전략</li><li>FANUC, AI 연결 로봇으로 외부 상황 이해·자율 판단 구현…히타치도 피지컬AI 국가전략 참여</li><li>한·미의 화려한 휴머노이드 접근과 달리 제조 강국으로서 점진적·안전 우선 전략 대조</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 일본의 피지컬AI 제조 전략과 휴머노이드 노선 비교 분석, 글로벌 전략 다양성 제시</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.asiatoday.co.kr/kn/view.php?key=20260512010003009" target="_blank" rel="noopener">보스턴다이내믹스 인력 이탈 확산…아틀라스 상용화 성장통</a> — 아시아투데이
+<span class="note">(idx 27 - BD 인력 이탈과 현대차 갈등 구조 상세 분석)</span>      </li>
+      <li>
+        <a href="https://zdnet.co.kr/view/?no=20260512130900" target="_blank" rel="noopener">피규어AI 휴머노이드 2대, 2분만에 침실 정리…중앙 통제 없이 협업</a> — 지디넷코리아
+<span class="note">(idx 43 - Figure AI 데모 영상, 실시간 협업 기술 소개)</span>      </li>
+      <li>
+        <a href="https://www.edaily.co.kr/News/Read?newsId=03371846645448592&amp;mediaCodeNo=257" target="_blank" rel="noopener">로봇산업진흥원, 휴머노이드 부품 실증·상용화 KTL·KETI와 협력 MOU</a> — 이데일리
+<span class="note">(idx 7 - 정부 지원체계 구축, 국내 부품기업 성능 검증)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>4</strong>건 스크랩 실패</div>
+      <div><strong>0</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 88건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>body &lt; 300자 (단신): 16건</li><li>off-topic (정치선거/식품업/일반증시 등): ~25건</li><li>동일 사건 중복 dedup (격투기/지아이텍MOU/벤슨 등): ~12건</li><li>키워드 적합도 부족 (로봇 단순 언급): ~5건</li><li>최종 후보 검토 72건 → 5건 선정</li>    </ul>
+    <p>→ 후보 72건 중 5건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-13
+  </footer>
+
+</div>
+</body>
+</html>

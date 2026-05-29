@@ -1,0 +1,150 @@
+﻿=== 1. New car registrations: +4.2% in April 2026 year-to-date; battery-electric 19.7% market share - ACEA - European Automobile Manufacturers' Association
+domain=www.acea.auto status=blocked pub=2026-05-27T12:58
+URL=https://www.acea.auto/pc-registrations/new-car-registrations-4-2-in-april-2026-year-to-date-battery-electric-19-7-market-share/
+SUMMARY=New car registrations: +4.2% in April 2026 year-to-date; battery-electric 19.7% market share  ACEA - European Automobile Manufacturers' Association
+
+=== 2. Trends in electric cars – Global EV Outlook 2026 – Analysis - IEA – International Energy Agency
+domain=www.iea.org status=blocked pub=2026-05-27T12:38
+URL=https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars
+SUMMARY=Trends in electric cars – Global EV Outlook 2026 – Analysis  IEA – International Energy Agency
+
+=== 3. Robotaxis scale up: Pony.ai Q1 revenue up 145%, targets 3,500-car fleet - Stock Titan
+domain=www.stocktitan.net status=ok pub=2026-05-26T18:00
+URL=https://www.stocktitan.net/news/PONY/pony-ai-inc-reports-first-quarter-2026-financial-results-with-7evtvu02na5l.html
+BODY=PONY AI Inc. Reports First Quarter 2026 Financial Results with Continued Growth in Robotaxi Revenues and Expanding Fleet Deployment Rhea-AI Impact (High) Rhea-AI Sentiment (Neutral) Tags earnings AI Rhea-AI Summary English Arabic French German Italian Korean Spanish Pony AI (NASDAQ:PONY) reported unaudited Q1 2026 revenues of US$34.3 million , up 145.0% year-over-year, with gross profit of US$5.6 million and gross margin of 16.2%. Robotaxi revenues grew 395.4% to US$8.6 million, Robotruck revenues rose 31.0% to US$10.2 million, and Intelligent solutions revenues increased 246.5% to US$15.5 mil
+
+=== 4. Waymo pauses freeway rides in San Francisco, Los Angeles over safety - USA Today
+domain=www.usatoday.com status=ok pub=2026-05-27T03:33
+URL=https://www.usatoday.com/story/news/california/2026/05/26/waymo-suspends-all-freeway-rides-including-san-francisco-and-los-angeles-due-to-safety-concerns/90261233007/
+BODY=CALIFORNIA Waymo LLC Add Topic Waymo pauses freeway rides in San Francisco, Los Angeles over safety Noe Padilla USA TODAY May 26, 2026, 2:33 p.m. ET Hear this story Waymo, the self-driving robotaxi company , is temporarily pausing its vehicles from operating on U.S. freeways, including in San Francisco and Los Angeles, to address safety concerns after reports emerged that the vehicles were operating unsafely. Within the last two months, the company received criticism after unoccupied cars were captured entering flooded roadways in San Antonio and Atlanta, as well as a vehicle reportedly speedi
+
+=== 5. Stellantis to invest €1 billion in France factory for next-generation electric vehicles - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-26T22:52
+URL=https://www.autonews.com/stellantis/ane-stellantis-mulhouse-investment-0526/
+BODY=President Emmanuel Macron of France announced the investment at the Mulhouse plant, one of the largest in an automotive factory in France in recent years. The new EVs will be launched starting in 2029.
+
+=== 6. Stellantis and Wayve Partner on Supervised Automated Driving System - Future Transport-News
+domain=futuretransport-news.com status=ok pub=2026-05-26T20:43
+URL=https://futuretransport-news.com/stellantis-and-wayve-partner-on-supervised-automated-driving-system/
+BODY=Stellantis and Wayve have announced a strategic partnership to integrate AI-based driving technology into Stellantis’ automated driving platform to enable hands-free supervised driving in urban and highway environments. The collaboration will see Wayve’s AI driving system incorporated into Stellantis’ STLA AutoDrive platform. The system is intended to support “Level 2++” capability, allowing hands-free operation under driver supervision in defined conditions across city and motorway routes. Collaboration will integrate Wayve’s AI-powered driving capabilities into Stellantis’ STLA AutoDrive pla
+
+=== 7. Tariff deals with EU, Japan, South Korea loom over North America trade talks - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-26T20:00
+URL=https://www.autonews.com/manufacturing/an-usmca-tariffs-global-trade-agreements-0526/
+BODY=The Trump administration's trade agreements with foreign partners have created relative advantages that could shape this year's review of the United States-Mexico-Canada Agreement, experts say.
+
+=== 8. Mercedes to launch urban assisted driving system in Germany this year after China, U.S. rollouts - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-26T18:41
+URL=https://www.autonews.com/mercedes-benz/ane-mercedes-urban-automated-driving-germany-0526/
+BODY=The German automaker will bring its urban assisted driving system to its home market by year-end before expanding nationwide in early 2027, aiming to stay ahead in the race with BMW and Tesla for automated city driving in Europe.
+
+=== 9. Tesla Robotaxi Crashes Blamed on Human Teleoperators: Backup System Failed Twice in NHTSA Data - Tech Times
+domain=www.techtimes.com status=ok pub=2026-05-27T00:45
+URL=https://www.techtimes.com/articles/317224/20260526/tesla-robotaxi-crashes-blamed-human-teleoperators-backup-system-failed-twice-nhtsa-data.htm
+BODY=Tesla Robotaxi crash reports, now unredacted by NHTSA, show two Austin incidents were caused by human teleoperators who took remote control when the autonomous system stalled — raising urgent questions about Tesla’s self-driving car crash fallback model as the fleet expands to seven US cities.
+
+=== 10. Regulatory tailwinds are a deciding factor for our global expansion: Pony.AI CEO - CNBC
+domain=www.cnbc.com status=ok pub=2026-05-27T13:22
+URL=https://www.cnbc.com/video/2026/05/27/regulatory-tailwinds-a-deciding-factor-for-global-expansion-ponyai.html
+BODY=James Peng, CEO of autonomous driving technology company Pony.AI, discusses how easing regulations is shaping commercial licensing and supporting the company's global expansion plans. He also shares insights into Pony.AI's R&D strategy and how the company balances innovation with profitability.
+
+=== 11. China’s EV exports surge 40 percent in April - Al Jazeera
+domain=www.aljazeera.com status=ok pub=2026-05-27T14:34
+URL=https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april
+BODY=Asia bought the most Chinese EVs of any region, followed by Europe and Latin America, data compiled by Bloomberg shows.
+
+=== 12. Facing Chinese rivals, Hyundai accelerates robotaxi plans and cost cuts - digitimes
+domain=www.digitimes.com status=ok pub=2026-05-27T15:14
+URL=https://www.digitimes.com/news/a20260527PD219/hyundai-robotaxi-cost-automakers-price-war.html
+BODY=As Chinese automakers intensify a global price war, South Korea's Hyundai Motor Group is responding on two fronts at once: accelerating its push into autonomous mobility while pressing suppliers for sweeping cost cuts that could reshape its manufacturing ecosystem.
+
+=== 13. Gothenburg's self-driving bus trammed on day one - The Register
+domain=www.theregister.com status=ok pub=2026-05-26T21:49
+URL=https://www.theregister.com/offbeat/2026/05/26/gothenburgs-self-driving-bus-trammed-on-day-one/5246159
+BODY=Offbeat Gothenburg's self-driving bus trammed on day one Autonomous shuttle's second passenger trip ends with rear-end collision and a tow truck Richard Speed Richard Speed Published tue 26 May 2026 // 13:49 UTC A new self-driving bus service in the Swedish city of Gothenburg got off to a rough start this week when one of its vehicles was hit by a tram on its second passenger-carrying trip. The autonomous bus, running on route 169 between Gothenburg Central Station and Liseberg, opened to passengers on May 25. It was struck from behind shortly after setting off on its second run, resulting in 
+
+=== 14. 2026 Global Automotive Consumer Study - Deloitte
+domain=www.deloitte.com status=ok pub=2026-05-26T23:20
+URL=https://www.deloitte.com/zm/en/Industries/automotive/perspectives/global-automotive-consumer-study.html
+BODY=Our 2026 Global Automotive Consumer Study analyses key consumer trends and preferences anticipated to shape the global automotive market in the year ahead.
+
+=== 15. Trump administration permits Volvo to keep selling connected cars in the US - TechCrunch
+domain=techcrunch.com status=ok pub=2026-05-27T07:55
+URL=https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/
+BODY=Volvo, which is majority owned by China's Geely Holdings, said it can now move forward with its expansion plans for its U.S. factory.
+
+=== 16. Voltera and Revel Announce Combination to Create Scaled EV Infrastructure Platform for Fleet and Autonomous Mobility - Business Wire
+domain=www.businesswire.com status=blocked pub=2026-05-26T23:00
+URL=https://www.businesswire.com/news/home/20260526724412/en/Voltera-and-Revel-Announce-Combination-to-Create-Scaled-EV-Infrastructure-Platform-for-Fleet-and-Autonomous-Mobility
+SUMMARY=Voltera and Revel Announce Combination to Create Scaled EV Infrastructure Platform for Fleet and Autonomous Mobility  Business Wire
+
+=== 17. Honda to halt Ridgeline production until 2028 makeover to meet tougher emissions rules - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-27T03:10
+URL=https://www.autonews.com/honda/an-honda-ridgeline-hiatus-0526/
+BODY=The Ridgeline makeover is expected to include a new design, revised components and an updated V-6 engine to comply with stricter emissions standards.
+
+=== 18. British automakers could face U.S. import limit, pay higher tariffs with UK-built Toyota GR Corolla - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-26T21:00
+URL=https://www.autonews.com/manufacturing/an-uk-trade-deal-angst-0526/
+BODY=The U.S.- U.K. trade deal caps British automobile exports at 100,000 per year. As new U.K.-built models go on sale in the U.S., British automakers could face a quota crunch.
+
+=== 19. Ferrari Reveals Luce, Its First Fully Electric Vehicle, Co-Designed by Jony Ive - CNET
+domain=www.cnet.com status=ok pub=2026-05-27T03:32
+URL=https://www.cnet.com/roadshow/news/first-ferrari-ev-co-designed-by-jony-ive-is-here/
+BODY=The first fully electric sports car from Ferrari, the Luce, has arrived, several years after its announcement . The 2027 Ferrari Luce has a base price of 550,000 euros (equivalent to about $640,000). The Luce, which translates as "light," has four doors and is Ferrari's first five-seater. The appearance departs from other Ferraris, with a glass-and-aluminum design that might remind you of iconic Apple products. The firm LoveFrom, led by former Apple designers Jony Ive and Marc Newson, was enlisted to develop Luce's aesthetic. The brand's new style has sparked a digital firestorm, with many cal
+
+=== 20. Automotive ransomware more than doubled – and AI is partly to blame - Insurance Business
+domain=www.insurancebusinessmag.com status=blocked pub=2026-05-27T01:14
+URL=https://www.insurancebusinessmag.com/ca/news/cyber/automotive-ransomware-more-than-doubled--and-ai-is-partly-to-blame-576616.aspx
+SUMMARY=Automotive ransomware more than doubled – and AI is partly to blame  Insurance Business
+
+=== 21. IEA Global Electric Car Sales Topped 20 Million In 2025 - Crude Oil Prices Today | OilPrice.com
+domain=oilprice.com status=ok pub=2026-05-27T09:00
+URL=https://oilprice.com/Energy/Energy-General/IEA-Global-Electric-Car-Sales-Topped-20-Million-In-2025.html
+BODY=Global EV sales surged 20% in 2025 to 20.7 million vehicles, accounting for 25% of all global car sales.
+
+=== 22. EV Batteries Fuel U.S., Global Automotive Project Spending - Industrial Info Resources
+domain=www.industrialinfo.com status=scrape_failed pub=2026-05-27T16:22
+URL=https://www.industrialinfo.com/news/article/ev-batteries-fuel-us-global-automotive-project-spending--358236
+SUMMARY=EV Batteries Fuel U.S., Global Automotive Project Spending  Industrial Info Resources
+
+=== 23. BUILD America 250 Act Could Shift EV Economics and Create a Federal Pathway for Autonomous Trucking - act-news.com
+domain=www.act-news.com status=blocked pub=2026-05-27T08:23
+URL=https://www.act-news.com/news/build-america-250-act-could-shift-ev-economics-and-create-a-federal-pathway-for-autonomous-trucking/
+SUMMARY=BUILD America 250 Act Could Shift EV Economics and Create a Federal Pathway for Autonomous Trucking  act-news.com
+
+=== 24. Teamsters pump the brakes on autonomous vehicle bills - Pluribus News
+domain=pluribusnews.com status=scrape_failed pub=2026-05-26T19:05
+URL=https://pluribusnews.com/news-and-events/teamsters-pump-the-brakes-on-autonomous-vehicle-bills/
+SUMMARY=Teamsters pump the brakes on autonomous vehicle bills  Pluribus News
+
+=== 25. Korean semiconductor giants lag in global automotive chip race - Korea JoongAng Daily
+domain=koreajoongangdaily.joins.com status=ok pub=2026-05-27T13:12
+URL=https://koreajoongangdaily.joins.com/news/2026-05-27/business/industry/Korean-semiconductor-giants-lag-in-global-automotive-chip-race/2601290
+BODY=Korean semiconductor giants lag in global automotive chip race Published: 27 May. 2026, 13:12 Updated: 27 May. 2026, 13:43 An automotive semiconductor is displayed at an exhibition held in central Seoul on May 20, 2025. [YONHAP] Despite Korea’s semiconductor industry emerging as a memory powerhouse amid the AI chip boom, the country continues to lag in automotive chips. U.S. chipmaker Micron led the global automotive memory chip market with a 51.7 percent share based on 2024 revenue, according to the Korea Automotive Technology Institute on Tuesday. Related Article Samsung Electronics, SK hyni
+
+=== 26. Synthetic motor oil shortage could last until mid-2027. What service departments need to know - Automotive News
+domain=www.autonews.com status=ok pub=2026-05-27T03:04
+URL=https://www.autonews.com/retail/service-and-parts/an-synthetic-motor-oil-shortage-cb-0526/
+BODY=The U.S. faces a critical synthetic motor oil shortage that could last until mid-2027 after the Iran war disrupted Middle East supplies that provide nearly half of key ingredients.
+
+=== 27. Uber drivers in Massachusetts just pulled off the biggest labor win since 1941 — just before the robots arrive - Fortune
+domain=fortune.com status=ok pub=2026-05-27T04:40
+URL=https://fortune.com/2026/05/26/massachusetts-gig-drivers-union-automation-uber-lyft/
+BODY=Drivers for ride-hailing apps such as Uber and Lyft in Massachusetts became the first in the nation Tuesday to certify a union, marking a milestone in the growing effort to organize gig-economy workers amid ongoing concerns over pay, expenses and working conditions. Recommended Video The victory could provide a model for similar campaigns gaining traction in states including California and Illinois, where labor organizers are increasingly targeting app-based industries as drivers also grapple with the rapid expansion of self-driving technology . As drivers waved signs and chanted with the gold
+
+=== 28. Torc Robotics Announces First-Ever Autonomous-Trucking Partnership at Mila to Advance Physical AI - Yahoo Finance
+domain=finance.yahoo.com status=ok pub=2026-05-27T05:00
+URL=https://finance.yahoo.com/sectors/technology/articles/torc-robotics-announces-first-ever-200000966.html
+BODY=This is a paid press release. Contact the press release distributor directly with any inquiries. Torc Robotics Announces First-Ever Autonomous-Trucking Partnership at Mila to Advance Physical AI Business Wire Wed, May 27, 2026 at 5:00 AM GMT+9 4 min read MONTREAL & BLACKSBURG, Va., May 26, 2026 --( BUSINESS WIRE )-- Torc Robotics , a pioneer in self-driving vehicle technology, today announced a new strategic partnership with Mila – Quebec Artificial Intelligence Institute , one of the world’s leading centers for machine learning research. Through this collaboration, Torc will establish a prese
+
+=== 29. Chinese electric truck startup Zeron attracts fresh investment - electrive.com
+domain=www.electrive.com status=ok pub=2026-05-27T13:15
+URL=https://www.electrive.com/2026/05/27/chinese-electric-truck-startup-zeron-attracts-fresh-investment/
+BODY=Commercial Vehicles Chinese electric truck startup Zeron attracts fresh investment Chinese heavy electric truck startup Zeron has completed the second phase of its Series B funding round, bringing the company’s external investment since March to around $400 million, equivalent to approximately €344 million. Image: Zeron By Cora Werwitzke 27.05.2026 - 06:15 Zeron BEV China X LinkedIn Facebook Earlier this year, Zeron announced that investors would inject more than 150 million euros into the company as part of its Series B funding round. Electric vehicle manufacturer Nio, battery giant CATL and 
+
+=== 30. A Tesla Drove Straight Into a Wall of Smoke on a Dark Highway. What Happened Next Ignited a Furious Online Debate - Yahoo Autos
+domain=autos.yahoo.com status=ok pub=2026-05-27T01:19
+URL=https://autos.yahoo.com/ev-and-future-tech/articles/tesla-drove-straight-wall-smoke-161959216.html
+BODY=Autos EV and future tech A Tesla Drove Straight Into a Wall of Smoke on a Dark Highway. What Happened Next Ignited a Furious Online Debate Guessing Headlights Follow Philip Uwaoma Tue, May 26, 2026 at 4:19 PM UTC Add us on Google Tue, May 26, 2026 at 4:19 PM UTC Photo Courtesy: Autorepublika. A cloud of smoke hanging across a dark highway became the setting for one of the internet’s latest autonomous driving debates. A viral Tesla interior-camera clip showed a car pushing through near-zero visibility before swerving around a wrecked truck engulfed in smoke and debris and an unlucky SUV. The fo
+

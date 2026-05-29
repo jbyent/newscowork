@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-28</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .title-en {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 3px;
+    letter-spacing: 0;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-28 · 09:09 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>전기차, 자율주행, 자동차</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 659건 / 후보 389건 / 추천 28건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>기아 EV3, 독일 아우토자이퉁 비교평가서 종합 1위</h3>
+      <div class="news-meta">
+        <span class="source">파이낸셜포스트</span>
+        <span>·</span>
+        <span>2026-05-28 09:24</span>
+<span>·</span><span>www.financialpost.co.kr</span>      </div>
+      <a class="news-link" href="https://www.financialpost.co.kr/news/articleView.html?idxno=260695" target="_blank" rel="noopener">https://www.financialpost.co.kr/news/articleView.html?idxno=260695</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>독일 3대 자동차 매체 아우토자이퉁이 실시한 도심형 전기 크로스오버 비교 평가에서 EV3가 총점 3039점으로 르노 4 E-Tech, BYD 아토 2 등 5개 차종을 제치고 종합 1위</li><li>5개 평가 항목(차체·주행편의·파워트레인·역동 주행·친환경경제성) 중 파워트레인(727점) 등 3개 항목 1위, 실주행 테스트 335km 기록으로 비교 차종 최장거리</li><li>EV3는 2025 세계 올해의 자동차 수상에 이어 영국·핀란드·덴마크 등 유럽 각국의 올해의 차 시상식에서도 수상하며 유럽 입지 확대</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">독일 권위지 비교 평가 결과를 5개 항목 점수·실주행 수치와 함께 보도(우선 3). 기아 EV3의 유럽 경쟁력을 사실 기반으로 확인.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>현대차, 유럽 4월 판매 10.4% 감소…BYD·테슬라 공세 영향</h3>
+      <div class="news-meta">
+        <span class="source">서울파이낸스</span>
+        <span>·</span>
+        <span>2026-05-28 09:08</span>
+<span>·</span><span>www.seoulfn.com</span>      </div>
+      <a class="news-link" href="https://www.seoulfn.com/news/articleView.html?idxno=629788" target="_blank" rel="noopener">https://www.seoulfn.com/news/articleView.html?idxno=629788</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>유럽차공업협회 기준 4월 유럽 신차 등록 7% 증가(115만대) 속에서도 현대차는 10.4% 감소(4만411대), 점유율 0.7%p 하락한 3.5%</li><li>BYD +114.5%(2만7008대), 체리차 +322%, 테슬라 +46.5%(1만654대) 등 중국·미국 브랜드 급증이 현대차 부진의 주요 원인</li><li>현대차는 대응책으로 아이오닉3 연내 터키 양산, 독일유럽기술센터 1억5000만유로·터키공장 2억5000만유로 투자 집행 계획</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">유럽 신차 등록 공식 통계와 주요 브랜드 판매량 수치를 비교해 산업 동향을 사실 기반으로 보도(우선 1). 현대차 점유율 변화와 경쟁사 성장률 병기.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>KB증권, 현대차 목표주가 120만원으로 상향…피지컬AI 선도 전망</h3>
+      <div class="news-meta">
+        <span class="source">매일경제</span>
+        <span>·</span>
+        <span>2026-05-28 09:23</span>
+<span>·</span><span>www.mk.co.kr</span>      </div>
+      <a class="news-link" href="https://www.mk.co.kr/article/12059578" target="_blank" rel="noopener">https://www.mk.co.kr/article/12059578</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>KB증권이 현대차 투자의견 매수 유지, 목표주가를 기존 80만원에서 120만원으로 상향 조정</li><li>현대차 시장 점유율 6.5%→7.0% 상향, 보스턴다이내믹스 지분 가치를 128조원에서 134조원으로 재평가</li><li>강성진 연구원 &#34;시가총액 201조원 수준이나 중장기적으로 도요타 시가총액 441조원 정조준 전망&#34;</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">증권사 투자 보고서 발표를 목표주가·지분 가치 수치와 함께 사실 보도(우선 2). 피지컬AI·자율주행 전략이 기업가치에 반영된 구체적 애널리스트 의견.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>현대모비스, 목표주가 90만원으로 상향…자율주행·로봇 핵심 기업 재평가</h3>
+      <div class="news-meta">
+        <span class="source">토큰포스트</span>
+        <span>·</span>
+        <span>2026-05-28 08:52</span>
+<span>·</span><span>www.tokenpost.kr</span>      </div>
+      <a class="news-link" href="https://www.tokenpost.kr/news/market/363851" target="_blank" rel="noopener">https://www.tokenpost.kr/news/market/363851</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>신한투자증권이 현대모비스 목표주가를 57만원에서 90만원으로 상향, 피지컬AI 밸류체인 핵심 기업으로 재평가</li><li>2026년 영업이익 3조6500억원(+8.6%), 2027년 4조1000억원(+12.2%) 전망, 매출 50조원 기준 영업이익률 1%p 개선 시 연간 이익 5000억원 추가 효과</li><li>보스턴다이내믹스 아틀라스 2030년 5만대 판매 가정 시 현대모비스 로봇 액추에이터 매출 2조원 이상 달성 가능</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">목표주가·영업이익 가이던스·액추에이터 매출 추산 등 구체적 수치를 담은 투자 보고서 사실 보도(우선 2). 자율주행·로봇 부품으로의 사업 전환에 따른 기업가치 재평가.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>현대차·현대모비스·현대오토에버 급등, 기아만 부진…피지컬AI 수혜 차별화</h3>
+      <div class="news-meta">
+        <span class="source">한국경제</span>
+        <span>·</span>
+        <span>2026-05-28 09:20</span>
+<span>·</span><span>www.hankyung.com</span>      </div>
+      <a class="news-link" href="https://www.hankyung.com/article/2026052830146" target="_blank" rel="noopener">https://www.hankyung.com/article/2026052830146</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>3월3일 이후 주가 변동: 현대차 +14.5%, 현대모비스 +46.9%, 현대오토에버 +71.1% 급등, 반면 기아 -9.7%(시총 6조 감소)</li><li>현대모비스 시총이 기아의 97.1% 수준까지 근접, 피지컬AI ETF(RISE 현대차그룹피지컬AI) 내 현대모비스(16.82%) 비중이 기아(11.85%) 초과</li><li>기아는 자동차 판매 모멘텀·수익성에서 우위이지만, 그룹 신사업(보스턴다이내믹스 지분 30.5%·현대차 49.5%) 내 역할 제한으로 주가 차별화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">현대차그룹 계열사별 주가 및 시총 변동을 날짜·수치 기반으로 비교, 피지컬AI 수혜 차별화 요인을 분석한 사실 보도(우선 1·2).</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>KAIA 포럼, 美232조 관세·EU 산업가속화법·일본 전략세제 맞선 K-모빌리티 대응 논의</h3>
+      <div class="news-meta">
+        <span class="source">헤럴드경제</span>
+        <span>·</span>
+        <span>2026-05-28 09:30</span>
+<span>·</span><span>biz.heraldcorp.com</span>      </div>
+      <a class="news-link" href="https://biz.heraldcorp.com/article/10757479?ref=naver" target="_blank" rel="noopener">https://biz.heraldcorp.com/article/10757479?ref=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>자동차모빌리티산업연합회(KAIA) 제47회 포럼에서 미국 232조 자동차 관세, IRA 생산세액공제, EU 산업가속화법(IAA), 일본 전략산업촉진세제 등 주요국 산업 보호·지원 정책 집중 논의</li><li>중국 전기차 기업들이 아세안·유럽·한국 시장까지 빠르게 진출, 단순 수출 경쟁을 넘어 국가 간 생산기반 확보 경쟁으로 전환 분석</li><li>전문가들은 한국에 무역구제 조치 강화·전기차 국내생산촉진세제(PTC) 도입·CPTPP 가입 등 통상 네트워크 다변화를 제언</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">정부·업계 관계자가 참여한 공식 포럼 결과를 구체적 정책명·수치와 함께 보도(우선 1). 글로벌 통상 재편이 K-자동차 산업에 미치는 영향을 사실 기반으로 정리.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>LG에너지솔루션, 미 DTE에너지와 6GWh ESS 16억달러 공급 계약 체결</h3>
+      <div class="news-meta">
+        <span class="source">라이센스뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 09:06</span>
+<span>·</span><span>www.lcnews.co.kr</span>      </div>
+      <a class="news-link" href="https://www.lcnews.co.kr/news/articleView.html?idxno=202693" target="_blank" rel="noopener">https://www.lcnews.co.kr/news/articleView.html?idxno=202693</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>LG에너지솔루션이 미국 미시간주 DTE에너지와 총 6GWh·16억달러(약 2.4조원) 규모 ESS 배터리 공급 계약 체결, 공급 기간 약 2년</li><li>DTE에너지는 해당 ESS로 미시간 살린 타운십 오라클 AI 데이터센터 프로젝트 등 8개 핵심 전력망 구축 사업 진행 예정</li><li>LG에솔은 연내 글로벌 ESS 생산능력 60GWh 이상 확대, 이 중 80%(50GWh)를 북미에 집중 배치 계획</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">계약 규모(6GWh·16억달러)·공급 기간·수요처(AI 데이터센터)를 포함한 대규모 신규 수주 사실 보도(우선 2). 배터리 업계 ESS 성장 동향과 북미 생산 거점 전략 반영.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>현대엔지니어링, 미국 텍사스 힐스보로 태양광 200MW 발전소 착공</h3>
+      <div class="news-meta">
+        <span class="source">비즈니스코리아</span>
+        <span>·</span>
+        <span>2026-05-28 09:02</span>
+<span>·</span><span>www.businesskorea.co.kr</span>      </div>
+      <a class="news-link" href="https://www.businesskorea.co.kr/news/articleView.html?idxno=270217" target="_blank" rel="noopener">https://www.businesskorea.co.kr/news/articleView.html?idxno=270217</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대엔지니어링이 텍사스주 힐 카운티에 200MW 규모 힐스보로 태양광 발전소 착공, 국내외 금융기관과 4600억원 금융약정 체결</li><li>생산된 전력은 PPA를 통해 현대차 앨라배마 공장·기아 조지아 공장 등 현대차그룹 북미 사업장에 공급, 2027년 12월 준공 목표</li><li>현대엔지니어링은 세르비아 1GW 태양광 파트너 선정·미 미주리대 원자로 설계 참여·수전해 수소생산기지 구축 등 에너지 포트폴리오 다각화 추진 중</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">착공식·금융약정·공급처 등 사실을 구체적 수치와 함께 보도(우선 2). 현대차그룹의 북미 재생에너지 자급화 전략 일환으로 산업적 의미가 있는 사실 기반 보도.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>SKIET, 중국 장쑤법인 888억에 매각·증평공장 12월 가동 중단…폴란드 집중</h3>
+      <div class="news-meta">
+        <span class="source">IT조선</span>
+        <span>·</span>
+        <span>2026-05-28 08:58</span>
+<span>·</span><span>it.chosun.com</span>      </div>
+      <a class="news-link" href="https://it.chosun.com/news/articleView.html?idxno=2023092162873" target="_blank" rel="noopener">https://it.chosun.com/news/articleView.html?idxno=2023092162873</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>SKIET가 중국 장쑤성 분리막 법인 지분 100%를 셈코프에 888억원(4억위안)에 양도, 중국 생산 중단 후 북미·유럽 고객 중심 전략으로 전환</li><li>충북 증평공장(연산 5억3000만㎡, 전체 매출의 45% 기여)의 상업 가동을 12월부터 중단, R&amp;D 거점으로 활용 검토</li><li>폴란드 공장(2공장 연내 가동 + 3·4공장 증설 진행)이 향후 주력 생산 거점으로, 완공 시 연간 총 15억4000만㎡(전기차 175만대 분량) 생산 능력 확보</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 법인 매각 금액·증평공장 매출 비중·폴란드 생산 능력 수치를 포함한 구조조정 사실 보도(우선 2). 전기차 분리막 공급망 재편을 보여주는 사업 변경 소식.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>BYD, 유럽 전용 PHEV 돌핀G DM-i 공개…1000km 주행거리·헝가리 현지 생산</h3>
+      <div class="news-meta">
+        <span class="source">스타뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 09:00</span>
+<span>·</span><span>www.starnewskorea.com</span>      </div>
+      <a class="news-link" href="https://www.starnewskorea.com/business-life/2026/05/28/2026052808571611834" target="_blank" rel="noopener">https://www.starnewskorea.com/business-life/2026/05/28/2026052808571611834</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>BYD가 유럽 시장만을 위해 개발한 PHEV 해치백 돌핀G DM-i 외관 공개, 6월 공식 론칭 예정, 헝가리 세게드 현지 공장 초기 생산 모델 중 하나 가능</li><li>총 주행거리 1000km, 예상 제원은 97마력 1.5L 엔진+194마력 전기모터(합산 209마력), LFP 배터리 7.8kWh·18kWh 두 가지 옵션</li><li>BYD 4월 수출 70.8% 증가(13만5098대), 내수 38.5% 감소(14만9606대)—내수 약화 속 유럽 공략 가속화 추세</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">유럽 전용 신차 공개와 함께 파워트레인 제원·헝가리 공장 현황·판매 통계를 포함한 사실 기반 신제품 발표 보도(우선 3). BYD의 유럽 현지화 전략을 보여주는 구체적 정보.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>현대차, 인도 6월부터 최대 1만2800루피(약 20만원) 가격 인상</h3>
+      <div class="news-meta">
+        <span class="source">마이데일리</span>
+        <span>·</span>
+        <span>2026-05-28 09:27</span>
+<span>·</span><span>www.mydaily.co.kr</span>      </div>
+      <a class="news-link" href="https://www.mydaily.co.kr/page/view/2026052809252634911" target="_blank" rel="noopener">https://www.mydaily.co.kr/page/view/2026052809252634911</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차 인도법인이 6월 1일부터 차량 판매 가격을 최대 1만2800루피(약 20만원) 인상, 차종·트림별 인상폭 상이</li><li>가격 인상 배경으로 투입비·원자재 가격 상승, 높아진 운영비를 제시—지난 4월 8일 공시를 통해 예고한 조치 시행</li><li>마루티스즈키 인디아도 6월부터 전 차종 최대 3만루피(약 47만원) 인상 결정, 인도 완성차 업체들의 가격 조정 잇따르는 상황</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">가격 인상 폭(루피·원화)·시행일·배경을 명시한 사실 기반 보도(우선 2). 인도 시장 원가 상승 압력과 완성차 업체들의 가격 전략 동향을 보여줌.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>현대성우쏠라이트, AGM 배터리 생산 322억 투자…연산 120만→225만대 확대</h3>
+      <div class="news-meta">
+        <span class="source">기계신문</span>
+        <span>·</span>
+        <span>2026-05-28 09:34</span>
+<span>·</span><span>www.mtnews.net</span>      </div>
+      <a class="news-link" href="https://www.mtnews.net/news/articleView.html?idxno=24901" target="_blank" rel="noopener">https://www.mtnews.net/news/articleView.html?idxno=24901</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대성우쏠라이트가 경북도·경주시와 322억원 MOU 체결, 경주공장에 고성능 AGM 배터리 생산라인 증설(2026~2027년)</li><li>증설 완료 시 AGM 배터리 연간 생산능력이 기존 120만대에서 225만대로 약 1.9배(+87.5%) 확대</li><li>AGM 배터리는 스탑앤고(ISG) 탑재 친환경차·고사양차에 필수 적용되는 고성능 납축 배터리로, 현대·기아차 OEM 납품 및 글로벌 애프터마켓 수요 대응 목적</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">투자 금액·생산량 증설 규모 수치를 포함한 구체적 사업 변경 사실 보도(우선 2). 친환경차 전환에 따른 특수 배터리 수요 증가와 국내 부품업체 대응 투자를 보여줌.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>ETRI 창립50주년 피지컬AI 포럼, 로봇 파운데이션 모델·자율성장 AI 생태계 전략 공개</h3>
+      <div class="news-meta">
+        <span class="source">충남일보</span>
+        <span>·</span>
+        <span>2026-05-28 08:52</span>
+<span>·</span><span>www.chungnamilbo.co.kr</span>      </div>
+      <a class="news-link" href="http://www.chungnamilbo.co.kr/news/articleView.html?idxno=890726" target="_blank" rel="noopener">http://www.chungnamilbo.co.kr/news/articleView.html?idxno=890726</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>ETRI가 창립 50주년 기념 포럼에서 피지컬AI 중장기 전략을 최초 공개, 로봇 파운데이션 모델(RFM)·자율성장 AI 로봇 생태계·소버린 로봇 데이터 구축 3대 과제 제시</li><li>AI 로봇 지능수준을 Level 1~5로 표준화하는 방안 제시, ETRI AI 로봇 강령 제정 필요성 강조</li><li>산·학·연 패널(LG AI연구원·KT·서울대·NC AI·KAIST 등)이 자율주행·로봇AI·스마트팩토리 융합 방향 논의</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국책 연구기관의 공식 포럼에서 발표된 국가 피지컬AI 전략을 구체적 과제명과 함께 보도(우선 1). 자율주행·로봇·스마트팩토리 융합 산업 동향을 보여주는 공신력 있는 기관 발표.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>네이버, 국토부 장관에 1784 사옥서 자율주행 로봇 ARC·루키·누리 시연</h3>
+      <div class="news-meta">
+        <span class="source">AI타임스</span>
+        <span>·</span>
+        <span>2026-05-28 09:10</span>
+<span>·</span><span>www.aitimes.kr</span>      </div>
+      <a class="news-link" href="https://www.aitimes.kr/news/articleView.html?idxno=40232" target="_blank" rel="noopener">https://www.aitimes.kr/news/articleView.html?idxno=40232</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>김윤덕 국토교통부 장관이 네이버 1784 사옥을 방문, 멀티 로봇 인텔리전스 시스템 ARC, 실내 자율주행 로봇 루키, 실외 이동 로봇 누리 시연 참관</li><li>네이버와 국토부는 AI·자율주행 로봇 활성화를 위한 국토교통·공간정보 분야 정책 지원과 규제 혁신 방안 논의</li><li>네이버랩스는 올해부터 국토부와 정밀지도 구축·자율주행 로봇 운행 안정성 실증 분야 기술 협력 진행 중</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">정부 장관의 기업 방문과 로봇·자율주행 기술 시연을 사실 기반으로 보도(우선 2). 정책 지원·규제 혁신 논의와 구체적 협력 사례를 포함한 자율주행 로봇 산업 동향.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>삼성디스플레이, 페라리 첫 전기차 루체 OLED 단독 공급·컴퓨텍스서 4K 360Hz QD-OLED 공개</h3>
+      <div class="news-meta">
+        <span class="source">화이트페이퍼</span>
+        <span>·</span>
+        <span>2026-05-28 09:16</span>
+<span>·</span><span>www.whitepaper.co.kr</span>      </div>
+      <a class="news-link" href="http://www.whitepaper.co.kr/news/articleView.html?idxno=263094" target="_blank" rel="noopener">http://www.whitepaper.co.kr/news/articleView.html?idxno=263094</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성디스플레이가 페라리 최초 순수 전기차 루체 실내 3개 디스플레이에 OLED 단독 공급, 드라이버 비너클에 다층 OLED 구조 업계 최초 적용</li><li>컴퓨텍스 2026에서 세계 최초 4K 해상도와 360Hz 고주사율을 동시 구현한 모니터용 QD-OLED 공개(듀얼 모드: FHD 전환 시 최대 680Hz), VESA 트루블랙 600 인증</li><li>10여개 글로벌 고객사와 공급 협의 중, 올해 하반기 양산 예정</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">페라리 루체 OLED 단독 공급과 차량용 디스플레이 기술 사양을 구체적 수치와 함께 보도(우선 2·3). 자동차 전장 디스플레이 시장에서 OLED 적용 확대라는 산업 동향 확인.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">16.</span>아틀라스, 라보나킥 선보이며 손흥민 극찬…현대차 월드컵서 피지컬AI 메시지</h3>
+      <div class="news-meta">
+        <span class="source">인사이트</span>
+        <span>·</span>
+        <span>2026-05-28 08:48</span>
+<span>·</span><span>www.insight.co.kr</span>      </div>
+      <a class="news-link" href="https://www.insight.co.kr/news/555847" target="_blank" rel="noopener">https://www.insight.co.kr/news/555847</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>보스턴다이내믹스 아틀라스가 라보나킥 등 고난도 축구 기술을 구현, 손흥민이 &#34;어지간한 선수보다 움직임이 훨씬 낫다&#34;며 극찬</li><li>현대차가 FIFA 공식 파트너로 2026 북중미 월드컵을 계기로 아틀라스·스팟을 전면에 내세워 피지컬AI 기업 이미지 구축 추진</li><li>현대차의 27년간 FIFA 월드컵 후원 역사에서 이번이 처음으로 로봇을 마케팅 전면에 배치하는 전략적 전환점</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">아틀라스의 구체적 기술 시연(라보나킥)과 FIFA 마케팅 전략을 사실 기반으로 보도(우선 2). 현대차그룹의 피지컬AI 브랜딩 전략을 보여주는 기업 동향.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">17.</span>나트륨이온 배터리 테마 강세, WCP +14.35%·LG에솔 +11.60% 급등</h3>
+      <div class="news-meta">
+        <span class="source">핀포인트뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 09:24</span>
+<span>·</span><span>www.pinpointnews.co.kr</span>      </div>
+      <a class="news-link" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=455844" target="_blank" rel="noopener">https://www.pinpointnews.co.kr/news/articleView.html?idxno=455844</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>나트륨이온 배터리 테마주가 장 초반 강세, 더블유씨피(WCP) +14.35%(1만7290원), LG에너지솔루션 +11.60%(42만8000원)</li><li>나트륨이온 배터리는 원가 경쟁력·안정성 면에서 중저가 전기차 및 ESS 시장 대안 기술로 평가, 중국 업체들이 이미 상용화에 속도</li><li>전문가들은 단기 급등 종목보다 LG에솔·삼성SDI·에코프로비엠 등 기술력·글로벌 고객 기반 확보 기업 중심 접근 권고</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">차세대 배터리 기술 부각에 따른 관련주 등락을 구체적 수치와 함께 정리(우선 1). 나트륨이온 배터리의 기술적 특성과 시장 성장 전망을 포함한 산업 동향.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">18.</span>현대오토에버 시총 20.98조로 삼성SDS 추월, 4대 그룹 VC 피지컬AI 기업 동시 투자</h3>
+      <div class="news-meta">
+        <span class="source">뉴스포스트</span>
+        <span>·</span>
+        <span>2026-05-28 09:18</span>
+<span>·</span><span>www.newspost.kr</span>      </div>
+      <a class="news-link" href="https://www.newspost.kr/news/articleView.html?idxno=223174" target="_blank" rel="noopener">https://www.newspost.kr/news/articleView.html?idxno=223174</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대오토에버 시총 20조9793억원으로 삼성SDS 초과, 보스턴다이내믹스 로봇 사업 IT인프라 수혜 기대감 반영</li><li>삼성벤처투자·현대차 제로원벤처스·LG테크놀로지벤처스·SK텔레콤아메리카 등 4대 그룹 VC가 로봇 파운데이션 모델(RFM) 개발사 컨피그 시드 투자 라운드에 동시 참여</li><li>LG CNS 로봇 PoC 20건 이상 수행 중, 삼성SDS는 KKR 확보 1.2조원 포함 AI인프라·피지컬AI에 투자 계획 발표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">IT서비스 기업 시총 변동과 대기업 VC 투자 현황을 구체적 수치와 함께 사실 보도(우선 1·2). 휴머노이드 로봇 실전 투입 임박 분위기와 IT서비스 기업 수혜 구도를 정리.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">19.</span>재료연구원, 결정 방위 기반 금속성형 AI 예측 모델 개발…수 시간→수 초로 단축</h3>
+      <div class="news-meta">
+        <span class="source">전자신문</span>
+        <span>·</span>
+        <span>2026-05-28 09:03</span>
+<span>·</span><span>www.etnews.com</span>      </div>
+      <a class="news-link" href="https://www.etnews.com/20260528000032" target="_blank" rel="noopener">https://www.etnews.com/20260528000032</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>한국재료연구원(KIMS) 민경문·최성환 박사팀이 금속 판재의 결정 방위 정보만으로 소성 가공 특성을 수 초 이내 예측하는 새로운 해석 모델 개발</li><li>기존 고정밀 해석 수준의 예측 성능을 유지하면서 계산 시간을 수 시간에서 수 초로 단축, 스테인리스강·산업용 알루미늄·무산소동 등에 적용 성공</li><li>자동차 강판·알루미늄 판재·구리 박판 성형 공정 설계 시간·비용 절감에 기여 전망, 신소재 개발 초기 단계 성형성 평가에 활용 가능</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국책 연구기관의 구체적 R&amp;D 성과(예측 시간 단축 수치 포함)를 사실 기반으로 보도(우선 1). 자동차 차체·배터리 케이스 소재 성형 기술 혁신으로 직접적인 산업 적용 가능성.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">20.</span>EU 탄소 무상할당 축소에 동유럽 6개국 반발, 글로벌 전력망 투자 4700억달러 [ESG]</h3>
+      <div class="news-meta">
+        <span class="source">한경비즈니스</span>
+        <span>·</span>
+        <span>2026-05-28 09:03</span>
+<span>·</span><span>magazine.hankyung.com</span>      </div>
+      <a class="news-link" href="https://magazine.hankyung.com/business/article/202605283339b" target="_blank" rel="noopener">https://magazine.hankyung.com/business/article/202605283339b</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>동유럽 6개국(불가리아·체코·그리스·폴란드·루마니아·슬로바키아)이 EU 집행위에 탄소배출권 무상할당 동결 요구, EU 집행위는 2030년까지 산업계 탄소비용 40억유로 절감 방안 제시</li><li>청정에너지 제조설비 과잉 심화: 지난해 태양광·배터리·풍력 부품 생산능력이 실제 수요의 2배, 중국이 재생에너지 제조 분야 생산능력의 70% 이상 차지</li><li>2025년 글로벌 전력망 투자 4700억달러(전년 대비 +16%), 전기차·히트펌프·AI 확산으로 전력 수요 급증이 견인</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">로이터·블룸버그·모닝스타 등 공신력 있는 출처의 글로벌 ESG·에너지 동향 수치를 집약한 사실 기반 보도(우선 1). 전기차·배터리 관련 청정에너지 공급망과 규제 동향을 포함.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">21.</span>산업연구원, 한국 성장률 1.9%→2.5% 상향…수출 9244억달러(+30.3%) 전망</h3>
+      <div class="news-meta">
+        <span class="source">투데이코리아</span>
+        <span>·</span>
+        <span>2026-05-28 09:00</span>
+<span>·</span><span>www.todaykorea.co.kr</span>      </div>
+      <a class="news-link" href="https://www.todaykorea.co.kr/news/articleView.html?idxno=402055" target="_blank" rel="noopener">https://www.todaykorea.co.kr/news/articleView.html?idxno=402055</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>산업연구원이 2026년 한국 경제성장률 전망치를 기존 1.9%에서 2.5%로 0.6%p 상향, 반도체 등 IT 경기 호조와 정부 확장 재정이 견인</li><li>수출(통관) 9244억달러(전년 대비 +30.3%) 전망, 무역수지는 2190억달러 사상 최대 흑자 예상</li><li>자동차는 친환경차 경쟁력 중심 완만 증가, 반도체·이차전지·바이오헬스 등 AI 투자 연계 산업 성장 지속 예상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국책연구원의 경제·산업 전망 수치를 포함한 사실 기반 보도(우선 1). 자동차 산업을 포함한 13대 주력산업 전망과 수출 통계를 담고 있어 업계 거시 지표로 활용 가능.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">22.</span>새론오토모티브, 영업적자 지속·환산이익 89% 급감으로 순손실 전환</h3>
+      <div class="news-meta">
+        <span class="source">딜사이트</span>
+        <span>·</span>
+        <span>2026-05-28 09:12</span>
+<span>·</span><span>dealsite.co.kr</span>      </div>
+      <a class="news-link" href="https://dealsite.co.kr/articles/162396" target="_blank" rel="noopener">https://dealsite.co.kr/articles/162396</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>새론오토모티브가 2025년 영업적자 7억원, 순손실 5억원 전환, 외화환산이익 급감(2024년 116억→2025년 13억원, -89%)이 주원인</li><li>3년간 영업이익은 -76억→-58억→-7억원, 순이익은 33억→97억→-5억원으로 금융수익에 의존한 불황형 흑자 구조 노출</li><li>중국 법인(연태·북경) 합병 구조조정 중 직접외국납부세액 29억원(전년 8억원)으로 급증, 세금 부담이 순손실 전환의 결정적 요인</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">3년간 재무 지표(영업이익·순이익·금융수익·법인세)를 연도별로 비교한 사실 기반 심층 보도(우선 2). 자동차 부품업체의 구조적 수익성 약화와 중국 사업 구조조정 실태를 보여줌.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">23.</span>리튬 테마주 강세, 하이드로리튬 +15.14%·중앙첨단소재 +12.57% 급등</h3>
+      <div class="news-meta">
+        <span class="source">핀포인트뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 09:10</span>
+<span>·</span><span>www.pinpointnews.co.kr</span>      </div>
+      <a class="news-link" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=455831" target="_blank" rel="noopener">https://www.pinpointnews.co.kr/news/articleView.html?idxno=455831</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>하이드로리튬 +15.14%(1970원), 중앙첨단소재 +12.57%(1818원) 등 리튬 관련주 장 초반 강세, 고순도 수산화리튬 생산설비 확충과 글로벌 배터리사 공급 계약 협상 다각화 반영</li><li>미국 대중국 공급망 규제 강화·유럽 배터리 자립 정책이 국내 리튬 소재 기업들의 전략적 가치 상승 배경</li><li>전문가들은 포스코퓨처엠·LG화학·POSCO홀딩스 등 실적·공급망 경쟁력을 겸비한 대형주 중심 접근 권고</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">리튬 공급망 재편과 주요 기업 주가 수치를 포함한 산업 동향 사실 보도(우선 1). 미국·유럽의 대중국 공급망 규제 강화가 국내 배터리 소재 기업에 미치는 영향을 정리.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">24.</span>인하대 SEA:ME팀, BFMC 2026 자율주행 국제대회 우승…GPS 없는 자체 위치추정 시스템</h3>
+      <div class="news-meta">
+        <span class="source">누리일보</span>
+        <span>·</span>
+        <span>2026-05-28 09:10</span>
+<span>·</span><span>nuriilbo.com</span>      </div>
+      <a class="news-link" href="https://nuriilbo.com/news/article.html?no=857101" target="_blank" rel="noopener">https://nuriilbo.com/news/article.html?no=857101</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>인하대 기계공학과 학생팀이 보쉬 주최 Bosch Future Mobility Challenge 2026에서 전 세계 78개 팀 중 최종 우승</li><li>네트워크·GPS 불안정 환경을 가정해 GPS에 의존하지 않는 자체 위치 추정 시스템을 개발, 알고리즘 경량화로 타 팀 대비 빠른 속도로 안정적 주행 및 전 미션 완수</li><li>SEA:ME 프로그램은 폭스바겐 그룹 지원 글로벌 미래 모빌리티 소프트웨어 인재 양성 프로그램으로, 인하대는 2023년부터 매년 2명 이상 학생 파견</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자율주행 국제대회 우승과 구체적 기술 방식(GPS-free 위치추정, 경량 알고리즘)을 포함한 사실 보도(우선 2). 국내 자율주행 기술 인재 양성 및 글로벌 경쟁력을 보여주는 사례.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">25.</span>엘앤에프 +16.10%·WCP +15.01% 급등, 양극재 업황 개선 기대 반영</h3>
+      <div class="news-meta">
+        <span class="source">핀포인트뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 09:34</span>
+<span>·</span><span>www.pinpointnews.co.kr</span>      </div>
+      <a class="news-link" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=455854" target="_blank" rel="noopener">https://www.pinpointnews.co.kr/news/articleView.html?idxno=455854</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>엘앤에프 +16.10%(17만3800원), 더블유씨피(WCP) +15.01%(1만7390원) 등 2차전지 소재·부품 테마 강세, 양극재 업황 개선 및 실적 턴어라운드 기대 반영</li><li>미국·유럽 중심의 공급망 재편과 글로벌 완성차 업체들의 배터리 내재화 경쟁이 국내 소재 기업 전략적 가치 상승의 배경</li><li>포스코퓨처엠·에코프로비엠 등 글로벌 고객 기반 확보 기업은 업황 회복 시 실적 개선 폭이 클 것으로 전망</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">양극재 업황 개선 기대에 따른 관련주 등락을 수치와 함께 정리한 산업 동향 사실 보도(우선 1). 글로벌 공급망 재편과 전기차 배터리 내재화 경쟁이라는 구체적 배경 제시.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">26.</span>심수민 현대차 로보틱스랩 팀장 &#34;전신 협응 제어·데이터 파이프라인 구축이 핵심&#34;</h3>
+      <div class="news-meta">
+        <span class="source">문화일보</span>
+        <span>·</span>
+        <span>2026-05-28 09:21</span>
+<span>·</span><span>www.munhwa.com</span>      </div>
+      <a class="news-link" href="https://www.munhwa.com/article/11591764?ref=naver" target="_blank" rel="noopener">https://www.munhwa.com/article/11591764?ref=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>심수민 현대차그룹 AVP본부 로보틱스랩 사업3팀장이 피지컬AI 경쟁의 핵심을 &#34;하드웨어+데이터+학습 체계+실증 환경의 종합적 경쟁&#34;으로 정의</li><li>로보틱스랩은 섬세한 힘 제어·양손 협업·도구 사용을 포함한 전신 협응 제어 기술 개발에 집중, 시각·촉각·피드백 제어 통합 추진</li><li>앞으로의 과제로 데이터 파이프라인 구축을 꼽으며, 산업 현장·오피스 등 다양한 환경의 데이터를 체계적으로 수집·정제·학습하는 체계 마련 강조</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">현대차 로보틱스 책임자의 인터뷰를 통해 기업의 구체적 기술 전략(전신협응제어·데이터 파이프라인)을 사실 기반으로 보도(우선 2). 피지컬AI 시대 완성차 기업의 로봇 기술 경쟁력을 보여줌.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">27.</span>현대차 양재사옥에서 달이가드너·달이딜리버리·스팟 3종 로봇이 일한다</h3>
+      <div class="news-meta">
+        <span class="source">문화일보</span>
+        <span>·</span>
+        <span>2026-05-28 09:21</span>
+<span>·</span><span>www.munhwa.com</span>      </div>
+      <a class="news-link" href="https://www.munhwa.com/article/11591763?ref=naver" target="_blank" rel="noopener">https://www.munhwa.com/article/11591763?ref=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차·기아 양재사옥이 1년 11개월 리모델링을 거쳐 로봇 친화 빌딩으로 전환, 자체 개발 3종 로봇(달이가드너·달이딜리버리·스팟)이 관수·음료 배송·보안 순찰 업무 수행</li><li>로봇들은 PnD 모듈 장착으로 자율주행, 로봇 전용 엘리베이터·대기공간 갖춘 로봇 스테이션 운영, 통합 관제 시스템 나콘(NARCHON) 구축</li><li>보스턴다이내믹스 아틀라스는 23kg 소형 냉장고 들기·상체 180도 회전 등 전신 제어 능력 공개, 현대차·기아 공장에 2만5000대 이상 투입 계획</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">현대차의 실제 사무용 로봇 운용 사례를 구체적 기술(PnD 모듈·나콘 시스템)과 함께 사실 보도(우선 2·3). 자동차 기업의 피지컬AI 전략이 실증 단계로 진입했음을 보여주는 현장 보도.</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">28.</span>아우토크립트, HEM파마와 피지컬AI 플랫폼 바이그널 보안 MOU 체결</h3>
+      <div class="news-meta">
+        <span class="source">KD프레스</span>
+        <span>·</span>
+        <span>2026-05-28 09:06</span>
+<span>·</span><span>www.kdpress.co.kr</span>      </div>
+      <a class="news-link" href="https://www.kdpress.co.kr/news/articleView.html?idxno=205654" target="_blank" rel="noopener">https://www.kdpress.co.kr/news/articleView.html?idxno=205654</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>아우토크립트(피지컬AI 보안 전문기업)가 HEM파마와 피지컬AI 플랫폼 바이그널(BIGNAL) 보안 강화를 위한 MOU 체결, 설계 단계 보안(Security by Design) 방법론 적용</li><li>아우토크립트는 지난 21일 미래모빌리티센터를 피지컬AI 보안연구센터로 확대 개편, 로봇·방산·바이오 헬스케어를 핵심 확장 산업으로 선정</li><li>EU AI Act가 의료기기 등 고위험 AI 시스템에 사이버보안 요건을 단계적 도입(의료기기 분야 2027년 이후 본격화), 선제적 보안 체계 구축 목적</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">피지컬AI 보안 분야의 구체적 협력 사례와 EU AI Act 대응 전략을 사실 기반으로 보도(우선 2). 자동차→피지컬AI로 사업 영역을 확장하는 보안 기업 동향.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.sentv.co.kr/article/view/sentv202605280007" target="_blank" rel="noopener">NC AI·현대로템, 국방 피지컬AI 개발 착수</a> — 서울경제TV
+<span class="note">(NC AI와 현대로템 컨소시엄이 국방과학연구소(ADD) 발주 국방 피지컬AI 개발에 착수. 본문 88자 수집(fetch_status ok) — §4.2 단신 제외 기준 해당.)</span>      </li>
+      <li>
+        <a href="https://kidd.co.kr/news/246158" target="_blank" rel="noopener">[K-자율주행 상장 잔혹사] 오토노머스에이투지(A2Z), 코스닥 기술성평가 고배</a> — 산업일보
+<span class="note">(자율주행 1호 상장을 목표로 했던 A2Z가 코스닥 기술성평가에서 탈락, 업계 상장 심사 기준 불확실성 고조. 본문 166자 수집(fetch_status ok) — §4.2 단신 제외 기준 해당.)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>0</strong>건 스크랩 실패</div>
+      <div><strong>0</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 659건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>초기 수집: 659건 (전기차 184건·자율주행 128건·자동차 147건 ko + en 200건)</li><li>prefilter 후 후보: 389건 (ko 200건·en 189건)</li><li>Claude 선별: 30건 (§4 기준 적용)</li><li>본문 스크랩: ok=30건, failed=0건, blocked=0건</li><li>본문 300자 미만(단신, fetch_status ok): 2건 → additional 처리 (sentv 88자·kidd 166자)</li><li>최종 articles: 28건</li>    </ul>
+    <p>→ 후보 389건 중 28건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-28
+  </footer>
+
+</div>
+</body>
+</html>

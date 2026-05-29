@@ -1,0 +1,447 @@
+{
+  "date": "2026-05-27",
+  "time": "17:31 KST",
+  "keywords": [
+    "전기차",
+    "자율주행",
+    "자동차"
+  ],
+  "hours": 24,
+  "total": 497,
+  "candidates": 200,
+  "articles": [
+    {
+      "title": "Xiaomi Q1 Net Profit Drops 43% as Smartphone Sales Slump; EV and AI as Next Growth Pillars",
+      "title_ko": "샤오미 1분기 순이익 43% 급감…전기차·AI로 신성장 동력 모색",
+      "source_name": "조선비즈",
+      "domain": "biz.chosun.com",
+      "url": "https://biz.chosun.com/it-science/ict/2026/05/27/3V7O7ZV4TNAX3H7BJMPBJ3XDNQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "published_at": "2026-05-27 16:48",
+      "summary": [
+        "샤오미, 올 1분기 스마트폰 출하량 3380만대로 전년 대비 19% 감소, 순이익 43% 급감",
+        "IDC에 따르면 올해 스마트폰 시장은 사상 최악의 해가 될 수 있다는 경고",
+        "샤오미는 전기차·AI 분야로 사업 다각화 추진하며 내수 기반으로 위기 돌파 전략"
+      ],
+      "reason": "스마트폰에서 전기차·AI로의 사업 전환이라는 산업 동향 관점에서 가치 있는 보도. [본문 미수집]"
+    },
+    {
+      "title": "GM Names 20 Korean Companies Among 2025 Global Supplier of the Year Award",
+      "title_ko": "GM, 글로벌 우수 협력사에 국내 20개사 선정…3년 연속 전체의 약 20%",
+      "source_name": "뉴스핌",
+      "domain": "www.newspim.com",
+      "url": "https://www.newspim.com/news/view/20260527001055",
+      "published_at": "2026-05-27 17:25",
+      "summary": [
+        "GM이 전 세계 6000개 협력사 중 103개를 선정한 '2025 올해의 우수 협력사'에 국내 20개사 포함, 전체의 약 20%로 3년 연속 같은 비중 유지",
+        "수상 기업은 광진테크닝, 코아비스, 패커드코리아, 한국단자공업, 현대글로비스, 현대모비스 등 20개사",
+        "시상식은 5월 19일 미국 텍사스 오스틴에서 개최, 국내 부품사의 글로벌 공급망 경쟁력 재확인"
+      ],
+      "reason": "GM 글로벌 공급망에서 한국 부품사의 위상을 사실 수치로 보여주는 B2B 보도"
+    },
+    {
+      "title": "Hyundai Sooung Sollite Signs 32.2B Won MOU in Gyeongju to Expand AGM Battery Production Line",
+      "title_ko": "현대성우쏠라이트, 경주에 322억 원 투자…AGM 배터리 생산라인 증설",
+      "source_name": "브레이크뉴스",
+      "domain": "www.breaknews.com",
+      "url": "http://www.breaknews.com/1210194",
+      "published_at": "2026-05-27 17:22",
+      "summary": [
+        "경주시·경북도와 현대성우쏠라이트가 322억 원 규모 투자양해각서 체결, 2022년 증설 협약의 본격 실행 단계",
+        "건천1산업단지에 대지 2799㎡·연면적 2184㎡ 규모 생산시설 구축, 내년 6월까지 완공 목표",
+        "증설 완료 시 AGM 배터리 연간 생산능력 기존 120만 대에서 대폭 확대 예정"
+      ],
+      "reason": "현대·기아차 OEM 배터리 핵심 공급사의 구체적 투자 확대 사실 보도"
+    },
+    {
+      "title": "Autonomous a2z Surpasses 1 Million Km Cumulative Autonomous Driving Distance",
+      "title_ko": "에이투지, 자율주행 누적 거리 100만㎞ 돌파…레벨4 셔틀 탑승객 1만 명 넘어",
+      "source_name": "서울경제",
+      "domain": "www.sedaily.com",
+      "url": "https://www.sedaily.com/article/20048892?ref=naver",
+      "published_at": "2026-05-27 17:17",
+      "summary": [
+        "오토노머스에이투지, 4월 기준 국내외 누적 자율주행 거리 100만㎞ 돌파, 레벨4 셔틀 '로이' 탑승객 1만 명 돌파",
+        "국내 13개 시·도, 일본 도쿠시마 로보택시, 싱가포르 그랩 셔틀 데이터 포함",
+        "로이는 운전석·핸들 없는 완전 무인 구조로 국산화율 96%, 국내 최초 상용화 목표"
+      ],
+      "reason": "국내 레벨4 자율주행 스타트업의 수치 기반 실증 성과 보도"
+    },
+    {
+      "title": "JR Energy Solution Acquires LMFP and Sodium Battery Electrode Tech from KATECH",
+      "title_ko": "제이알에너지솔루션, 한국자동차연구원에서 LMFP·나트륨 배터리 전극 기술 이전 받아",
+      "source_name": "디일렉",
+      "domain": "www.thelec.kr",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=57217",
+      "published_at": "2026-05-27 17:14",
+      "summary": [
+        "배터리 파운드리 기업 제이알에너지솔루션이 한국자동차연구원(KATECH)으로부터 차세대 배터리 전극 기술 2건 이전",
+        "LMFP 배터리는 특수 수계 바인더로 망간 용출 억제해 고온 수명·저장 성능 기존 대비 15% 이상 개선",
+        "나트륨 배터리는 희생양극 코팅층 기술로 에너지 밀도 20% 이상 향상, 기존 전극 제조 공정 그대로 적용 가능"
+      ],
+      "reason": "차세대 배터리 상용화 경쟁에서 국산 기술 이전의 구체적 사양과 성능 수치를 포함한 사실 보도"
+    },
+    {
+      "title": "Land Ministry Minister Visits Naver HQ to Discuss Policy Support for Autonomous Robot Commercialization",
+      "title_ko": "국토부 장관, 네이버 사옥 방문해 자율주행 로봇 상용화 정책 지원 논의",
+      "source_name": "매일경제",
+      "domain": "www.mk.co.kr",
+      "url": "https://www.mk.co.kr/article/12058983",
+      "published_at": "2026-05-27 17:10",
+      "summary": [
+        "김윤덕 국토교통부 장관이 네이버 성남 1784 사옥 방문, 디지털트윈·클라우드 멀티 로봇 시스템 ARC 및 자율주행 로봇 '루키'·'누리' 시연 참관",
+        "최수연 대표 등과 AI·자율주행 로봇 활성화를 위한 국토교통 및 공간정보 분야 정책 지원·규제 혁신 방안 논의",
+        "정부 주도 이동 로봇 상용화 지원 정책 수립의 신호로 해석"
+      ],
+      "reason": "자율주행 로봇 상용화를 위한 정부-민간 정책 협의 사실 보도"
+    },
+    {
+      "title": "GM Korea Union to Focus on New Model Allocation in 2026 Labor Negotiations",
+      "title_ko": "한국GM 노조, 2026 임단협서 신차 배정 확보를 핵심 요구안으로 제시",
+      "source_name": "머니투데이방송",
+      "domain": "news.mtn.co.kr",
+      "url": "https://news.mtn.co.kr/news-detail/2026052716281481878",
+      "published_at": "2026-05-27 17:04",
+      "summary": [
+        "한국GM 노사, 2026년 임금·단체 교섭 상견례 개최, 노조는 신차 배정 문제를 특별요구안으로 집중 추진 예정",
+        "트랙스 흥행에도 GM 본사로부터 차세대 신차 물량 배정 확답 없어 중장기 고용 불안 우려 커짐",
+        "노조는 전기차 시장 캐즘 장기화 우려에도 전기차 생산 전환은 불가피하다고 인식"
+      ],
+      "reason": "완성차 생산 기반과 미래 고용 구조에 직결되는 한국GM 노사 교섭 현황 사실 보도"
+    },
+    {
+      "title": "China to Enforce Stricter Drowsy Driving Rules from June: 20-Min Rest Mandatory After 4 Hours",
+      "title_ko": "중국, 6월부터 졸음운전 단속 기준 강화…4시간 연속 운전 후 20분 이상 휴식 의무화",
+      "source_name": "PPSS",
+      "domain": "www.ppss.kr",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=297119",
+      "published_at": "2026-05-27 17:00",
+      "summary": [
+        "중국 공안부, '자동차 운전자 피로운전 인정 규정' 제정, 6월 1일 시행 예정",
+        "4시간 이상 연속 운전 후 20분 미만 휴식 시 피로운전으로 인정, 여객운송차는 심야 2시간 기준도 강화",
+        "뇌파·운행기록·감시영상 등 기술 장비를 피로운전 단속에 활용할 방침"
+      ],
+      "reason": "중국의 자동차 안전 규제 강화 정책을 구체적 기준과 함께 전달하는 사실 보도"
+    },
+    {
+      "title": "Hyundai-Kia April Europe Sales Dip 1.3% as Chinese Brands Rapidly Gain Market Share",
+      "title_ko": "현대차·기아, 4월 유럽 판매 1.3% 감소…유럽 시장 성장분을 중국 브랜드가 흡수",
+      "source_name": "뉴시스",
+      "domain": "www.newsis.com",
+      "url": "https://www.newsis.com/view/NISX20260527_0003646146",
+      "published_at": "2026-05-27 16:56",
+      "summary": [
+        "ACEA 데이터, 4월 현대차·기아 유럽 판매 8만8586대, 전년 대비 1.3% 감소. 유럽 전체 시장은 7% 성장",
+        "현대차 4만411대(-10.4%), 기아 4만8175대(+7.9%). 현대차의 두 자릿수 감소가 두드러짐",
+        "BYD·체리 등 중국 브랜드의 유럽 점유율이 소수점 이하에서 2%대로 급상승하며 시장 성장분 흡수"
+      ],
+      "reason": "ACEA 공식 통계를 기반으로 현대차그룹의 유럽 시장 경쟁력 변화를 수치로 보여주는 산업 동향 보도"
+    },
+    {
+      "title": "Hands Corporation Scrambles to Overcome Delisting Risk and Restructure Balance Sheet",
+      "title_ko": "자동차 휠 전문기업 핸즈코퍼레이션, 상장폐지 위기 해소 및 재무구조 개선 추진",
+      "source_name": "시사위크",
+      "domain": "www.sisaweek.com",
+      "url": "https://www.sisaweek.com/news/articleView.html?idxno=235747",
+      "published_at": "2026-05-27 16:54",
+      "summary": [
+        "중견 자동차 휠 전문기업 핸즈코퍼레이션, 상장폐지 리스크는 비교적 빨리 해소되는 양상",
+        "재무구조 개선을 위한 정관 변경 추진, 다만 실적 개선·시가총액 확대는 여전히 과제",
+        "1972년 설립 후 자동차 휠 전문기업으로 성장, 오너 3세 승현창 회장 체제에서 위기 극복 행보"
+      ],
+      "reason": "자동차 부품 중견기업의 경영 위기와 대응 현황을 다룬 사실 기반 보도"
+    },
+    {
+      "title": "US Sedan Market Shows Revival Signs as Consumers Suffer from 'SUV Fatigue'",
+      "title_ko": "\"SUV 피로감\"으로 미국 세단 시장 부활 조짐…특히 젊은 소비자층 사이에서 뚜렷",
+      "source_name": "더드라이브",
+      "domain": "www.thedrive.co.kr",
+      "url": "https://www.thedrive.co.kr/news/newsview.php?ncode=1065599224505090",
+      "published_at": "2026-05-27 16:50",
+      "summary": [
+        "분석업체 iSeeCars, 소비자들이 어디서나 비슷한 SUV에 피로감을 느끼기 시작했다고 분석",
+        "시장조사업체 에스칼렌트 조사에서 10대 응답자의 51%가 미래에 세단을 운전하는 자신을 상상한다고 응답",
+        "세단 부활 배경엔 차별화 욕구·운전의 즐거움·연비 효율성에 대한 재조명이 복합적으로 작용"
+      ],
+      "reason": "미국 자동차 소비 트렌드 변화를 조사 데이터 기반으로 보여주는 산업 동향 기사"
+    },
+    {
+      "title": "Lotte Innovate vs. POSCO DX: Core Business Profitability Splits Q1 2026 Results",
+      "title_ko": "롯데이노베이트·포스코DX, 1분기 본업 수익성 차이로 실적 엇갈려",
+      "source_name": "에스알타임스",
+      "domain": "www.srtimes.kr",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=204048",
+      "published_at": "2026-05-27 16:48",
+      "summary": [
+        "롯데이노베이트, 1Q 매출 2812억·영업이익 97억(+39.9% YoY), 전기차 충전 사업 지연에도 SI·SM 본업이 실적 방어",
+        "포스코DX, AI·로봇 투자 확대 비용이 단기 이익에 부담, 실적 지표 상대적으로 부진",
+        "두 기업 모두 AI·로봇·데이터센터 성장 전략 추진 중이나, 본격 외형 성장 전까지 기존 사업 수익성 관리가 관건"
+      ],
+      "reason": "SI 대기업 계열사들의 실적을 구체적 수치로 비교한 사실 기반 보도"
+    },
+    {
+      "title": "US Grants Volvo Exemption from Chinese-Linked Connected Car Regulations Amid Tech War",
+      "title_ko": "미국 정부, 중국 지리그룹 계열 볼보에 커넥티드카 규제 특별 예외 승인",
+      "source_name": "코리아포스트",
+      "domain": "www.koreapost.co.kr",
+      "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=86708",
+      "published_at": "2026-05-27 16:44",
+      "summary": [
+        "미국 정부가 중국 지리그룹 계열 볼보에 중국 연계 커넥티드카 규제의 특별 예외를 승인",
+        "볼보는 유럽 브랜드 정체성을 유지하나 실질 최대 주주는 중국 지리자동차로, 미국 정부의 민감한 취급 대상",
+        "전문가들은 이를 미·중 기술패권 경쟁 속 절충안으로 평가, 글로벌 자동차 공급망에 파급 영향 전망"
+      ],
+      "reason": "미·중 기술전쟁이 글로벌 자동차 커넥티드카 정책에 미치는 실제 사례를 다룬 지정학적 산업 보도"
+    },
+    {
+      "title": "LG Electronics Unveils AI Mobility Space Solution 'Spielraum' Based on Kia EV PV5",
+      "title_ko": "LG전자, 기아 전기차 PV5 기반 AI 캠핑카 '슈필라움 글로우캐빈' 공개",
+      "source_name": "데일리카",
+      "domain": "www.dailycar.co.kr",
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=61719",
+      "published_at": "2026-05-27 16:44",
+      "summary": [
+        "LG전자, 기아 PV5 카고를 기반으로 TV·냉장고·전자렌지 등 AI 가전을 탑재한 모빌리티 공간 솔루션 '슈필라움 글로우캐빈' 공개",
+        "8월말까지 제주 해비치 호텔에서 전시, 현재는 양산차 아니나 향후 LG전자·기아 상용화 추진 예정",
+        "PBV(목적기반차량)와 생활 가전의 결합이라는 새로운 모빌리티 비즈니스 모델 제시"
+      ],
+      "reason": "전기차 PBV와 가전의 융합이라는 새로운 상업화 방향을 구체적 제품으로 보여주는 신제품 발표 보도"
+    },
+    {
+      "title": "Gangwon Future Mobility R&D Complex (230B Won) to Open H2 2026, Anchoring Regional EV Industry",
+      "title_ko": "강원 2300억 투자 미래차 연구실증단지, 하반기 완공…전기차 배터리 안전성 평가 등 핵심 인프라 입주",
+      "source_name": "강원일보",
+      "domain": "www.kwnews.co.kr",
+      "url": "https://www.kwnews.co.kr/page/view/2026052750080800000",
+      "published_at": "2026-05-27 16:41",
+      "summary": [
+        "강원도 횡성에 2300억 원 이상 투자한 '강원 미래차 연구실증단지' 하반기 완공 예정",
+        "입주 시설에는 이모빌리티 기업지원센터·전기차 배터리 안전성 평가센터·자율주행 산악도로 실증단지·경형 특장차 개발 인프라 포함",
+        "KCL·도로교통공단·고등기술연구원 등이 참여, 지역 기업 대상 부품 시험·인증 지원 체계 구축"
+      ],
+      "reason": "지역 미래차 산업 생태계 조성을 위한 구체적 인프라 투자 현황을 수치와 함께 전달하는 사실 보도"
+    },
+    {
+      "title": "Atlas Robot Dons Hyundai Logo for First Time, Fueling Boston Dynamics IPO Speculation",
+      "title_ko": "아틀라스에 처음 붙은 '현대' 로고, 보스턴다이내믹스 나스닥 상장 신호탄?",
+      "source_name": "더비즈",
+      "domain": "www.the-biz.co.kr",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=721437",
+      "published_at": "2026-05-27 16:40",
+      "summary": [
+        "보스턴다이내믹스, 휴머노이드 '아틀라스'에 '현대' 로고를 처음으로 부착한 영상 공개. 북중미 월드컵 마케팅 전면 배치",
+        "소프트뱅크와의 풋옵션 계약이 다음 달 만료되면서 현대차그룹은 나스닥 상장 추진 여부 결정 기로",
+        "상장 시 2대 주주 정의선 회장 지분 가치 수조 원대 부각, 순환출자 해소·지배구조 개편의 분수령으로 평가"
+      ],
+      "reason": "현대차그룹 로봇 자회사의 IPO 시계와 지배구조 변화를 사실 기반으로 분석한 보도"
+    },
+    {
+      "title": "Ferrari Shares Plunge 8.5% After Mixed Reception for First EV 'Luce'",
+      "title_ko": "페라리 첫 전기차 '루체' 공개 후 주가 8.5% 급락…디자인 혹평과 전기차 감성 우려",
+      "source_name": "데일리안",
+      "domain": "www.dailian.co.kr",
+      "url": "https://www.dailian.co.kr/news/view/1649298/?sc=Naver",
+      "published_at": "2026-05-27 16:39",
+      "summary": [
+        "페라리, 첫 순수 전기차 '루체' 공개 후 디자인 혹평 속에 밀라노 증시에서 주가 8.5% 급락",
+        "내연기관 특유의 엔진음과 주행 감성을 전기차로 재현하는 것이 어렵다는 우려와 배터리 무게에 따른 성능 영향이 주요 배경",
+        "럭셔리 스포츠카 브랜드의 전동화 전략이 기존 팬층과 투자자 모두에게 도전 과제임을 드러낸 사례"
+      ],
+      "reason": "전기차 전환에 대한 시장 반응을 주가 데이터와 함께 전달하는 사실 보도"
+    },
+    {
+      "title": "Anthropic Eyes Korean Auto and Manufacturing as First Markets, Recruits Industry Veterans Before Seoul Office Launch",
+      "title_ko": "앤트로픽, 서울 오피스 개소 앞두고 제조·자동차 분야 경력자 채용…한국 초기 시장으로 선점 예고",
+      "source_name": "테크M",
+      "domain": "www.techm.kr",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=152168",
+      "published_at": "2026-05-27 16:38",
+      "summary": [
+        "앤트로픽, 최기영 전 스노우플레이크 한국 총괄을 초대 한국 대표로 선임. 6월 1일부터 한국 사업 이끌 예정",
+        "서울 오피스 채용 공고에 SDV·커넥티드카·자율주행·배터리·전동화·스마트팩토리 이해 요건 명시",
+        "수 주 내 고위 임원진 방한해 주요 고객사 미팅 예정, 6월 공식 개소 유력"
+      ],
+      "reason": "글로벌 AI 기업의 한국 자동차·제조 분야 공략 전략을 구체적 채용·인사 정보로 보여주는 사실 보도"
+    },
+    {
+      "title": "Korea EV Charging Industry Pledges to Eliminate Rebate Sales Practices Blamed for Fee Hikes",
+      "title_ko": "전기차 충전요금 인상 주범 '리베이트 영업' 논란…충전사업자들, 국회 토론회서 근절 선언",
+      "source_name": "에너지경제신문",
+      "domain": "www.ekn.kr",
+      "url": "https://www.ekn.kr/web/view.php?key=20260527029498286",
+      "published_at": "2026-05-27 16:36",
+      "summary": [
+        "국회 세미나에서 전기차 충전사업자들이 아파트 수주 과정 리베이트를 제공하고 그 비용이 충전요금에 전가된다는 문제 제기",
+        "전기차 충전사업자 대표들, 리베이트 근절 서약문 낭독하며 공개 선언",
+        "매년 수천억 원 세금 투입에도 현장에서는 요금 급등 문제 지속되는 구조적 모순 지적"
+      ],
+      "reason": "전기차 충전 인프라의 시장 왜곡 문제를 정책·사업자·소비자 관점에서 구체적으로 다룬 사실 보도"
+    },
+    {
+      "title": "Hyundai Motor Labor Talks Intensify Over Performance Bonus Size and AI-Era Job Security",
+      "title_ko": "현대차 임단협 본격화…순이익 30% 성과급·AI 고용 보장이 핵심 쟁점",
+      "source_name": "인더스트리뉴스",
+      "domain": "www.industrynews.co.kr",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=81482",
+      "published_at": "2026-05-27 16:32",
+      "summary": [
+        "현대차 노조, 순이익의 30% 수준 성과급, 정년 연장, AI 기반 생산체계 전환 과정에서의 고용 보장 요구",
+        "노사 양측, 전날에 이어 6~7차 교섭 진행했으나 핵심 쟁점 입장차 좁히지 못함",
+        "사상 최대 매출 기록한 현대차에 대한 성과 배분 논쟁은 제조업 전반의 '미래 고용' 문제로 번질 가능성"
+      ],
+      "reason": "현대차 노사 교섭 현황을 구체적 요구안과 함께 전달, 자동차 산업 고용 구조 변화와 연계된 사실 보도"
+    },
+    {
+      "title": "National Assembly Forum Reveals EV Charging Fee Dispute Is Rooted in Infrastructure Transition Costs",
+      "title_ko": "전기차 충전요금 갈등, 국회 토론회서 '인프라 전환 비용 구조 문제'로 진단",
+      "source_name": "에너지데일리",
+      "domain": "www.energydaily.co.kr",
+      "url": "http://www.energydaily.co.kr/news/articleView.html?idxno=167642",
+      "published_at": "2026-05-27 16:30",
+      "summary": [
+        "국회 토론회서 소비자·CPO·공동주택 관리주체·정부 간 이해충돌이 수면 위로 드러남",
+        "참석자들, 충전 인프라 구축 비용·운영 적자·리베이트·화재 불안·관리 책임 부재 등이 복합적으로 얽힌 구조적 문제로 진단",
+        "제도 정비와 시장 신뢰 회복 없이는 향후 '충전 대란' 현실화 가능성도 제기"
+      ],
+      "reason": "전기차 충전 생태계의 구조적 문제를 이해관계자별로 종합 조명한 정책 기반 사실 보도"
+    },
+    {
+      "title": "BYD Surges 114% in Europe While Hyundai Falls 10%, ACEA April Data Shows",
+      "title_ko": "유럽 4월 자동차 시장, BYD 114% 폭등·현대차 10% 감소…판도 급변",
+      "source_name": "비바100",
+      "domain": "www.viva100.com",
+      "url": "https://www.viva100.com/article/20260527501052",
+      "published_at": "2026-05-27 16:22",
+      "summary": [
+        "ACEA 4월 데이터: BYD 유럽 판매 전년비 114% 급증, 현대차는 10% 이상 감소",
+        "기아는 EV3·PV5를 앞세워 7.9% 성장, 효자 차종 스포티지가 실적 견인",
+        "중국 브랜드들의 세 자릿수 성장률이 유럽 시장의 구조적 경쟁 변화를 단적으로 보여줌"
+      ],
+      "reason": "ACEA 공식 통계 기반으로 유럽 전기차 시장 경쟁 판도 변화를 수치로 보여주는 산업 동향 보도. [본문 미수집]"
+    },
+    {
+      "title": "Donghwa Electrolyte Wins New EV Battery Electrolyte Supply Contract in US from Tennessee Plant",
+      "title_ko": "동화일렉트로라이트, 미국 테네시 공장에서 글로벌 셀사에 전기차 배터리 전해액 신규 수주",
+      "source_name": "디일렉",
+      "domain": "www.thelec.kr",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=57218",
+      "published_at": "2026-05-27 16:21",
+      "summary": [
+        "동화일렉트로라이트, 미국 현지 공장이 있는 글로벌 배터리 셀사와 전기차용 삼원계 전해액 공급 계약 체결",
+        "테네시 공장에서 생산한 전해액을 현지 고객사 생산기지로 납품, 연간 8만6000t 규모 생산 역량 보유",
+        "국내 기업과 LiPF6 구매 계약으로 원재료 공급망도 확보, 북미 배터리 공급망 진입 연속 성공"
+      ],
+      "reason": "한국 배터리 소재 기업의 미국 현지 공급망 확대 사실을 구체적 수치와 함께 전달"
+    },
+    {
+      "title": "Samsung SDI Eyes H2 Profitability Recovery on Mercedes-Benz Deal and US ESS Market Growth",
+      "title_ko": "삼성SDI, 메르세데스-벤츠 배터리 공급 계약 체결·北美 ESS 확대로 하반기 흑자 전환 기대",
+      "source_name": "포인트데일리",
+      "domain": "www.pointdaily.co.kr",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=306222",
+      "published_at": "2026-05-27 16:18",
+      "summary": [
+        "삼성SDI, 1Q 매출 3조5764억(+12.6% YoY)·영업손실 1556억(전년비 64.2% 개선)·당기순이익 561억 흑자 전환",
+        "메르세데스-벤츠와 전기차 배터리 공급 계약 체결, 북미 AMPC 효과와 고부가 제품 중심으로 손실 폭 축소",
+        "북미 ESS 시장 성장세와 신규 공급 계약 확대로 하반기 분기 흑자 전환 가능성 부각"
+      ],
+      "reason": "삼성SDI의 구체적 실적 수치와 하반기 전략을 담은 사실 기반 실적·전략 보도"
+    },
+    {
+      "title": "China's EV Exports Jump 40% in April; Sales in Korea Up 112% Last Year as Domestic Countermeasures Debated",
+      "title_ko": "4월 중국 전기차 수출 40% 급증, 한국 시장서도 작년 112% 성장…'한국판 IRA' 도입 검토",
+      "source_name": "뉴스웍스",
+      "domain": "www.newsworks.co.kr",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=842018",
+      "published_at": "2026-05-27 16:16",
+      "summary": [
+        "블룸버그 데이터: 4월 중국 전기차 수출 27만8081대, 전년비 40%↑. 4월까지 누적 해외 판매 89만 대 이상",
+        "BYD 등 중국 전기차의 한국 시장 판매도 전년비 112% 급증, 점유율 빠르게 확대",
+        "정부, 국내 생산 촉진세제('한국판 IRA') 도입 검토 중, 자국 산업 보호 정책 수립 논의 가속"
+      ],
+      "reason": "중국 전기차의 글로벌·한국 시장 침투를 수치로 보여주고 정부 대응 정책까지 다룬 산업 동향 보도"
+    },
+    {
+      "title": "Korea's Battery Big Three Accelerate Solid-State Battery Plans; Yield and Cost Are Key Variables",
+      "title_ko": "K-배터리 3사, 전고체 배터리 양산 일정 구체화…삼성SDI 2027년 하반기 목표",
+      "source_name": "이코노미사이언스",
+      "domain": "www.e-science.co.kr",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=130051",
+      "published_at": "2026-05-27 16:14",
+      "summary": [
+        "삼성SDI, 2027년 하반기 전고체 배터리 양산 목표 공식화; LG에너지솔루션·SK온도 전기차·로봇·UAM 대상 개발 일정 구체화",
+        "전고체 배터리는 액체 전해질을 고체로 대체해 안전성·에너지 밀도 향상, 차세대 배터리 주요 후보",
+        "실제 경쟁력의 핵심 변수는 대량 생산 시 수율 확보와 원가 절감, 기존 리튬이온 대비 가격 경쟁력 달성이 관건"
+      ],
+      "reason": "국내 배터리 3사의 전고체 배터리 양산 로드맵을 구체적 일정과 기술적 과제와 함께 정리한 산업 동향 보도"
+    },
+    {
+      "title": "Honda Launches Compact EV 'Super-ONE' in Japan, Drawing 7,000 Pre-Orders on Day One",
+      "title_ko": "혼다, 일본서 소형 전기차 '슈퍼원' 출시…첫날 사전계약 7000대로 이례적 흥행",
+      "source_name": "데일리한국",
+      "domain": "daily.hankooki.com",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1371102",
+      "published_at": "2026-05-27 16:14",
+      "summary": [
+        "혼다, 한국 시장 철수 한 달 뒤 일본서 소형 전기 해치백 '슈퍼원' 출시. 전기차 보급 더딘 일본에서 첫날 사전계약 7000대 이례적 흥행",
+        "길이 3400㎜, 배터리 용량 29.6㎾h의 경차 플랫폼 기반 소형차. 경차 판매 1위 N박스 플랫폼 활용",
+        "현대차가 공들이는 일본 소형 전기차 시장에서 혼다가 정면 대응하는 구도로 주목"
+      ],
+      "reason": "혼다의 일본 전기차 시장 반등 전략과 현대차와의 경쟁 구도를 구체적 수치와 함께 전달"
+    },
+    {
+      "title": "Korea Government Seeks Cybersecurity Framework for Connected Cars as 'Moving Computers'",
+      "title_ko": "정부, '이동하는 컴퓨터'로 진화한 자동차의 사이버보안 강화 방안 모색",
+      "source_name": "대한민국 정책브리핑",
+      "domain": "www.korea.kr",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156763810&pWise=sub&pWiseSub=C2",
+      "published_at": "2026-05-27 16:13",
+      "summary": [
+        "커넥티드카·SDV 확산으로 차량이 '이동하는 컴퓨터'로 변모, 사이버보안 위협이 핵심 과제로 부상",
+        "정부, 차량 사이버보안 인증 체계 및 규제 프레임워크 수립 방안을 검토 중",
+        "자율주행·V2X 통신 확대와 함께 차량 해킹 위험이 증가하며 법제도 정비 필요성 대두 [본문 미수집]"
+      ],
+      "reason": "커넥티드카 시대의 사이버보안 정책 수립 방향을 다룬 정부 정책 보도. [본문 미수집]"
+    },
+    {
+      "title": "Tesla Robotaxi Fleet Shrinks as Safety Verification Becomes a Bottleneck to Expansion",
+      "title_ko": "테슬라 로보택시, 활성 차량 감소세…안전성 검증 병목에 확장 속도 제동",
+      "source_name": "레디앙",
+      "domain": "www.redian.org",
+      "url": "https://www.redian.org/news/articleView.html?idxno=256709",
+      "published_at": "2026-05-27 16:12",
+      "summary": [
+        "전기차 전문매체 일렉트렉, 'Robotaxi Tracker' 데이터 인용: 테슬라 활성 무인 로보택시 차량 수 감소 추세",
+        "4월 말 약 25대였던 활성 차량이 최근 7일 평균 기준 더 줄어든 것으로 파악",
+        "시장에서는 단순 운영 조정이 아닌 자율주행 안전성 검증 과정의 병목 현상으로 해석"
+      ],
+      "reason": "테슬라 로보택시 확장 전략의 실제 진행 속도를 추적 데이터 기반으로 검증한 사실 보도"
+    },
+    {
+      "title": "Kia EV2 Approaches 10,000 Units Sold in Europe Within 2 Months, Hankook Tire Also Benefits",
+      "title_ko": "기아 EV2, 유럽 출시 2달만에 누적 판매 1만대 육박…한국타이어도 동반 수혜",
+      "source_name": "인사이트코리아",
+      "domain": "www.insightkorea.co.kr",
+      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=247135",
+      "published_at": "2026-05-27 16:08",
+      "summary": [
+        "기아의 유럽 전략 소형 전기 SUV EV2, 슬로바키아 공장 기준 3월 주문 개시 후 누적 판매 9916대. 2달 만에 1만대 육박",
+        "EV2에 전기차 전용 OE 타이어를 공급하는 한국타이어도 기아의 유럽 전동화 공략에 동반 성장",
+        "설계부터 유럽 소비자 니즈를 정조준한 전략 차종이 초반 판매 모멘텀으로 이어진 것으로 평가"
+      ],
+      "reason": "기아의 공식 해외공장 판매실적 자료를 기반으로 EV2의 유럽 시장 초기 성과를 수치로 보여주는 사실 보도"
+    }
+  ],
+  "additional": [],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 1,
+    "blocked": 0,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "총 수집: 497건 (Google News 전기차/자율주행/자동차 + Naver News)",
+    "중복 제거 후: 491건",
+    "per-lang cap 200 적용 후: 200건",
+    "B2C 홍보성·단신·중복 등 제외 후 선별: 30건"
+  ]
+}

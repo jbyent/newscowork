@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-27</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .title-en {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 3px;
+    letter-spacing: 0;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-27 · 16:21 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>electric vehicle, autonomous driving, automotive</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 137건 / 후보 30건 / 추천 30건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>유럽 신차 등록 4월 누계 +4.2%, 전기차(BEV) 점유율 19.7%<span class="title-en">New car registrations: +4.2% in April 2026 year-to-date; battery-electric 19.7% market share - ACEA</span></h3>
+      <div class="news-meta">
+        <span class="source">ACEA</span>
+        <span>·</span>
+        <span>2026-05-27 12:58</span>
+<span>·</span><span>www.acea.auto</span>      </div>
+      <a class="news-link" href="https://www.acea.auto/pc-registrations/new-car-registrations-4-2-in-april-2026-year-to-date-battery-electric-19-7-market-share/" target="_blank" rel="noopener">https://www.acea.auto/pc-registrations/new-car-registrations-4-2-in-april-2026-year-to-date-battery-electric-19-7-market-share/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>유럽 신차 등록 2026년 4월 누계 기준 전년 대비 +4.2% 성장</li><li>배터리 전기차(BEV) 점유율 19.7%로 역대 최고 수준 근접</li><li>ACEA(유럽자동차제조협회) 공식 통계 발표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 유럽 시장 공식 통계 기반 EV 점유율 동향. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>글로벌 EV 아웃룩 2026 — 전기차 트렌드<span class="title-en">Trends in electric cars – Global EV Outlook 2026 – Analysis - IEA</span></h3>
+      <div class="news-meta">
+        <span class="source">IEA</span>
+        <span>·</span>
+        <span>2026-05-27 12:38</span>
+<span>·</span><span>www.iea.org</span>      </div>
+      <a class="news-link" href="https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars" target="_blank" rel="noopener">https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>IEA 2026 글로벌 EV 전망 보고서 중 전기차 트렌드 섹션</li><li>IEA는 2025년 글로벌 EV 판매 2,070만 대(전체 차량의 25%) 집계</li><li>공신력 있는 국제에너지기구 연간 보고서로 산업 기준 지표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): IEA 공식 연간 보고서. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>Pony.ai Q1 2026 실적: 매출 +145%, 로보택시 3,500대 목표<span class="title-en">Robotaxis scale up: Pony.ai Q1 revenue up 145%, targets 3,500-car fleet</span></h3>
+      <div class="news-meta">
+        <span class="source">Stock Titan</span>
+        <span>·</span>
+        <span>2026-05-26 18:00</span>
+<span>·</span><span>www.stocktitan.net</span>      </div>
+      <a class="news-link" href="https://www.stocktitan.net/news/PONY/pony-ai-inc-reports-first-quarter-2026-financial-results-with-7evtvu02na5l.html" target="_blank" rel="noopener">https://www.stocktitan.net/news/PONY/pony-ai-inc-reports-first-quarter-2026-financial-results-with-7evtvu02na5l.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Q1 2026 매출 US$3,430만, 전년비 +145%, 총이익률 16.2%</li><li>로보택시 매출 +395.4%(US$860만), 로보트럭 +31%(US$1,020만), 인텔리전트 솔루션 +246.5%(US$1,550만)</li><li>2026년 말까지 글로벌 로보택시 3,500대 운영 목표로 상향</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 분기 실적 공시 기반 구체적 수치 포함 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>Waymo, 안전 우려로 SF·LA 고속도로 운행 일시 중단<span class="title-en">Waymo pauses freeway rides in San Francisco, Los Angeles over safety</span></h3>
+      <div class="news-meta">
+        <span class="source">USA Today</span>
+        <span>·</span>
+        <span>2026-05-27 03:33</span>
+<span>·</span><span>www.usatoday.com</span>      </div>
+      <a class="news-link" href="https://www.usatoday.com/story/news/california/2026/05/26/waymo-suspends-all-freeway-rides-including-san-francisco-and-los-angeles-due-to-safety-concerns/90261233007/" target="_blank" rel="noopener">https://www.usatoday.com/story/news/california/2026/05/26/waymo-suspends-all-freeway-rides-including-san-francisco-and-los-angeles-due-to-safety-concerns/90261233007/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Waymo, 안전 우려로 SF·LA 등 미국 전 노선 고속도로 운행 일시 중단</li><li>최근 2개월간 샌안토니오·애틀랜타 침수 도로 진입, 속도 위반 등 비판 잇따라</li><li>규제 당국 및 지역사회의 자율주행 안전성 요구 강화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 자율주행 업계 선두 Waymo의 안전 관련 운행 중단 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>스텔란티스, 차세대 EV 위해 프랑스 공장에 10억 유로 투자<span class="title-en">Stellantis to invest €1 billion in France factory for next-generation electric vehicles</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-26 22:52</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/stellantis/ane-stellantis-mulhouse-investment-0526/" target="_blank" rel="noopener">https://www.autonews.com/stellantis/ane-stellantis-mulhouse-investment-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>마크롱 대통령, 스텔란티스의 프랑스 뮐루즈 공장 10억 유로 투자 발표</li><li>차세대 EV 모델 2029년부터 출시 예정, 최근 수년간 프랑스 최대 규모 자동차 공장 투자</li><li>스텔란티스의 유럽 EV 생산 기반 강화 신호</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 대규모 설비 투자 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>스텔란티스·Wayve, 감시형 자율주행 시스템 파트너십 체결<span class="title-en">Stellantis and Wayve Partner on Supervised Automated Driving System - Future Transport-News</span></h3>
+      <div class="news-meta">
+        <span class="source">Future Transport-News</span>
+        <span>·</span>
+        <span>2026-05-26 20:43</span>
+<span>·</span><span>futuretransport-news.com</span>      </div>
+      <a class="news-link" href="https://futuretransport-news.com/stellantis-and-wayve-partner-on-supervised-automated-driving-system/" target="_blank" rel="noopener">https://futuretransport-news.com/stellantis-and-wayve-partner-on-supervised-automated-driving-system/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Stellantis-Wayve, AI 기반 자율주행 시스템을 STLA AutoDrive 플랫폼에 통합하는 파트너십 체결</li><li>Level 2++ 수준의 도심·고속도로 핸즈프리 운행 지원 목표</li><li>Wayve의 AI 주행 기술이 Stellantis 양산차에 적용되는 첫 사례</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 자율주행 기술 상용화를 위한 주요 OEM-스타트업 파트너십</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>EU·일본·한국 관세협정이 북미 무역 협상에 미치는 영향<span class="title-en">Tariff deals with EU, Japan, South Korea loom over North America trade talks</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-26 20:00</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/manufacturing/an-usmca-tariffs-global-trade-agreements-0526/" target="_blank" rel="noopener">https://www.autonews.com/manufacturing/an-usmca-tariffs-global-trade-agreements-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>트럼프 행정부의 EU·일본·한국 무역협정이 USMCA 재검토에 영향</li><li>해외 파트너와의 관세 격차가 북미 제조업체에 상대적 불이익 초래 가능</li><li>USMCA 연례 검토 과정에서 자동차 업계 긴장 고조</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 무역 정책이 자동차 제조 경쟁력에 미치는 구체적 영향 분석</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>메르세데스, 올해 독일 도심 자율주행 시스템 출시 — 중국·미국에 이어<span class="title-en">Mercedes to launch urban assisted driving system in Germany this year after China, U.S. rollouts</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-26 18:41</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/mercedes-benz/ane-mercedes-urban-automated-driving-germany-0526/" target="_blank" rel="noopener">https://www.autonews.com/mercedes-benz/ane-mercedes-urban-automated-driving-germany-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>메르세데스, 중국·미국 출시 후 올해 안에 독일 본국 시장에 도심 자율주행 시스템 도입</li><li>2027년 초 독일 전국 확대 예정, BMW·Tesla와 유럽 도심 자율주행 경쟁</li><li>Benz의 지역별 순차 출시 전략과 자율주행 로드맵 구체화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 출시 일정·지역 확장 계획이 구체적으로 담긴 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>Tesla 로보택시 충돌, 인간 원격조작자 실패가 원인 — NHTSA 데이터<span class="title-en">Tesla Robotaxi Crashes Blamed on Human Teleoperators: Backup System Failed Twice in NHTSA Data</span></h3>
+      <div class="news-meta">
+        <span class="source">Tech Times</span>
+        <span>·</span>
+        <span>2026-05-27 00:45</span>
+<span>·</span><span>www.techtimes.com</span>      </div>
+      <a class="news-link" href="https://www.techtimes.com/articles/317224/20260526/tesla-robotaxi-crashes-blamed-human-teleoperators-backup-system-failed-twice-nhtsa-data.htm" target="_blank" rel="noopener">https://www.techtimes.com/articles/317224/20260526/tesla-robotaxi-crashes-blamed-human-teleoperators-backup-system-failed-twice-nhtsa-data.htm</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>NHTSA 비공개 해제 데이터: 텍사스 오스틴 충돌 2건 모두 원격 조작 인간이 개입하다 실패</li><li>자율 시스템이 멈추자 원격조작자 개입, 백업 시스템 2회 연속 실패</li><li>Tesla 로보택시 7개 도시 확장 시점에 fallback 안전 모델 신뢰성 의문 제기</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: NHTSA 공식 데이터 기반 안전 사고 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>&#34;규제 완화가 글로벌 확장의 결정 요인&#34; — Pony.AI CEO<span class="title-en">Regulatory tailwinds are a deciding factor for our global expansion: Pony.AI CEO</span></h3>
+      <div class="news-meta">
+        <span class="source">CNBC</span>
+        <span>·</span>
+        <span>2026-05-27 13:22</span>
+<span>·</span><span>www.cnbc.com</span>      </div>
+      <a class="news-link" href="https://www.cnbc.com/video/2026/05/27/regulatory-tailwinds-a-deciding-factor-for-global-expansion-ponyai.html" target="_blank" rel="noopener">https://www.cnbc.com/video/2026/05/27/regulatory-tailwinds-a-deciding-factor-for-global-expansion-ponyai.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Pony.AI CEO James Peng, 규제 완화가 글로벌 확장의 핵심 요인이라고 CNBC 인터뷰</li><li>상업 라이선스 취득 및 R&amp;D 전략과 수익성 균형에 대한 경영진 견해 공유</li><li>중국·미국 등 주요 시장에서 로보택시 규제 환경 변화가 사업 속도 결정</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: CEO 직접 발언 기반 전략 방향 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>중국 EV 수출, 4월 전년비 40% 급증<span class="title-en">China’s EV exports surge 40 percent in April</span></h3>
+      <div class="news-meta">
+        <span class="source">Al Jazeera</span>
+        <span>·</span>
+        <span>2026-05-27 14:34</span>
+<span>·</span><span>www.aljazeera.com</span>      </div>
+      <a class="news-link" href="https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april" target="_blank" rel="noopener">https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 EV 수출 4월 전년비 +40% 급증, Bloomberg 집계 데이터</li><li>아시아가 최대 수입 지역, 이어 유럽·중남미 순</li><li>중국 EV 글로벌 시장 침투 가속화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): Bloomberg 데이터 기반 수출 통계 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>중국 경쟁사 대응, 현대차 로보택시 가속·원가 절감 추진<span class="title-en">Facing Chinese rivals, Hyundai accelerates robotaxi plans and cost cuts</span></h3>
+      <div class="news-meta">
+        <span class="source">Digitimes</span>
+        <span>·</span>
+        <span>2026-05-27 15:14</span>
+<span>·</span><span>www.digitimes.com</span>      </div>
+      <a class="news-link" href="https://www.digitimes.com/news/a20260527PD219/hyundai-robotaxi-cost-automakers-price-war.html" target="_blank" rel="noopener">https://www.digitimes.com/news/a20260527PD219/hyundai-robotaxi-cost-automakers-price-war.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차, 중국 OEM 글로벌 가격 전쟁에 대응해 자율주행 모빌리티 사업 가속화</li><li>동시에 협력업체 대상 대규모 원가 절감 압박으로 제조 생태계 재편 추진</li><li>자율주행과 비용 경쟁력 두 가지 전선에서 동시 대응 전략</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 현대차의 전략 전환과 공급망 구조 변화 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>스웨덴 예테보리 자율주행버스, 개통 첫날 트램과 충돌<span class="title-en">Gothenburg&#39;s self-driving bus trammed on day one</span></h3>
+      <div class="news-meta">
+        <span class="source">The Register</span>
+        <span>·</span>
+        <span>2026-05-26 21:49</span>
+<span>·</span><span>www.theregister.com</span>      </div>
+      <a class="news-link" href="https://www.theregister.com/offbeat/2026/05/26/gothenburgs-self-driving-bus-trammed-on-day-one/5246159" target="_blank" rel="noopener">https://www.theregister.com/offbeat/2026/05/26/gothenburgs-self-driving-bus-trammed-on-day-one/5246159</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>스웨덴 예테보리 자율주행버스, 개통 첫날 두 번째 운행에서 트램과 후방 충돌</li><li>169번 노선(예테보리 중앙역-리스베리 구간) 승객 탑승 중 사고 발생</li><li>자율주행 대중교통 상용화의 현실적 안전 과제 재부각</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 자율주행 버스 사고 사실 보도, 상용화 안전성 논의에 직접적 사례</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>2026 글로벌 자동차 소비자 연구 — 딜로이트<span class="title-en">2026 Global Automotive Consumer Study</span></h3>
+      <div class="news-meta">
+        <span class="source">Deloitte</span>
+        <span>·</span>
+        <span>2026-05-26 23:20</span>
+<span>·</span><span>www.deloitte.com</span>      </div>
+      <a class="news-link" href="https://www.deloitte.com/zm/en/Industries/automotive/perspectives/global-automotive-consumer-study.html" target="_blank" rel="noopener">https://www.deloitte.com/zm/en/Industries/automotive/perspectives/global-automotive-consumer-study.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>딜로이트 2026 글로벌 자동차 소비자 연구: 글로벌 자동차 시장 핵심 소비자 트렌드·선호도 분석</li><li>EV·자율주행·커넥티비티 등 차세대 모빌리티에 대한 소비자 인식 변화 추적</li><li>공신력 있는 글로벌 컨설팅사의 연간 자동차 소비자 조사 보고서</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 딜로이트 공식 소비자 연구 보고서</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>트럼프 행정부, 중국 Geely 계열 Volvo 커넥티드카 미국 판매 허용<span class="title-en">Trump administration permits Volvo to keep selling connected cars in the US</span></h3>
+      <div class="news-meta">
+        <span class="source">TechCrunch</span>
+        <span>·</span>
+        <span>2026-05-27 07:55</span>
+<span>·</span><span>techcrunch.com</span>      </div>
+      <a class="news-link" href="https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/" target="_blank" rel="noopener">https://techcrunch.com/2026/05/26/trump-administration-permits-volvo-to-keep-selling-connected-cars-in-the-us/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>트럼프 행정부, 중국 Geely Holdings 계열 Volvo의 커넥티드카 미국 판매 허용</li><li>Volvo, 미국 공장 확장 계획 지속 추진 가능해져</li><li>중국계 자동차 기업의 미국 시장 접근성에 대한 규제 방향성 시사</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 정부 허가 결정과 기업 사업 계획에 관한 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">16.</span>Voltera·Revel, 플릿·자율주행용 EV 인프라 플랫폼 통합 발표<span class="title-en">Voltera and Revel Announce Combination to Create Scaled EV Infrastructure Platform for Fleet and Autonomous Mobility</span></h3>
+      <div class="news-meta">
+        <span class="source">Business Wire</span>
+        <span>·</span>
+        <span>2026-05-26 23:00</span>
+<span>·</span><span>www.businesswire.com</span>      </div>
+      <a class="news-link" href="https://www.businesswire.com/news/home/20260526724412/en/Voltera-and-Revel-Announce-Combination-to-Create-Scaled-EV-Infrastructure-Platform-for-Fleet-and-Autonomous-Mobility" target="_blank" rel="noopener">https://www.businesswire.com/news/home/20260526724412/en/Voltera-and-Revel-Announce-Combination-to-Create-Scaled-EV-Infrastructure-Platform-for-Fleet-and-Autonomous-Mobility</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Voltera와 Revel, 플릿 및 자율주행 모빌리티용 대규모 EV 충전 인프라 플랫폼 통합 발표</li><li>양사 결합으로 B2B EV 충전 인프라 시장 선점 전략</li><li>자율주행 로보택시 확산에 필수적인 충전 인프라 규모화 행보</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: B2B EV 인프라 기업 간 합병·전략 발표. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">17.</span>Honda, 배출 규제 대응 위해 Ridgeline 생산 2028년까지 중단<span class="title-en">Honda to halt Ridgeline production until 2028 makeover to meet tougher emissions rules</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-27 03:10</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/honda/an-honda-ridgeline-hiatus-0526/" target="_blank" rel="noopener">https://www.autonews.com/honda/an-honda-ridgeline-hiatus-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Honda, 배출 규제 강화 대응을 위해 Ridgeline 픽업 생산을 2028년까지 중단</li><li>2028년 풀 모델체인지 시 신규 디자인·업데이트 V-6 엔진으로 배출 기준 충족 예정</li><li>강화된 배출 규제가 내연기관 픽업 라인업에 미치는 직접적 영향</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 생산 중단 결정과 규제 대응 전략 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">18.</span>영국산 자동차, 미국 수입 쿼터·고관세 위기 — Toyota GR Corolla 여파<span class="title-en">British automakers could face U.S. import limit, pay higher tariffs with UK-built Toyota GR Corolla</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-26 21:00</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/manufacturing/an-uk-trade-deal-angst-0526/" target="_blank" rel="noopener">https://www.autonews.com/manufacturing/an-uk-trade-deal-angst-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미영 무역협정: 영국산 자동차 미국 수입 연간 10만 대 상한 설정</li><li>UK 생산 Toyota GR Corolla 등 신모델 출시로 영국 완성차 업체 쿼터 초과 위기</li><li>쿼터 초과분은 더 높은 관세 부담, 영국 자동차 수출 경쟁력 약화 우려</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 무역협정 조건과 수입 쿼터가 자동차 업계에 미치는 구체적 영향</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">19.</span>Ferrari 첫 순수 전기차 &#39;Luce&#39; 공개 — Jony Ive 공동 디자인, $64만<span class="title-en">Ferrari Reveals Luce, Its First Fully Electric Vehicle, Co-Designed by Jony Ive</span></h3>
+      <div class="news-meta">
+        <span class="source">CNET</span>
+        <span>·</span>
+        <span>2026-05-27 03:32</span>
+<span>·</span><span>www.cnet.com</span>      </div>
+      <a class="news-link" href="https://www.cnet.com/roadshow/news/first-ferrari-ev-co-designed-by-jony-ive-is-here/" target="_blank" rel="noopener">https://www.cnet.com/roadshow/news/first-ferrari-ev-co-designed-by-jony-ive-is-here/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Ferrari 최초 순수 전기차 Luce 공개, 기본가 55만 유로(약 $64만), 4도어 5인승</li><li>전 Apple 디자이너 Jony Ive·Marc Newson의 LoveFrom이 외장 디자인 담당</li><li>전통 Ferrari 디자인 탈피한 유리·알루미늄 디자인이 팬·투자자 논란 촉발</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">신제품 발표(객관 정보 포함): 가격·사양·디자인 파트너십 등 구체적 정보 포함 출시 발표</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">20.</span>자동차 업계 랜섬웨어 2배 이상 급증 — AI가 주요 원인<span class="title-en">Automotive ransomware more than doubled – and AI is partly to blame</span></h3>
+      <div class="news-meta">
+        <span class="source">Insurance Business</span>
+        <span>·</span>
+        <span>2026-05-27 01:14</span>
+<span>·</span><span>www.insurancebusinessmag.com</span>      </div>
+      <a class="news-link" href="https://www.insurancebusinessmag.com/ca/news/cyber/automotive-ransomware-more-than-doubled--and-ai-is-partly-to-blame-576616.aspx" target="_blank" rel="noopener">https://www.insurancebusinessmag.com/ca/news/cyber/automotive-ransomware-more-than-doubled--and-ai-is-partly-to-blame-576616.aspx</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>자동차 업계 랜섬웨어 공격 2배 이상 급증, AI 활용 공격 정교화가 주요 원인</li><li>커넥티드카·자율주행 등 소프트웨어 의존도 증가로 사이버 취약면 확대</li><li>자동차 사이버보안 리스크가 보험·제조 업계 핵심 과제로 부상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 랜섬웨어 2배 증가라는 구체적 수치 기반 사이버보안 동향. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">21.</span>IEA: 2025년 글로벌 전기차 판매 2,070만 대, 전체 차량의 25%<span class="title-en">IEA Global Electric Car Sales Topped 20 Million In 2025</span></h3>
+      <div class="news-meta">
+        <span class="source">OilPrice.com</span>
+        <span>·</span>
+        <span>2026-05-27 09:00</span>
+<span>·</span><span>oilprice.com</span>      </div>
+      <a class="news-link" href="https://oilprice.com/Energy/Energy-General/IEA-Global-Electric-Car-Sales-Topped-20-Million-In-2025.html" target="_blank" rel="noopener">https://oilprice.com/Energy/Energy-General/IEA-Global-Electric-Car-Sales-Topped-20-Million-In-2025.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>IEA 발표: 2025년 글로벌 EV 판매 2,070만 대, 전년비 +20% 성장</li><li>전체 자동차 판매 중 EV 비중 25% 달성</li><li>IEA Global EV Outlook 2026 핵심 데이터 요약</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): IEA 공식 보고서 인용 글로벌 EV 시장 통계</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">22.</span>EV 배터리, 미국·글로벌 자동차 프로젝트 투자 견인<span class="title-en">EV Batteries Fuel U.S., Global Automotive Project Spending</span></h3>
+      <div class="news-meta">
+        <span class="source">Industrial Info Resources</span>
+        <span>·</span>
+        <span>2026-05-27 16:22</span>
+<span>·</span><span>www.industrialinfo.com</span>      </div>
+      <a class="news-link" href="https://www.industrialinfo.com/news/article/ev-batteries-fuel-us-global-automotive-project-spending--358236" target="_blank" rel="noopener">https://www.industrialinfo.com/news/article/ev-batteries-fuel-us-global-automotive-project-spending--358236</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>EV 배터리 투자가 미국 및 글로벌 자동차 프로젝트 지출의 핵심 동력으로 부상</li><li>배터리 제조·공급망 관련 대규모 자본 지출 증가 추세</li><li>자동차 산업 투자 분석 전문기관 집계</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 자동차 투자 동향 데이터. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">23.</span>BUILD America 250 법안, EV 경제성 변화·자율 트럭 연방 경로 창출 가능<span class="title-en">BUILD America 250 Act Could Shift EV Economics and Create a Federal Pathway for Autonomous Trucking - act-news.com</span></h3>
+      <div class="news-meta">
+        <span class="source">ACT News</span>
+        <span>·</span>
+        <span>2026-05-27 08:23</span>
+<span>·</span><span>www.act-news.com</span>      </div>
+      <a class="news-link" href="https://www.act-news.com/news/build-america-250-act-could-shift-ev-economics-and-create-a-federal-pathway-for-autonomous-trucking/" target="_blank" rel="noopener">https://www.act-news.com/news/build-america-250-act-could-shift-ev-economics-and-create-a-federal-pathway-for-autonomous-trucking/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>BUILD America 250 법안, EV 경제성 구조 변화 및 자율 트럭 연방 규제 경로 창출 가능성</li><li>자율 트럭 산업의 연방 차원 법적 근거 마련에 대한 첫 입법 시도로 주목</li><li>EV·자율주행 트럭 업계에 정책 환경 변화 신호</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 미국 입법 동향과 EV·자율주행 산업에 대한 정책 영향. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">24.</span>Teamsters 노조, 자율주행차 법안에 제동<span class="title-en">Teamsters pump the brakes on autonomous vehicle bills</span></h3>
+      <div class="news-meta">
+        <span class="source">Pluribus News</span>
+        <span>·</span>
+        <span>2026-05-26 19:05</span>
+<span>·</span><span>pluribusnews.com</span>      </div>
+      <a class="news-link" href="https://pluribusnews.com/news-and-events/teamsters-pump-the-brakes-on-autonomous-vehicle-bills/" target="_blank" rel="noopener">https://pluribusnews.com/news-and-events/teamsters-pump-the-brakes-on-autonomous-vehicle-bills/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 최대 트럭 운전 노조 Teamsters, 자율주행차 관련 법안에 공개 반대 로비</li><li>자율주행 상용화 입법이 노조 고용 기반을 위협한다는 주장</li><li>자율주행 규제 입법 과정에서 노동계 저항이 주요 변수로 부상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 자율주행 법안을 둘러싼 노동계의 구체적 반대 행동 보도. [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">25.</span>한국 반도체 대기업, 글로벌 자동차 칩 경쟁에서 뒤처져<span class="title-en">Korean semiconductor giants lag in global automotive chip race</span></h3>
+      <div class="news-meta">
+        <span class="source">Korea JoongAng Daily</span>
+        <span>·</span>
+        <span>2026-05-27 13:12</span>
+<span>·</span><span>koreajoongangdaily.joins.com</span>      </div>
+      <a class="news-link" href="https://koreajoongangdaily.joins.com/news/2026-05-27/business/industry/Korean-semiconductor-giants-lag-in-global-automotive-chip-race/2601290" target="_blank" rel="noopener">https://koreajoongangdaily.joins.com/news/2026-05-27/business/industry/Korean-semiconductor-giants-lag-in-global-automotive-chip-race/2601290</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>한국자동차연구원 발표: 미국 Micron, 2024년 기준 글로벌 자동차 메모리칩 시장점유율 51.7%로 1위</li><li>AI 반도체 강자인 삼성·SK하이닉스가 자동차 반도체 시장에서는 뒤처지는 현실</li><li>자동차용 메모리칩은 신뢰성·장기 공급 요건이 달라 한국 기업 진입 장벽 높음</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 한국자동차연구원 공식 데이터 기반 시장점유율 통계</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">26.</span>합성 모터오일 공급 부족, 2027년 중반까지 지속<span class="title-en">Synthetic motor oil shortage could last until mid-2027. What service departments need to know</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-27 03:04</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/retail/service-and-parts/an-synthetic-motor-oil-shortage-cb-0526/" target="_blank" rel="noopener">https://www.autonews.com/retail/service-and-parts/an-synthetic-motor-oil-shortage-cb-0526/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 합성 모터오일 심각한 공급 부족, 2027년 중반까지 지속 전망</li><li>이란 전쟁으로 핵심 원료의 약 절반을 공급하는 중동 공급망 차질</li><li>딜러십 서비스 부문에 직접적 영향, 업계 대응 전략 필요</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망(사실 근거 필수): 지정학적 리스크가 자동차 부품·서비스 공급망에 미치는 구체적 영향</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">27.</span>매사추세츠 Uber·Lyft 기사들, 로봇 시대 앞두고 역대급 노조 결성<span class="title-en">Uber drivers in Massachusetts just pulled off the biggest labor win since 1941 — just before the robots arrive</span></h3>
+      <div class="news-meta">
+        <span class="source">Fortune</span>
+        <span>·</span>
+        <span>2026-05-27 04:40</span>
+<span>·</span><span>fortune.com</span>      </div>
+      <a class="news-link" href="https://fortune.com/2026/05/26/massachusetts-gig-drivers-union-automation-uber-lyft/" target="_blank" rel="noopener">https://fortune.com/2026/05/26/massachusetts-gig-drivers-union-automation-uber-lyft/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>매사추세츠 Uber·Lyft 기사들, 미국 최초 주 단위 라이드헤일링 노조 인증 성공</li><li>자율주행 기술 확산 우려 속에 캘리포니아·일리노이 등 타 주 노조 운동 확산 기폭제 전망</li><li>1941년 이후 최대 노동 승리로 평가, 자동화 대응 기그 이코노미 노동 운동의 이정표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 자율주행 확산 맥락 속 라이드헤일링 노동 운동 첫 성과 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">28.</span>Torc Robotics, Mila와 첫 자율 트럭 파트너십 — Physical AI 고도화<span class="title-en">Torc Robotics Announces First-Ever Autonomous-Trucking Partnership at Mila to Advance Physical AI</span></h3>
+      <div class="news-meta">
+        <span class="source">Yahoo Finance</span>
+        <span>·</span>
+        <span>2026-05-27 05:00</span>
+<span>·</span><span>finance.yahoo.com</span>      </div>
+      <a class="news-link" href="https://finance.yahoo.com/sectors/technology/articles/torc-robotics-announces-first-ever-200000966.html" target="_blank" rel="noopener">https://finance.yahoo.com/sectors/technology/articles/torc-robotics-announces-first-ever-200000966.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Torc Robotics, 세계 최고 수준 머신러닝 연구소 Mila(퀘벡 AI 연구소)와 자율 트럭 파트너십 체결</li><li>Mila와의 협력을 통해 Physical AI 기술 고도화 및 연구 거점 구축</li><li>자율 트럭 분야의 첫 산학 연구 협력 사례로 기술 경쟁력 강화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: B2B 자율 트럭 기업의 연구 파트너십 사실 발표</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">29.</span>중국 전기 트럭 스타트업 Zeron, Series B 4억 달러 투자 유치<span class="title-en">Chinese electric truck startup Zeron attracts fresh investment</span></h3>
+      <div class="news-meta">
+        <span class="source">Electrive</span>
+        <span>·</span>
+        <span>2026-05-27 13:15</span>
+<span>·</span><span>www.electrive.com</span>      </div>
+      <a class="news-link" href="https://www.electrive.com/2026/05/27/chinese-electric-truck-startup-zeron-attracts-fresh-investment/" target="_blank" rel="noopener">https://www.electrive.com/2026/05/27/chinese-electric-truck-startup-zeron-attracts-fresh-investment/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 전기 트럭 스타트업 Zeron, Series B 2단계 자금 조달 완료, 3월 이후 외부 투자 총 약 4억 달러</li><li>Nio, CATL 등 주요 전기차·배터리 기업이 투자에 참여</li><li>중국 상용 전기차 시장의 자본 유입 가속화 신호</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 투자 금액·투자자 등 구체적 수치 포함 자금 조달 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">30.</span>Tesla, 야간 고속도로 연기 벽 직진 — FSD 안전성 논란 재점화<span class="title-en">A Tesla Drove Straight Into a Wall of Smoke on a Dark Highway. What Happened Next Ignited a Furious Online Debate</span></h3>
+      <div class="news-meta">
+        <span class="source">Yahoo Autos</span>
+        <span>·</span>
+        <span>2026-05-27 01:19</span>
+<span>·</span><span>autos.yahoo.com</span>      </div>
+      <a class="news-link" href="https://autos.yahoo.com/ev-and-future-tech/articles/tesla-drove-straight-wall-smoke-161959216.html" target="_blank" rel="noopener">https://autos.yahoo.com/ev-and-future-tech/articles/tesla-drove-straight-wall-smoke-161959216.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Tesla 차량이 야간 고속도로에서 연기 벽으로 돌진, 충돌 차량 근접까지 FSD가 반응하지 않아 논란</li><li>차량 내부 카메라 영상 바이럴, 연기·가시거리 제로 환경에서 FSD 센서 한계 논쟁 촉발</li><li>Tesla FSD의 극단적 기상·환경 조건 대응 신뢰성에 대한 소비자·전문가 우려 재부각</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 실제 사건 기반 FSD 안전성 논란 사실 보도</p>
+    </article>
+  </section>
+
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>2</strong>건 스크랩 실패</div>
+      <div><strong>5</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 137건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>영어 단일 언어 수집: 206건</li><li>URL·제목 dedup 후: 137건</li><li>B2C 홍보·지역 소식·주가 분석 제외: 약 40건</li><li>기획성 분석 기사 제외: 약 10건</li><li>중복 사건(Ferrari Luce, Pony.ai, Waymo 등) dedup: 약 30건</li><li>Reuters Connect 사진 라이선스·Statista 페이지 제외: 4건</li><li>최종 선별: 30건 (ok=23, 본문미수집=7)</li>    </ul>
+    <p>→ 후보 30건 중 30건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-27
+  </footer>
+
+</div>
+</body>
+</html>

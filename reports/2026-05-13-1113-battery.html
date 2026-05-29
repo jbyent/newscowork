@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-13</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-13 · 11:13 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>배터리, 이차전지, Battery</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 96건 / 후보 22건 / 추천 15건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>엘앤에프, 폐배터리서 다시 양극재 만든다…CIS케미칼과 리사이클링 동맹</h3>
+      <div class="news-meta">
+        <span class="source">다음뉴스</span>
+        <span>·</span>
+        <span>2026-05-13 09:06</span>
+<span>·</span><span>v.daum.net</span>      </div>
+      <a class="news-link" href="https://v.daum.net/v/20260513090617437" target="_blank" rel="noopener">https://v.daum.net/v/20260513090617437</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>엘앤에프가 폐배터리 재활용 전문기업 CIS케미칼과 LFP·NCM 리사이클링 협력 MOU 체결</li><li>폐배터리에서 핵심 광물 회수 후 양극재 재생산하는 전 주기 순환경제(클로즈드 루프) 구축 목표</li><li>재활용 원료 공동 확보·기술 협력·ESG 공동 추진 등 4개 분야에서 협력 진행</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국내 이차전지 소재 대표 기업의 배터리 재활용 전략적 제휴 사실 보도; 순환경제 산업 동향에 부합</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>리튬값 다시 뛴다... 2차전지 소재사들 &#39;재고 악몽&#39; 끝내나</h3>
+      <div class="news-meta">
+        <span class="source">다음뉴스</span>
+        <span>·</span>
+        <span>2026-05-12 18:00</span>
+<span>·</span><span>v.daum.net</span>      </div>
+      <a class="news-link" href="https://v.daum.net/v/yxbkbacnS5" target="_blank" rel="noopener">https://v.daum.net/v/yxbkbacnS5</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>리튬 가격 상승세 재개, 탄산리튬 현물가 회복 조짐으로 소재사 재고 부담 완화 기대</li><li>수요 회복 기대감과 지정학 리스크(미중 협상)가 복합 작용해 시장 불확실성 상존</li><li>LFP 확산으로 리튬 수요 기반 확대되나 공급 과잉 해소에는 시간 필요 분석</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">배터리 핵심 원자재 리튬 가격 동향·시장 분석; 산업 트렌드 및 소재사 영향 종합 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>김성환 장관, 에이치투·스탠다드에너지 찾아 LDES 현장 점검</h3>
+      <div class="news-meta">
+        <span class="source">투데이에너지</span>
+        <span>·</span>
+        <span>2026-05-13 11:12</span>
+<span>·</span><span>www.todayenergy.kr</span>      </div>
+      <a class="news-link" href="https://www.todayenergy.kr/news/articleView.html?idxno=297739" target="_blank" rel="noopener">https://www.todayenergy.kr/news/articleView.html?idxno=297739</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>산업부 장관이 바나듐 흐름전지(VRFB)·바나듐 이온배터리(VIB) 생산 기업 현장 직접 방문</li><li>장주기 에너지저장장치(LDES) 조기 상용화 및 트랙레코드 확보 지원 방침 발표</li><li>차세대 저장기술 육성 정책 논의, 액체공기 에너지저장 등 다양한 차세대 ESS 기술 검토</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">정부의 장주기 ESS 육성 정책 및 차세대 배터리 기술 지원 동향 보도; 산업 정책 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>호르무즈 봉쇄, 전기차 배터리 직격탄…공급망 &#39;올스톱&#39; 위기</h3>
+      <div class="news-meta">
+        <span class="source">다음뉴스</span>
+        <span>·</span>
+        <span>2026-05-13 04:39</span>
+<span>·</span><span>v.daum.net</span>      </div>
+      <a class="news-link" href="https://v.daum.net/v/20260513043904848" target="_blank" rel="noopener">https://v.daum.net/v/20260513043904848</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>이란-미국 긴장 고조에 따른 호르무즈 해협 봉쇄 우려가 배터리 핵심 소재 공급망 위협</li><li>리튬·코발트·니켈 등 주요 원자재 수송 차질 시 글로벌 전기차 배터리 생산 대규모 타격 우려</li><li>국내 배터리 3사(삼성SDI·LG엔솔·SK온) 등 공급망 다변화 필요성 부각</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">지정학 리스크가 배터리 공급망에 미치는 영향을 분석한 산업 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>경북 포항시, 세계 최대 배터리 시장 중국에서 기술력 알린다</h3>
+      <div class="news-meta">
+        <span class="source">서울신문</span>
+        <span>·</span>
+        <span>2026-05-13 10:25</span>
+<span>·</span><span>www.seoul.co.kr</span>      </div>
+      <a class="news-link" href="https://www.seoul.co.kr/news/society/2026/05/13/20260513500063" target="_blank" rel="noopener">https://www.seoul.co.kr/news/society/2026/05/13/20260513500063</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>포항시가 중국 선전 CIBF 2026(세계 최대 배터리 박람회)에 참가해 글로벌 배터리 허브 이미지 강화</li><li>포항 이차전지 산업 기반 및 지역 기업 기술력을 세계 시장에 소개</li><li>국내 이차전지 제조·소재·장비·리사이클링 생태계의 글로벌 경쟁력 홍보 목표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국내 최대 이차전지 허브 포항의 글로벌 배터리 시장 진출 전략 및 산업 동향 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>국가배터리순환클러스터, 사용후 배터리 실증연구 본격 지원</h3>
+      <div class="news-meta">
+        <span class="source">전기신문</span>
+        <span>·</span>
+        <span>2026-05-13 09:46</span>
+<span>·</span><span>www.electimes.com</span>      </div>
+      <a class="news-link" href="https://www.electimes.com/news/articleView.html?idxno=367964" target="_blank" rel="noopener">https://www.electimes.com/news/articleView.html?idxno=367964</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>국가배터리순환클러스터가 사용후 배터리 재사용·재활용 실증연구 지원 체계 본격 가동</li><li>배터리 재사용·재활용 기술 검증 플랫폼 구축으로 순환경제 생태계 조성 촉진</li><li>정부 주도 배터리 순환 인프라가 가시화되면서 관련 기업 사업화 기회 확대</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">배터리 순환경제 인프라 구축 관련 정책 현황 보도; 산업 생태계 동향에 부합</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>[2026 재계순위] 7위로 떨어진 포스코, 출구는 &#39;철강·이차전지&#39;</h3>
+      <div class="news-meta">
+        <span class="source">FETV</span>
+        <span>·</span>
+        <span>2026-05-12 19:57</span>
+<span>·</span><span>www.fetv.co.kr</span>      </div>
+      <a class="news-link" href="https://www.fetv.co.kr/news/articleView.html?idxno=302028" target="_blank" rel="noopener">https://www.fetv.co.kr/news/articleView.html?idxno=302028</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>포스코그룹 재계 7위로 하락, 2년 연속 자산 총액 감소세 기록</li><li>대대적 구조개편 진행 중이며 이차전지 소재 사업이 핵심 반등 수단으로 부상</li><li>포스코퓨처엠 중심의 양극재·음극재 사업 경쟁력 강화에 집중 투자 예정</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">주요 배터리 소재 기업 포스코의 사업 재편 및 이차전지 전략 사실 보도; 기업 실적·전략 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>LG에너지솔루션, 중소벤처공단과 K-배터리 오픈이노베이션 추진</h3>
+      <div class="news-meta">
+        <span class="source">업다운뉴스</span>
+        <span>·</span>
+        <span>2026-05-13 11:30</span>
+<span>·</span><span>www.updownnews.co.kr</span>      </div>
+      <a class="news-link" href="http://www.updownnews.co.kr/news/articleView.html?idxno=317185" target="_blank" rel="noopener">http://www.updownnews.co.kr/news/articleView.html?idxno=317185</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>LG에너지솔루션과 중진공이 K-배터리 생태계 강화를 위한 오픈 이노베이션 프로그램 공동 추진</li><li>6월 12일까지 배터리 분야 유망 중소벤처기업 발굴·모집</li><li>기술검증·지분투자·정책 연계 등 종합 지원으로 배터리 스타트업 생태계 육성</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">배터리 대기업-정책기관 협력을 통한 생태계 확장 전략 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>Constellation Energy enters 5 GW of nuclear, gas, battery capacity in PJM queue</h3>
+      <div class="news-meta">
+        <span class="source">Utility Dive</span>
+        <span>·</span>
+        <span>2026-05-13 00:38</span>
+<span>·</span><span>www.utilitydive.com</span>      </div>
+      <a class="news-link" href="https://www.utilitydive.com/news/constellation-energy-crane-pjm-ercot-earnings/819939/" target="_blank" rel="noopener">https://www.utilitydive.com/news/constellation-energy-crane-pjm-ercot-earnings/819939/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Constellation Energy queued 5 GW of nuclear, gas, and battery storage in PJM Interconnection, signaling major grid-scale expansion</li><li>Data center customers are pausing location decisions pending PJM market clarity, underscoring AI-driven power demand</li><li>Battery storage inclusion reflects growing role of BESS in meeting peak demand alongside baseload nuclear and gas</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">미국 대형 에너지사의 5GW 규모 핵·가스·배터리 혼합 그리드 투자 발표; 배터리 저장 산업 트렌드</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>Stellantis sued over now-discontinued Jeep 4xe battery fire risk</h3>
+      <div class="news-meta">
+        <span class="source">Detroit Free Press</span>
+        <span>·</span>
+        <span>2026-05-13 02:12</span>
+<span>·</span><span>www.freep.com</span>      </div>
+      <a class="news-link" href="https://www.freep.com/story/money/cars/stellantis/2026/05/12/stellantis-jeep-4xe-battery-lawsuit/89974702007/" target="_blank" rel="noopener">https://www.freep.com/story/money/cars/stellantis/2026/05/12/stellantis-jeep-4xe-battery-lawsuit/89974702007/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Stellantis faces a class-action lawsuit alleging it sold Jeep 4xe plug-in hybrids despite knowing about battery fire risks</li><li>Plaintiffs claim the company withheld information and failed to issue adequate recalls before discontinuing the model</li><li>Case highlights ongoing EV and PHEV battery safety liability issues across the auto industry</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">주요 완성차 기업의 EV 배터리 화재 안전성 관련 법적 분쟁 사실 보도; 배터리 안전 이슈</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>GM brings back some workers at Ohio battery site but restart uncertain</h3>
+      <div class="news-meta">
+        <span class="source">The Detroit News</span>
+        <span>·</span>
+        <span>2026-05-13 05:10</span>
+<span>·</span><span>www.detroitnews.com</span>      </div>
+      <a class="news-link" href="https://www.detroitnews.com/story/business/autos/general-motors/2026/05/12/gm-brings-back-some-workers-at-ohio-battery-site-but-restart-uncertain/90049801007/" target="_blank" rel="noopener">https://www.detroitnews.com/story/business/autos/general-motors/2026/05/12/gm-brings-back-some-workers-at-ohio-battery-site-but-restart-uncertain/90049801007/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>GM&#39;s Ultium Cells Ohio battery plant recalled some workers, but full production restart timeline remains unclear</li><li>The joint-venture facility faces challenges tied to slower-than-expected EV demand and cost pressures</li><li>Reflects broader industry caution about scaling EV battery manufacturing amid market uncertainty</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">GM 배터리 합작공장 재가동 동향 및 EV 배터리 생산 업계 현황 보도; 기업 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>订单暴跌，销售放缓，北向、证金重仓，固态电池唯一低估大龙头</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-12 20:36</span>
+<span>·</span><span>cj.sina.cn</span>      </div>
+      <a class="news-link" href="https://cj.sina.cn/articles/view/7669966052/1c92a64e400101gj1o?finpagefr=p_103&amp;vt=4" target="_blank" rel="noopener">https://cj.sina.cn/articles/view/7669966052/1c92a64e400101gj1o?finpagefr=p_103&amp;vt=4</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 고체전지 분야 저평가 대형주 분석: 순이익 8.11억 위안(전년比 +56%), 동시에 주문은 27.6% 급감</li><li>북향자금·증금 등 중국 기관투자자들이 집중 보유, 고체전지 상용화 기대 선반영 상태</li><li>주문 감소와 수익성 개선이 엇갈리는 배터리 업체 현황을 통해 중국 배터리 시장 구조 분석</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 고체전지 선도 기업 재무 분석 및 기관투자 동향 보도; 배터리 산업 트렌드 부합</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>云山动力袁定凯：探索大圆柱固液电池技术 两年内拟完成中试</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 00:21</span>
+<span>·</span><span>finance.sina.com.cn</span>      </div>
+      <a class="news-link" href="https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5001869.shtml" target="_blank" rel="noopener">https://finance.sina.com.cn/roll/2026-05-12/doc-inhxsief5001869.shtml</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 배터리 스타트업 云山动力가 대형원통형 고액(반고체) 배터리 기술 개발 추진 중</li><li>CIBF 2026 참가를 통해 독자적 반고체 배터리 기술 공개, 2년 내 중간 규모 시험생산 완료 목표</li><li>전해질 안정성과 에너지 밀도를 동시에 높이는 고액 복합 기술 접근법으로 차세대 배터리 시장 도전</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 배터리 스타트업의 차세대 반고체 원통형 배터리 개발 현황 보도; 신기술 발표</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>软银进军储能，押注锌-卤素新型电池</h3>
+      <div class="news-meta">
+        <span class="source">碳索储能网</span>
+        <span>·</span>
+        <span>2026-05-13 09:47</span>
+<span>·</span><span>mcn.solarbe.com</span>      </div>
+      <a class="news-link" href="https://mcn.solarbe.com/news/20260513/50022941.html" target="_blank" rel="noopener">https://mcn.solarbe.com/news/20260513/50022941.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>소프트뱅크가 한국 스타트업 Cosmos Lab과 협력해 아연-할로겐(zinc-halogen) 신형 전지 기반 대규모 ESS 사업 진출</li><li>AI 데이터센터 전력 인프라 확보를 위한 전략적 전환으로, 전지 셀부터 시스템까지 일괄 투자</li><li>또 다른 한국 기업 DeltaX와 대용량 저장 시스템 설계 협력 병행</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">소프트뱅크의 전략적 ESS 사업 진출 및 한국 기업과의 차세대 배터리 기술 투자 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>パナソニックＨＤは２年連続の減収減益、最終利益４８・２％減…車載用電池の販売低迷</h3>
+      <div class="news-meta">
+        <span class="source">読売新聞</span>
+        <span>·</span>
+        <span>2026-05-12 16:29</span>
+<span>·</span><span>www.yomiuri.co.jp</span>      </div>
+      <a class="news-link" href="https://www.yomiuri.co.jp/economy/20260512-GYT1T00220/" target="_blank" rel="noopener">https://www.yomiuri.co.jp/economy/20260512-GYT1T00220/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>파나소닉HD 2년 연속 감수·감익, 최종이익 48.2% 감소 기록</li><li>차재용(EV용) 배터리 판매 부진이 주요 원인으로, 테슬라 의존 사업 구조의 취약성 드러남</li><li>EV 수요 둔화 속에서도 테슬라 시장점유율 회복 기대감으로 배터리 사업 전망은 긍정적 전망</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">주요 EV 배터리 기업 파나소닉의 실적 부진 및 원인 분석; 기업 사실 보도</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.hani.co.kr/arti/economy/economy_general/1258109.html" target="_blank" rel="noopener">아이오닉5 신차가 2000만원대?…10월부터 전기차 배터리 구독</a> — 한겨레
+<span class="note">(현대차의 배터리 구독 모델 출시 예고 기사. 차체와 배터리 분리 판매 구조로 관심 높으나 본문 분량 부족)</span>      </li>
+      <li>
+        <a href="https://www.newsis.com/view/NISX20260512_0003626460" target="_blank" rel="noopener">흑자 배터리 기업만 세제 혜택 LG엔솔, 생산촉진세제 개편 필요성 제기</a> — 뉴시스
+<span class="note">(배터리 업계의 세제 혜택 직접환급 요구 관련 정책 논의 기사)</span>      </li>
+      <li>
+        <a href="https://www.fnnews.com/news/202605131011178333" target="_blank" rel="noopener">DB증권 더블유씨피, 이차전지 유망 트렌드 다 갖춰...목표가 2만5000원</a> — 파이낸셜뉴스
+<span class="note">(이차전지 소재 기업 더블유씨피 신규 커버리지 개시 리포트)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>12</strong>건 스크랩 실패</div>
+      <div><strong>2</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 96건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>본문 &lt; 300자 (단신): 18건 제외</li><li>스크랩 실패/차단 (본문 없음): 14건 제외</li><li>배터리 키워드 무관 기사 (로봇·MS 등): 6건 제외</li><li>동일 사건 중복 대표 1건 선택 (LG엔솔-중진공 7건→1건, 엘앤에프-CIS 4건→1건, 포항CIBF 3건→1건): 11건 제외</li><li>최종 추천 15건 선정 (ko 8건, en 3건, zh 3건, ja 1건)</li>    </ul>
+    <p>→ 후보 22건 중 15건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-13
+  </footer>
+
+</div>
+</body>
+</html>

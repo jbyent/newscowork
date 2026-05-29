@@ -1,0 +1,136 @@
+{
+  "date": "2026-05-12",
+  "time": "08:03 KST",
+  "keywords": [
+    "로봇산업",
+    "휴머노이드"
+  ],
+  "hours": 24,
+  "total": 96,
+  "candidates": 13,
+  "articles": [
+    {
+      "idx": 93,
+      "title": "삼성, '로봇 전쟁' 선전포고… NASA·혼다 출신 영입하고 연봉 5억 쏜다",
+      "source_name": "글로벌이코노믹",
+      "domain": "www.g-enews.com",
+      "url": "https://www.g-enews.com/view.php?ud=202605112004361302bd56fbc3c_1",
+      "published_at": "2026-05-12 03:30",
+      "summary": [
+        "삼성전자 DX부문 '미래로봇TF' 긴급 충원 — NASA·혼다 출신 로봇 엔지니어 영입에 연봉 5억원 이상 제시",
+        "비밀 프로젝트 'Shallow-π' 최초 공개 — 반도체·스마트폰에 이어 '피지컬 AI'를 삼성의 세 번째 성장 동력으로 육성",
+        "잠재적 파업 위기 속에서도 핵심 로봇 부품 내재화 추진, 제조용→홈·리테일 로봇으로 사업 확장 계획"
+      ],
+      "reason": "특정 브랜드 사실 보도: 삼성전자의 휴머노이드 로봇 전략 인사·조직 동향과 비공개 프로젝트 첫 공개. 본문 충실도 높음."
+    },
+    {
+      "idx": 5,
+      "title": "구글 vs 메타 vs 오픈AI…글로벌 로봇, 숨가쁜 OS 경쟁",
+      "source_name": "네이트",
+      "domain": "m.news.nate.com",
+      "url": "https://m.news.nate.com/view/20260511n28123?mid=m05&list=recent&cpcd=",
+      "published_at": "2026-05-11 17:59",
+      "summary": [
+        "보스턴다이내믹스·구글 딥마인드 협업 등 로봇 하드웨어·AI 빅테크 합종연횡 가속화",
+        "'소프트웨어 정의 로봇(SDR)' 개념 부상 — 스마트폰 OS처럼 로봇 OS 생태계 선점이 승부처",
+        "구글·메타·오픈AI·피규어AI·보스턴다이내믹스 등이 로봇 AI 운영체계 주도권 경쟁 본격화"
+      ],
+      "reason": "산업 동향·전망: 다수 글로벌 기업 비교 분석, 로봇 OS 경쟁 트렌드를 심층 조명. 본문 3564자로 충실."
+    },
+    {
+      "idx": 33,
+      "title": "삼성·현대차·LG, 피지컬 AI 기업 '컨피그인텔리전스' 투자",
+      "source_name": "더트래커",
+      "domain": "thetracker.co.kr",
+      "url": "https://thetracker.co.kr/View.aspx?No=4073998",
+      "published_at": "2026-05-12 07:14",
+      "summary": [
+        "삼성벤처투자 주도로 현대차 ZER01NE·LG테크놀로지벤처스·GS퓨처스·SK텔레콤 등 참여, 약 400억원 시드 펀딩 완료",
+        "컨피그인텔리전스는 로봇 행동 데이터 직접 수집·학습으로 범용 로봇 지능 모델 개발 — 베트남 하노이 로봇 데이터센터 운영",
+        "국내 대기업 CVC 5곳 이상 동시 참여 — 한국 피지컬 AI 스타트업 생태계 조성 본격 신호탄"
+      ],
+      "reason": "특정 브랜드 사실 보도: 삼성·현대차·LG 등 복수 대기업 투자 참여로 높은 뉴스 가치. M&A·투자 분야 사실 기반 보도."
+    },
+    {
+      "idx": 70,
+      "title": "중국 휴머노이드 로봇, 일반 소비자 시장 열렸다",
+      "source_name": "로봇신문",
+      "domain": "www.irobotnews.com",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=46297",
+      "published_at": "2026-05-11 11:46",
+      "summary": [
+        "유니트리 양팔 휴머노이드 'R1' 저가 모델 2만6900위안(약 574만원)에 출시 — 한때 수십만 위안이던 가격이 1만 위안대까지 하락",
+        "베이징 왕푸징 오프라인 직영점 개장일 대규모 인파 몰리며 즉시 구매 사례 발생",
+        "중국 글로벌 타임즈, '올해 가격 인하 물결로 소비자 시장 진입 현실화' 공식 보도"
+      ],
+      "reason": "산업 동향·전망: 중국 휴머노이드 가격 파괴 및 소비자 시장 개화. 구체적 가격 데이터·현장 사례 포함, 글로벌 파급력 큰 트렌드."
+    },
+    {
+      "idx": 67,
+      "title": "달 탐사도 AI 전쟁…中, 휴머노이드 로봇으로 달 남극 '정복' 나선다",
+      "source_name": "디지털투데이",
+      "domain": "www.digitaltoday.co.kr",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=664581",
+      "published_at": "2026-05-11 16:40",
+      "summary": [
+        "홍콩과기대, 2029년 중국 달 탐사 '창어 8호'에 투입될 100kg급 AI 로버 개발 — 사람형 상체와 4족 하체 구조",
+        "중국의 '로봇 굴기'가 지상 제조·물류를 넘어 달 남극 탐사로 확장 — 미·중 기술 패권 경쟁 우주까지 확산",
+        "휴머노이드 로봇의 전략적 응용 범위가 산업현장을 넘어 극한 환경으로 확대되는 글로벌 흐름 상징"
+      ],
+      "reason": "산업 동향·전망: 로봇 산업의 새로운 응용 영역(우주 탐사)을 다루며 미·중 경쟁 맥락에서 독창적 시각 제공. 본문 2860자."
+    }
+  ],
+  "additional": [
+    {
+      "title": "유비테크 연구용 휴머노이드 'Walker DEX' 출시 큰 의미",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=46293",
+      "source": "로봇신문",
+      "note": "Walker DEX 연구 플랫폼 상세 분석, 본문 충실"
+    },
+    {
+      "title": "현대글로비스, 휴머노이드 투입 현실화…재평가 기대",
+      "url": "https://v.daum.net/v/20260512060847616",
+      "source": "다음뉴스",
+      "note": "KB증권 리포트 — 보스턴다이내믹스 지분 11.3% 보유"
+    },
+    {
+      "title": "카이로스, K-휴머노이드 시대를 여는 공통 플랫폼",
+      "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2229935",
+      "source": "충청투데이",
+      "note": "한국기계연구원 휴머노이드 KAIROS 심층 기고"
+    },
+    {
+      "title": "中 체화지능 기업 Vbot, 1083억 투자유치 성공",
+      "url": "https://www.newspim.com/news/view/20260512000038",
+      "source": "뉴스핌",
+      "note": "중국 Vbot 프리A 5억 위안 완료"
+    },
+    {
+      "title": "제논, 시니어케어 휴머노이드 '젠피' 피지컬 AI 시연 성료",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=46302",
+      "source": "로봇신문",
+      "note": "KB금융그룹과 협업, AI 엑스포 코리아 2026 시연"
+    },
+    {
+      "title": "포항, AI로봇 도시 대전환 본격화…포항AI로봇기업협의회 가동",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=80323",
+      "source": "이로운넷",
+      "note": "포항시 로봇 특화단지 유치 추진"
+    }
+  ],
+  "errors": {
+    "google_total": 200,
+    "naver_total": 200,
+    "decode_failed": 0,
+    "scrape_failed": 2,
+    "blocked": 0,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "본문 < 300자 (단신): 약 18건 제외",
+    "동일 사건 중복 제거: ETF 수익률 기사 6건→1건, 포항 로봇협의회 기사 7건→1건, 케이엔알 슈퍼휴머노이드 3건→1건, CBC뉴스 스크랩 불량 2건 제외",
+    "홍보성/PR 성격 기사: 4건 제외",
+    "키워드 적합도 부족(선거·금융·문화 기사): 10건 이상 제외",
+    "최종 선별: 5건 (국내 2건, 중국 2건, 글로벌 1건)"
+  ]
+}

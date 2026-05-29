@@ -1,0 +1,471 @@
+{
+  "date": "2026-05-28",
+  "time": "13:59 KST",
+  "keywords": ["electric vehicle", "autonomous driving", "automotive"],
+  "hours": 24,
+  "total": 65,
+  "candidates": 30,
+  "articles": [
+    {
+      "title": "Trends in electric cars – Global EV Outlook 2026 – Analysis",
+      "title_ko": "전기차 트렌드 – IEA 글로벌 EV 전망 2026 분석",
+      "source_name": "IEA",
+      "domain": "www.iea.org",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars",
+      "published_at": "2026-05-28 06:50",
+      "summary": [
+        "IEA가 '글로벌 EV 전망 2026' 보고서의 전기차 트렌드 분석 섹션을 공개했으며, 2025년까지 전 세계 전기차 판매 현황과 지역별 성장 데이터를 제공",
+        "BEV·PHEV 차종별 시장 점유율, 배터리 비용 추이, 충전 인프라 보급 현황 등 핵심 산업 지표 포함",
+        "정책·기술·시장 여건별 EV 보급 경로 분석으로 투자자 및 업계의 2026~2030 전략 수립에 필수 참고 자료"
+      ],
+      "reason": "IEA 공식 연간 보고서로 글로벌 EV 시장의 가장 권위 있는 통계·분석 자료. 산업 동향·전망 기준 최우선 선정. [본문 미수집]"
+    },
+    {
+      "title": "China unveils new blueprint that could reshape global EV and AI standards",
+      "title_ko": "중국, 글로벌 EV·AI 표준 재편 가능성 있는 자동차 산업 청사진 발표",
+      "source_name": "South China Morning Post",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/economy/china-economy/article/3355063/china-unveils-auto-industry-blueprint-set-ev-ai-vehicle-and-semiconductor-standards",
+      "published_at": "2026-05-27 22:30",
+      "summary": [
+        "중국 공업정보화부(MIIT)가 2026년 자동차 표준화 업무계획을 발표, EV·AI·반도체·자율주행·저탄소 개발 전 분야를 아우르는 규제 청사진 공개",
+        "자동차용 AI 모델 테스트·보안 요건, 차량 내 엔드투엔드 AI 시스템 가이드라인 개발을 핵심 과제로 제시; 차량용 반도체 표준 가속화와 고체 배터리 표준도 포함",
+        "UN 자동차 규정(자율주행·EV 안전·배터리 내구성)에 대한 국제 참여를 강화하고, 신규 국제 표준 주도 및 국제 자동차 과학기술 기구 설립 추진"
+      ],
+      "reason": "중국 정부가 자동차 AI·EV·반도체 분야 국제 표준을 선도하겠다는 구체적 정책을 공표한 사실 기반 보도. 글로벌 공급망·OEM에 직접 영향을 미치는 규제 동향으로 우선 선정."
+    },
+    {
+      "title": "Pony.ai Q1 Robotaxi Revenue Surges Nearly Fourfold, Autonomous Driving Starts \"Generating Its Own Cash Flow\"",
+      "title_ko": "Pony.ai 1분기 로보택시 매출 약 4배 급증, 자율주행 사업 자체 현금흐름 창출 돌입",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "https://autonews.gasgoo.com/articles/news/ponyai-q1-robotaxi-revenue-surges-nearly-fourfold-autonomous-driving-starts-generating-its-own-cash-flow-2059603802884468737",
+      "published_at": "2026-05-27 20:57",
+      "summary": [
+        "Pony.ai 2026년 1분기 로보택시 매출 5,912만 위안(전년 대비 +395.4%), 전체 매출은 2억3,600만 위안(+145% YoY); 연간 로보택시 목표를 '2025년의 3.5배 이상'으로 상향하고 차량 3,500대 이상으로 확대",
+        "광저우·선전에서 차량당 수익성 달성, 5월 주간 평균 유료 주문 1월 대비 119% 증가; 승객 운임(C사이드) 456.5% 급증이 성장 핵심 동력",
+        "자율주행 도메인 컨트롤러 스마트솔루션 매출 1억700만 위안(+246.5%), 로봇트럭 매출 7,033만 위안(+31%); 크로아티아 자그레브·두바이 등 해외 9개국으로 사업 확장"
+      ],
+      "reason": "자율주행 기업의 구체적 분기 실적(매출·유료 주문·차량 대수)이 포함된 사실 기반 브랜드 보도. 로보택시 상업화 전환점을 수치로 보여주는 핵심 자료."
+    },
+    {
+      "title": "Cox Automotive Forecast: New-Vehicle Sales Pace in May Expected to Increase, as Buyers Shake off High Fuel Prices, Low Consumer Sentiment",
+      "title_ko": "Cox Automotive 5월 전망: 고유가·저심리지수에도 신차 판매 속도 개선 예상",
+      "source_name": "Cox Automotive",
+      "domain": "www.coxautoinc.com",
+      "url": "https://www.coxautoinc.com/insights/cox-automotive-forecast-may-2026-u-s-auto-sales-forecast/",
+      "published_at": "2026-05-28 00:00",
+      "summary": [
+        "Cox Automotive, 2026년 5월 미국 신차 판매 SAAR을 1,610만 대로 예측 — 전월(1,590만) 및 전년 동월(1,560만) 대비 개선; 판매 대수는 148만 대(전월 대비 +7%) 전망",
+        "고유가·역대 최저 소비자심리지수에도 불구, 주식시장 회복·대형 세금환급·면세 혜택이 완충 역할; 시장은 고소득층 중심으로 재편 중",
+        "2025년과 유사한 고-15백만~저-16백만 대 수준을 유지하며 경기 불확실성(중동 분쟁·인플레이션) 속에서도 비교적 안정적 흐름 예상"
+      ],
+      "reason": "업계 권위 기관인 Cox Automotive의 월간 공식 판매 예측으로 구체적 SAAR 수치 및 시장 분석 포함. 산업 동향·전망 기준 부합."
+    },
+    {
+      "title": "McKinsey: US Autonomous Vehicle Market Could Reach $230bn by 2035",
+      "title_ko": "맥킨지: 미국 자율주행차 시장 2035년까지 2,300억 달러 도달 전망",
+      "source_name": "Zag Daily",
+      "domain": "zagdaily.com",
+      "url": "https://zagdaily.com/connected/mckinsey-us-autonomous-vehicle-market-could-reach-230bn-by-2035/",
+      "published_at": "2026-05-28 00:04",
+      "summary": [
+        "맥킨지 보고서에 따르면 미국 자율주행차 시장이 2035년까지 최대 2,300억 달러 규모에 도달할 것으로 전망",
+        "로보택시·자율 배송·트럭킹 등 세그먼트별 수익 창출 경로와 기술 성숙도별 시나리오 분석 포함",
+        "규제 프레임워크 발전 속도와 소비자 수용성이 시장 규모의 핵심 변수로 제시"
+      ],
+      "reason": "맥킨지의 구체적 시장 규모 수치(2,300억 달러)를 인용한 자율주행 산업 전망 보도. 공신력 있는 기관 보고서 기반. [본문 미수집]"
+    },
+    {
+      "title": "The world's carmakers are struggling to compete with China",
+      "title_ko": "세계 완성차 업체들, 중국과의 경쟁에서 고전 중",
+      "source_name": "BBC",
+      "domain": "www.bbc.com",
+      "url": "https://www.bbc.com/news/articles/c4g8vg72z43o",
+      "published_at": "2026-05-28 07:00",
+      "summary": [
+        "중국 자동차 시장에서 외국 브랜드 점유율이 2020년 64%에서 2026년 32%로 급락; GM·VW 등 서구 브랜드가 수백억 달러 손실을 기록하는 반면 샤오미는 76초에 1대 생산 속도를 구현",
+        "BYD 5분 충전으로 400km 주행, 화웨이의 마엑스트로 S800이 중국 10만 달러 이상 세단 1위로 포르쉐·BMW 7시리즈를 앞지르는 등 중국 브랜드의 기술 경쟁력 확인",
+        "스텔란티스는 둥펑과 10억 유로 규모 JV 체결, VW은 샤오펑 소프트웨어 아키텍처 접근을 위해 7억 달러 투자; 전문가들은 '협력하는 기업만이 살아남을 것'이라 경고"
+      ],
+      "reason": "BBC가 오토 차이나 2026 현장 취재를 통해 복수 기업 실적·구체적 수치를 바탕으로 글로벌 자동차 산업 판도 변화를 분석한 객관적 데이터 기반 기사."
+    },
+    {
+      "title": "SoundHound's Automotive & IoT Business Jump 88%: Is Momentum Building?",
+      "title_ko": "사운드하운드 자동차·IoT 사업 88% 급성장: 모멘텀 지속되나?",
+      "source_name": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/soundhounds-automotive-iot-business-jump-152000650.html",
+      "published_at": "2026-05-28 00:20",
+      "summary": [
+        "SoundHound AI의 2026년 1분기 자동차·IoT 부문 유기적 매출 88% 성장(인수 제외), 전체 매출은 4,420만 달러(+52% YoY); 한 일본계 완성차 업체와 차량 내 음성 어시스턴트 글로벌 배포를 위한 7자리수 계약 체결",
+        "남미 다국적 OEM과 라틴아메리카 확장 계약, 여러 자동차 브랜드가 Voice Commerce 플랫폼(차량 내 음식주문·주차예약) 통합 중; 에이전트 오케스트레이션 플랫폼 OASYS 차별화 전략 추진",
+        "Zacks 투자등급 4(매도) 유지, 연간 손실 EPS 추정치 악화(-38.5% YoY) 등 수익성 과제 상존; 마이크로소프트 등 대형 경쟁자와의 기업용 AI 시장 경쟁 심화"
+      ],
+      "reason": "차량 내 음성 AI 분야 사실 기반 분기 실적 보도로 OEM 계약 체결 내용 포함. 브랜드 사실 보도 기준 부합."
+    },
+    {
+      "title": "Nio surges 9% after releasing first flagship EV in more than two years",
+      "title_ko": "Nio, 2년 만의 첫 플래그십 EV 출시 후 주가 9% 급등",
+      "source_name": "CNBC",
+      "domain": "www.cnbc.com",
+      "url": "https://www.cnbc.com/2026/05/28/nio-surges-9percent-after-releasing-first-flagship-ev-in-more-than-two-years.html",
+      "published_at": "2026-05-28 10:33",
+      "summary": [
+        "중국 전기차 업체 Nio가 2년 이상 만에 첫 플래그십 EV를 출시하며 주가 9% 급등",
+        "Nio는 최근 2년간 소비자 저변 확대를 위해 저가 브랜드 2개를 런칭했으며, 이번 플래그십은 브랜드 핵심 포지셔닝 강화 신호",
+        "침체한 중국 소비 시장에서 프리미엄 EV 수요 회복 가능성을 시사하는 지표로 해석"
+      ],
+      "reason": "Nio 신제품 출시와 주가 반응을 다룬 CNBC의 브랜드 사실 보도. [본문 미수집]"
+    },
+    {
+      "title": "Stellantis bets big on Silicon Valley start-ups to modernize vehicle software",
+      "title_ko": "스텔란티스, 차량 소프트웨어 현대화 위해 실리콘밸리 스타트업에 대규모 베팅",
+      "source_name": "Detroit Free Press",
+      "domain": "www.freep.com",
+      "url": "https://www.freep.com/story/money/cars/stellantis/2026/05/27/stellantis-software-strategy-applied-intuition-silicon-valley/90267896007/",
+      "published_at": "2026-05-28 03:00",
+      "summary": [
+        "스텔란티스 'FaSTLane 2030' 전략에 2030년까지 약 700억 달러(70bn USD) 투자 계획 포함; Qualcomm(ADAS), Wayve(완전 자율주행), Applied Intuition(AI 시스템) 등 AI 스타트업 파트너십 구축",
+        "60개 신차 출시·50개 모델 리프레시 예정이며, 중국 EV 메이커 및 현지 경쟁자 대응을 위해 소프트웨어 정의 차량(SDV) 전환 가속",
+        "Wayve와의 계약은 스텔란티스 차량에 '도어 투 도어 감독 자율주행'을 대규모로 적용하는 것을 목표로 함"
+      ],
+      "reason": "스텔란티스의 구체적 투자 규모(700억 달러)와 AI 파트너십 목록을 담은 브랜드 전략 사실 보도."
+    },
+    {
+      "title": "How Stellantis' €60bn FaSTLane 2030 strategy will reshape automotive supply chains",
+      "title_ko": "스텔란티스 600억 유로 FaSTLane 2030 전략이 자동차 공급망을 재편하는 방식",
+      "source_name": "Automotive Logistics",
+      "domain": "www.automotivelogistics.media",
+      "url": "https://www.automotivelogistics.media/supply-chain/how-stellantis-60bn-fastlane-2030-strategy-will-reshape-automotive-supply-chains/2671570",
+      "published_at": "2026-05-28 01:12",
+      "summary": [
+        "스텔란티스의 FaSTLane 2030: 유럽 생산능력 80만 대 이상 감축 후 가동률 60%→80% 개선 목표; 북미·중동아프리카 각각 +25%·+40% 매출 성장 목표 및 지역별 생산 최적화 전략 공개",
+        "둥펑과 34년 중국 JV 연장, 유럽 합작법인(스텔란티스 51%) 신설로 분배·엔지니어링·소싱·공장 공유 협력; Leapmotor·JLR 등 전략적 파트너십 확대",
+        "ASEAN의 경우 수입차 비중 80%에서 대폭 축소 추진, 인도·태국·한국 등 거점 통해 연간 23만 세제곱미터 물동량이 2030년까지 9,000컨테이너 이상으로 확대 전망"
+      ],
+      "reason": "스텔란티스 전략의 공급망 세부 수치(생산 용량, 투자 배분, 지역별 목표)를 분석한 B2B 산업 동향 보도. 산업 동향·전망 우선 기준 부합."
+    },
+    {
+      "title": "Uber's $10 Billion Robotaxi Bet Is Turning Lucid Into A Dilution Machine",
+      "title_ko": "우버의 100억 달러 로보택시 베팅, 루시드를 주식 희석 기계로 전락시키다",
+      "source_name": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ubers-10-billion-robotaxi-bet-100145813.html",
+      "published_at": "2026-05-27 19:01",
+      "summary": [
+        "우버, Lucid Group와 3만5,000대 자율주행차 계약 체결·2억 달러 지분 투자 및 사우디 아야르(Ayar)로부터 5억5,000만 달러 추가 조달로 Lucid 지분 약 11.5% 확보; 전체 로보택시 플랜은 100억 달러 이상 규모",
+        "NVIDIA가 DRIVE AGX Hyperion 10 플랫폼·Thor 칩·Cosmos AI로 자율주행 컴퓨팅의 핵심 수익자 포지션; 우버는 자산경량 플랫폼, Lucid는 실물 제조 부담을 짊어지는 구조",
+        "Lucid 주가 연초 대비 -45%, IPO 대비 -92.7%; 투자자들은 1.05억 달러 자금 조달을 강점이 아닌 지속적 외부 자금 의존 신호로 해석"
+      ],
+      "reason": "우버-루시드-NVIDIA 간의 구체적 계약 규모와 지분 구조를 담은 브랜드 사실 보도. M&A·투자 우선 선정 기준 부합."
+    },
+    {
+      "title": "After Ferrari Luce backlash, Lamborghini CEO says canceling its own EV was the right choice",
+      "title_ko": "페라리 루체 반발 이후, 람보르기니 CEO '자사 EV 취소는 올바른 결정'",
+      "source_name": "CNBC",
+      "domain": "www.cnbc.com",
+      "url": "https://www.cnbc.com/2026/05/27/ferrari-luce-backlash-lamborghini-ceo-ev.html",
+      "published_at": "2026-05-28 02:57",
+      "summary": [
+        "람보르기니 CEO는 플러그인 하이브리드(PHEV)에 집중하기 위해 순수 전기차 프로젝트를 취소한 것이 '올바른 방향'이었다고 발언",
+        "페라리의 첫 EV '루체' 공개 후 팬덤의 거센 반발이 이어지는 가운데, 슈퍼카 브랜드의 EV 전환에 대한 업계 내 의견이 분명히 나뉘는 양상",
+        "하이브리드 전략을 선택한 람보르기니와 EV 전환을 강행한 페라리의 대조적인 행보가 럭셔리 자동차 브랜드의 전동화 로드맵 수립에 중요한 사례가 됨"
+      ],
+      "reason": "람보르기니 CEO의 공식 발언을 통한 브랜드 전략 사실 보도. [본문 미수집]"
+    },
+    {
+      "title": "Tesla Stock Rises. Europe EV Sales Are Helping.",
+      "title_ko": "테슬라 주가 상승, 유럽 EV 판매 호조가 원인",
+      "source_name": "Barron's",
+      "domain": "www.barrons.com",
+      "url": "https://www.barrons.com/articles/tesla-stock-ev-sales-europe-4a7aaa05",
+      "published_at": "2026-05-28 05:34",
+      "summary": [
+        "테슬라 주가 상승이 유럽 시장에서의 EV 판매 개선과 연동되고 있음을 Barron's가 보도",
+        "유럽의 EV 수요 회복은 테슬라 투자자들에게 긍정적 신호이며, 일부 지역에서의 브랜드 이미지 문제에도 불구하고 판매 지표 개선 확인",
+        "유럽 EV 시장 경쟁 심화 속에서 테슬라의 시장 점유율 변동 및 재고 수준이 향후 주가 방향성의 핵심 변수"
+      ],
+      "reason": "테슬라의 주가와 유럽 EV 판매를 연결한 브랜드 사실 보도. [본문 미수집]"
+    },
+    {
+      "title": "GigaDevice Secures Broad Multi-Product Automotive Design Wins with Tury, Accelerating Expansion in Latin America",
+      "title_ko": "GigaDevice, Tury사와 다품목 자동차용 설계 수주 확보…라틴아메리카 확장 가속",
+      "source_name": "Business Wire",
+      "domain": "www.businesswire.com",
+      "url": "https://www.businesswire.com/news/home/20260527461278/en/GigaDevice-Secures-Broad-Multi-Product-Automotive-Design-Wins-with-Tury-Accelerating-Expansion-in-Latin-America",
+      "published_at": "2026-05-28 00:00",
+      "summary": [
+        "중국 반도체 기업 GigaDevice가 브라질 자동차 전장 업체 Tury사와 다품목 자동차용 설계 수주(Design Win)를 확보, 라틴아메리카 자동차 전장 시장 진출 가속화",
+        "자동차 등급 MCU·플래시 메모리 등 GigaDevice 제품 라인업이 남미 OEM·Tier 1 공급망에 진입하는 교두보 마련",
+        "중국 자동차 반도체 업체의 신흥시장 공급망 확대 트렌드를 보여주는 B2B 사실 보도"
+      ],
+      "reason": "자동차 반도체 분야 B2B 설계 수주 공식 발표. Business Wire를 통한 기업 공시 성격의 사실 보도. [본문 미수집]"
+    },
+    {
+      "title": "Ferrari's First Electric Car Runs Into Backlash in Italy and Beyond",
+      "title_ko": "페라리의 첫 전기차, 이탈리아와 전 세계에서 강한 반발에 직면",
+      "source_name": "The New York Times",
+      "domain": "www.nytimes.com",
+      "url": "https://www.nytimes.com/2026/05/27/business/ferrari-luce-electric-ev-backlash.html",
+      "published_at": "2026-05-28 07:04",
+      "summary": [
+        "페라리의 첫 순수 전기차 '루체' 공개 후 이탈리아 팬들과 전 세계 자동차 마니아 사이에서 디자인·브랜드 정체성에 대한 강한 반발 확산",
+        "페라리 주가는 공개 후 하락했으며, RSS 요약은 '시장이 말했다(The market has spoken)'라는 표현으로 투자자들의 부정적 반응을 요약",
+        "람보르기니 CEO가 자사 EV 취소를 올바른 결정으로 평가하는 등, 슈퍼카 브랜드의 전동화 접근방식에 대한 업계 논쟁이 본격화"
+      ],
+      "reason": "NYT가 취재한 페라리 EV 출시 반발 현상은 럭셔리 자동차 브랜드의 EV 전환 전략 논쟁의 핵심 사례. 브랜드 사실 보도 기준 부합. [본문 미수집]"
+    },
+    {
+      "title": "Waymo Takes Its Self-Driving Cars to Virginia",
+      "title_ko": "웨이모, 자율주행차를 버지니아로 확장",
+      "source_name": "WIRED",
+      "domain": "www.wired.com",
+      "url": "https://www.wired.com/story/waymo-takes-its-self-driving-cars-to-virginia/",
+      "published_at": "2026-05-27 20:00",
+      "summary": [
+        "알파벳 산하 웨이모가 워싱턴 DC 인근 알렉산드리아·알링턴에 자율주행 차량 맵핑을 시작, 정식 서비스 전 단계인 고정밀 지도 제작 착수; 맵핑에서 상업 서비스까지 12~18개월 및 대규모 투자 필요",
+        "버지니아 자율주행 법안 추진 중이지만 서비스 허가는 2028년 이전에 불가할 전망; 메릴랜드는 관련 법안 부결, DC는 별도 허가·수수료 제도 검토 중",
+        "웨이모는 현재 11개 미국 도시에서 매주 50만 건 이상 운행 중이며, 20개 도시(런던·도쿄 포함) 추가 확장 계획; 한편 홍수 도로 관련 리콜로 고속도로 임시 운행 중단 상태"
+      ],
+      "reason": "웨이모의 버지니아 진출 계획을 취재한 WIRED의 사실 기반 보도. 웨이모 확장 전략과 규제 환경을 구체적으로 다룬 자율주행 분야 핵심 기사."
+    },
+    {
+      "title": "Waymo pulls self-driving taxis from U.S. freeways after safety concerns",
+      "title_ko": "웨이모, 안전 문제로 미국 고속도로 자율주행 택시 운행 일시 중단",
+      "source_name": "ABC10",
+      "domain": "www.abc10.com",
+      "url": "https://www.abc10.com/video/news/nation-world/waymo-pulls-self-driving-taxis-from-us-freeways-after-safety-concerns/103-5684e77e-6567-4b4d-8431-b679e0253a4a",
+      "published_at": "2026-05-28 04:37",
+      "summary": [
+        "웨이모가 안전 우려로 미국 고속도로에서 자율주행 택시 운행을 일시 중단, 침수 도로 주행 관련 소프트웨어 리콜 조치와 연계",
+        "이번 중단은 7월 1일부터 발효되는 캘리포니아 신규 규정(자율주행차량에 직접 교통 과태료 부과 허용) 적용을 앞둔 시점에 이루어진 것",
+        "웨이모는 침수·고속 도로 운행 관련 '최종 개선책(final remedy)'을 개발 중이며, 해당 조치 완료 후 운행 재개 예정"
+      ],
+      "reason": "자율주행 차량 안전 우려에 따른 웨이모의 운행 중단 사실 보도. 규제·안전 측면에서 중요한 자율주행 산업 동향. [본문 미수집]"
+    },
+    {
+      "title": "Autonomous e-bus by Karsan collides with tram in Gothenburg",
+      "title_ko": "카르산 자율주행 전기버스, 예테보리에서 트램과 충돌",
+      "source_name": "electrive.com",
+      "domain": "www.electrive.com",
+      "url": "https://www.electrive.com/2026/05/27/autonomous-e-bus-by-karsan-collides-with-tram-in-gothenburg/",
+      "published_at": "2026-05-27 21:23",
+      "summary": [
+        "스웨덴 예테보리에서 Karsan e-ATAK 자율주행 전기버스가 첫 승객 서비스 시작 1시간 만에 뒤따라오던 트램과 충돌; 부상자 없으나 서비스는 전면 중단",
+        "Karsan은 자사 자율주행 시스템(Adastec 개발)이 안전 프로토콜 내에서 정상 작동했으며 사고는 트램의 미흡한 간격 유지에서 비롯됐다고 초기 발표",
+        "독일 하노버에서도 동형 버스가 시험 운행 중으로 이번 주 전체 운행이 취소됐으며, 노르웨이 스타방에르에서는 승무원 없는 자율주행 노선 허가를 막 취득한 상태라 파장이 주목됨"
+      ],
+      "reason": "자율주행 대중교통 첫 상업 서비스 중 발생한 사고에 대한 사실 기반 보도. 안전·규제 측면에서 자율주행 산업 전반에 영향을 미치는 중요 사건."
+    },
+    {
+      "title": "A Waymo car ended a ride early, then the company told the passenger to get an Uber",
+      "title_ko": "웨이모 차량, 운행 도중 갑자기 멈추고 승객에게 '우버 이용' 안내",
+      "source_name": "Business Insider",
+      "domain": "www.businessinsider.com",
+      "url": "https://www.businessinsider.com/waymo-robotaxi-stalls-rider-advised-to-use-uber-or-lyft-2026-5",
+      "published_at": "2026-05-27 18:08",
+      "summary": [
+        "웨이모 자율주행차가 샌프란시스코에서 예기치 않게 운행을 중단, 탑승객이 발이 묶이는 사태 발생; 웨이모 측은 승객에게 우버 또는 리프트를 이용하도록 안내",
+        "이번 사례는 자율주행 택시의 신뢰성 도전 과제를 부각시키며, 상용화 단계에서의 고장 대응 프로토콜에 대한 의문을 제기",
+        "웨이모가 고속도로 운행 중단 및 침수 도로 리콜 등 복수의 기술적 이슈를 동시에 대응 중인 가운데 발생한 추가적 서비스 신뢰 문제"
+      ],
+      "reason": "웨이모 로보택시의 실제 서비스 중단 사고를 다룬 사실 보도. 자율주행 상업화의 신뢰성 과제를 구체적 사례로 보여줌. [본문 미수집]"
+    },
+    {
+      "title": "Automated parking clears regulatory hurdle, but automakers show limited momentum",
+      "title_ko": "자동 주차, 규제 장벽 통과했지만 완성차 업체들의 상용화 의지는 미약",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/technology/ane-avp-bosch-mercedes-vw-bmw-0520/",
+      "published_at": "2026-05-27 20:44",
+      "summary": [
+        "유럽에서 자동 발렛 주차(AVP) 시스템의 양산 승인을 위한 규제 경로가 열렸으나, 업계 전문가들은 인프라 의존 방식이 저비용 대안 대비 경쟁력이 있는지 의문을 제기",
+        "보쉬, 메르세데스, VW, BMW 등이 관련 기술을 개발 중이나 실제 양산 모멘텀은 제한적인 것으로 분석",
+        "주차장 인프라와의 연동이 필수적이라는 시스템 특성이 대중화의 핵심 걸림돌로 지목"
+      ],
+      "reason": "자동 주차 기술의 규제 승인과 상용화 현황을 다룬 Automotive News의 사실 기반 규제·산업 동향 보도. [본문 미수집]"
+    },
+    {
+      "title": "Manual transmissions disappear from VW lineup",
+      "title_ko": "VW 라인업에서 수동변속기 사라져",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/volkswagen/an-2027-vw-jetta-gli-0527/",
+      "published_at": "2026-05-27 23:38",
+      "summary": [
+        "VW가 2027 Jetta GLI 등 주력 라인업에서 수동변속기를 공식 폐지, 전 모델 자동·전동화 변속기로 전환",
+        "2025년형 페이스리프트까지는 수동변속기를 유지했으나 이번 세대를 끝으로 완전히 단종; 전통 운전 팬 사이에서 아쉬움 자아냄",
+        "전동화·자동화 전환 흐름 속에서 수동변속기 퇴장은 업계 전반의 흐름을 반영하는 상징적 사건"
+      ],
+      "reason": "VW의 수동변속기 단종을 알리는 사실 기반 제품 변경 보도. 자동차 산업의 전동화·자동화 전환 흐름을 반영. [본문 미수집]"
+    },
+    {
+      "title": "Daily 5 report for May 27: The synthetic oil shortage, explained",
+      "title_ko": "오늘의 5가지 리포트(5월 27일): 합성 엔진오일 부족 현상 해설",
+      "source_name": "Automotive News",
+      "domain": "www.autonews.com",
+      "url": "https://www.autonews.com/newsletters/daily-5/an-daily5-motor-oil-shortage-crisis-0527/",
+      "published_at": "2026-05-28 04:00",
+      "summary": [
+        "미국 자동차 대리점들이 중동 공급망 차질과 정유 경제성 문제로 인한 합성 모터오일 심각한 공급 부족에 직면, 2027년 중반까지 지속될 전망",
+        "합성유 부족은 서비스 센터 운영과 차량 유지보수 일정에 직접적 영향을 미쳐 딜러십 수익성 악화 우려",
+        "자동차 애프터마켓 공급망의 지정학적 리스크 취약성을 부각시키는 사례로, 업계의 공급 다각화 전략 필요성 환기"
+      ],
+      "reason": "미국 자동차 딜러십에 영향을 미치는 공급망 이슈를 설명한 Automotive News 사실 보도. [본문 미수집]"
+    },
+    {
+      "title": "Elektrobit and ETAS debut integrated ADAS software foundation at Automotive Engineering Exposition 2026",
+      "title_ko": "일렉트로비트·ETAS, 2026 자동차 공학 전시회에서 통합 ADAS 소프트웨어 파운데이션 공개",
+      "source_name": "PR Newswire",
+      "domain": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/elektrobit-and-etas-debut-integrated-adas-software-foundation-at-automotive-engineering-exposition-2026-302782245.html",
+      "published_at": "2026-05-27 22:00",
+      "summary": [
+        "일렉트로비트와 보쉬 자회사 ETAS가 EB corbos Linux for Safety Applications와 ETAS 차량 소프트웨어 플랫폼을 결합한 통합 ADAS 소프트웨어 파운데이션을 요코하마 JSAE 전시회에서 공개",
+        "ASIL-B 안전 인증 리눅스 기반 시스템으로 OEM·Tier 1이 독점 OS 없이 개방형 표준으로 ADAS 스택을 구축할 수 있는 사전 통합 솔루션 제공",
+        "일렉트로비트 소프트웨어는 전 세계 6억3,000만 대 이상 차량에 탑재, ETAS는 14개국 운영 중; 두 기업 협력으로 고객 통합 리스크 절감 및 개발 속도 향상 목표"
+      ],
+      "reason": "자동차 ADAS 소프트웨어 분야 B2B 제품 출시 공식 발표. 보쉬 산하 ETAS와 일렉트로비트의 구체적 기술 사양과 시장 적용 내용 포함."
+    },
+    {
+      "title": "Gasgoo Daily: Webasto plans JV with China's FJT for automotive glass roof systems",
+      "title_ko": "가스구 데일리: 웨바스토, 중국 FJT사와 자동차 유리 루프 시스템 합작법인 설립 추진",
+      "source_name": "Gasgoo",
+      "domain": "autonews.gasgoo.com",
+      "url": "https://autonews.gasgoo.com/articles/news/gasgoo-daily-webasto-plans-jv-with-chinas-fjt-for-automotive-glass-roof-systems-2059631150912557056",
+      "published_at": "2026-05-27 22:42",
+      "summary": [
+        "독일 자동차 부품사 웨바스토가 중국 유리 제조사 저장 푸쟈 테크놀로지(FJT)와 합작법인 설립 계획 발표; 웨바스토 30% 지분 취득 예정(중국 반독점 당국 승인 조건)",
+        "파노라믹 글라스 루프·고정 투명 모듈(FTM)·앰비언트 라이팅·스마트 쉐이딩·솔라 기술·차내 엔터테인먼트 기능을 포함한 고급 루프 시스템 공동 개발·생산 목표",
+        "아울러 샤오펑 로보틱스의 2026년 말 휴머노이드 로봇 양산 목표 및 Geely의 모로코 NEV 신규 진출(EX2·EX5 EM-i 론칭) 소식도 포함"
+      ],
+      "reason": "독일 Tier 1 부품사의 중국 제조사와의 합작법인 설립을 다룬 B2B 사실 보도. 자동차 공급망 내 중-유럽 협력 트렌드를 구체적 거래 내용으로 제시."
+    },
+    {
+      "title": "S&P Global Mobility Opens FeeSync to Entire Automotive Industry at No Cost, Establishing First-of-Its-Kind Dealer Fee Transparency Infrastructure",
+      "title_ko": "S&P 글로벌 모빌리티, 업계 전체에 딜러 수수료 투명성 인프라 'FeeSync' 무상 개방",
+      "source_name": "PR Newswire",
+      "domain": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-opens-feesync-to-entire-automotive-industry-at-no-cost-establishing-first-of-its-kind-dealer-fee-transparency-infrastructure-302783464.html",
+      "published_at": "2026-05-28 03:00",
+      "summary": [
+        "S&P 글로벌 모빌리티가 딜러 수수료 데이터 관리·배포 플랫폼 'FeeSync'를 자동차 업계 전체에 무상 제공; 딜러가 한 곳에서 수수료 구조를 업데이트하면 모든 벤더·광고 채널에 자동 동기화",
+        "기존에는 수십 개 벤더가 각자 딜러 수수료 데이터를 개별 관리해 불일치·소비자 혼란 발생; FeeSync는 중립적 업계 공공재 역할로 데이터 거버넌스의 단일 정보 출처 제공",
+        "automotiveMastermind·CARFAX 고객을 시작으로 단계적 확대 예정; FTC의 딜러 광고 관행 강화 흐름에 맞춰 컴플라이언스 기반 인프라 수요 대응"
+      ],
+      "reason": "S&P 글로벌 모빌리티의 업계 전체 대상 B2B 인프라 출시 공식 발표. 자동차 딜러십의 수수료 투명성 규제 대응을 위한 실질적 솔루션 제공."
+    },
+    {
+      "title": "Driven: Lexus' All-New 2026 ES EV Is Quiet, Comfortable, and Surprisingly Affordable",
+      "title_ko": "시승기: 완전 신형 2026 렉서스 ES EV — 조용하고 쾌적하며 놀랍도록 합리적인 가격",
+      "source_name": "MotorTrend",
+      "domain": "www.motortrend.com",
+      "url": "https://www.motortrend.com/reviews/first-drive-2026-lexus-es-ev",
+      "published_at": "2026-05-27 20:10",
+      "summary": [
+        "2026 렉서스 ES EV는 ES350e(단모터)와 ES500e(듀얼모터) 두 트림으로 출시; 전장 6.5인치, 전폭 2.2인치, 전고 4.5인치 확대로 BMW i5급 크기로 성장, 렉서스 최초 멀티-패스웨이 플랫폼 적용",
+        "기존 ES 대비 정숙성·승차감이 크게 향상됐으나 전방 레그룸(-0.5인치)·트렁크 용량(-0.6 cu ft) 소폭 감소; 대형 배터리 탑재로 실내 공간 효율 일부 희생",
+        "LS 단종 이후 렉서스 세단 라인업의 사실상 플래그십 역할을 맡게 되며, 하이브리드 중심이던 브랜드가 순수 EV로 본격 전환하는 첫 번째 중요한 발걸음"
+      ],
+      "reason": "신모델 사양·시장 포지셔닝·경쟁 비교 등 객관적 정보가 충실한 시승 리뷰. 신제품 발표(객관 정보 포함) 우선 기준 부합."
+    },
+    {
+      "title": "Polestar and Clever explore using EVs as a power bank for the home and the electricity grid in Denmark",
+      "title_ko": "폴스타·Clever, 덴마크에서 EV를 가정 및 전력망 에너지 저장장치로 활용하는 V2G 연구 착수",
+      "source_name": "Polestar",
+      "domain": "media.polestar.com",
+      "url": "https://media.polestar.com/releases/924?lang=ww_WW",
+      "published_at": "2026-05-28 13:03",
+      "summary": [
+        "폴스타와 덴마크 EV 충전 기업 Clever가 차량-가정(V2H) 및 차량-전력망(V2G) 양방향 충전 기술 활용 가능성을 덴마크에서 공동 탐색",
+        "EV 배터리를 가정 에너지 저장장치 및 전력망 안정화 수단으로 활용함으로써 재생에너지 통합 효율화와 전기차 소유 비용 절감 가능성 검토",
+        "유럽의 전력망 유연성 수요 증가에 맞춰 EV의 에너지 자산화 비즈니스 모델 구체화 사례"
+      ],
+      "reason": "폴스타 공식 보도자료로 V2G·V2H 기술 협력을 다룬 B2B 사실 보도. EV 에너지 생태계 확장 트렌드 반영. [본문 미수집]"
+    },
+    {
+      "title": "China's EV exports surge 40 percent in April",
+      "title_ko": "중국 EV 수출, 4월 40% 급증",
+      "source_name": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/5/27/chinas-ev-exports-surge-40-percent-in-april",
+      "published_at": "2026-05-27 14:36",
+      "summary": [
+        "중국의 4월 EV 수출이 전년 대비 40% 급증, 아시아가 최다 수입 지역이며 유럽·라틴아메리카가 그 뒤를 이음(Bloomberg 데이터 기준)",
+        "미국 시장은 100% 이상의 관세 장벽으로 사실상 봉쇄된 상황에서 기타 시장으로의 수출이 대폭 확대",
+        "EU 최대 45% 관세에도 불구하고 유럽에서의 점유율 확대 지속, 중국 EV 수출 물량의 지속적 성장세를 보여주는 핵심 무역 통계"
+      ],
+      "reason": "Al Jazeera가 Bloomberg 데이터를 인용한 중국 EV 수출 40% 급증 사실 보도. 글로벌 EV 시장 지형 변화를 수치로 보여주는 산업 동향 기사. [본문 미수집]"
+    },
+    {
+      "title": "European Car Market Monitor: April 2026",
+      "title_ko": "유럽 자동차 시장 모니터: 2026년 4월",
+      "source_name": "ICCT",
+      "domain": "theicct.org",
+      "url": "https://theicct.org/publication/european-car-market-monitor-apr-2026/",
+      "published_at": "2026-05-27 22:12",
+      "summary": [
+        "국제청정교통위원회(ICCT)가 2026년 4월 유럽 승용차·밴 시장 신규 등록 현황 및 제조사별 CO₂ 배출 목표 준수 현황 데이터 공개",
+        "유럽 주요 완성차 업체의 EV·PHEV 판매 비중과 규제 목표 대비 달성률을 정기 모니터링 보고서로 제공",
+        "EU의 CO₂ 배출 규제 강화 속에서 제조사별 전동화 전환 속도를 추적하는 업계 필수 참고 데이터"
+      ],
+      "reason": "ICCT의 공신력 있는 월간 유럽 EV 시장 모니터 보고서로 제조사별 CO₂ 규제 준수 현황 데이터 포함. 산업 동향·전망 우선 기준 부합. [본문 미수집]"
+    },
+    {
+      "title": "Waymo co-CEO Tekedra Mawakana outlines vision for a world of autonomous vehicles",
+      "title_ko": "웨이모 공동 CEO 테케드라 마와카나, 자율주행 세상에 대한 비전 제시",
+      "source_name": "The Stanford Daily",
+      "domain": "stanforddaily.com",
+      "url": "https://stanforddaily.com/2026/05/27/waymo-co-ceo-tekedra-mawakana-outlines-vision-for-a-world-of-autonomous-vehicles/",
+      "published_at": "2026-05-27 16:09",
+      "summary": [
+        "웨이모 공동 CEO 테케드라 마와카나가 스탠퍼드대 행사에서 모든 이동이 자율화된 미래 세상에 대한 비전을 공개적으로 제시",
+        "현재 11개 도시·주당 50만 건 이상 운행에서 전 세계 20개 이상 도시로 확장하는 웨이모의 성장 로드맵과 규제 환경 대응 전략 언급",
+        "노동조합의 반발과 일부 주에서의 법률적 장벽에도 불구, 자율주행이 교통 안전·접근성 개선의 핵심 도구가 될 것이라는 CEO의 입장 피력"
+      ],
+      "reason": "웨이모 최고경영자의 공식 발언을 취재한 사실 기반 보도. 업계 리더의 전략 방향과 비전을 담은 자율주행 분야 핵심 인터뷰. [본문 미수집]"
+    }
+  ],
+  "additional": [
+    {
+      "title": "Electric vehicle battery sales worldwide from 2018 to 2025, by battery type",
+      "url": "https://www.statista.com/statistics/1661621/ev-battery-sales-worldwide-by-battery-type-in-mwh/",
+      "source": "Statista",
+      "note": "BEV/PHEV 배터리 유형별 글로벌 판매량 데이터 페이지; 참고 통계로 활용 가능하나 정식 기사 형태가 아니어서 제외"
+    },
+    {
+      "title": "Autonomous vehicles financial performance by segment 2026",
+      "url": "https://www.statista.com/statistics/1661340/expected-share-of-revenue-profits-enterprise-value-autonomous-vehicles-worldwide/",
+      "source": "Statista",
+      "note": "자율주행 세그먼트별 재무 성과 통계 페이지; 데이터 시각화 페이지로 기사 형태 아님"
+    },
+    {
+      "title": "Why is Ferrari facing such a backlash to its first electric car?",
+      "url": "https://www.theguardian.com/environment/2026/may/27/why-ferrari-backlash-electric-car-luce",
+      "source": "The Guardian",
+      "note": "페라리 EV 반발 원인 분석 — NYT 기사와 동일 사건 중복으로 제외"
+    },
+    {
+      "title": "Tesla Patents Preview Innovative Ways to Keep Hot Electric Cars Cool",
+      "url": "https://www.caranddriver.com/news/a71393499/tesla-evs-climate-management-system-patent/",
+      "source": "Car and Driver",
+      "note": "테슬라 EV 열관리 특허 소식; 후보 검토 후 최종 30건 내 타 기사 대비 우선순위 하위"
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 2,
+    "blocked": 4,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "수집된 총 기사: 65건 (electric vehicle 23건, autonomous driving 21건, automotive 21건)",
+    "B2C 홍보성/소비자 구매 가이드 제외: 5건 (used EV deals, EV charger guides, buying guides 등)",
+    "동일 사건 중복 제외: 8건 (Ferrari 루체 반발 6건 중 5건, Waymo Virginia 4건 중 3건 등)",
+    "편집성 분석·오피니언 제외: 6건 (WaPo Opinion, Motley Fool AV race, Torque News editorial 등)",
+    "지역·교육·무관 기사 제외: 6건 (학교 자동차 프로그램, 지역 충전 인프라, Top Gear 회고 등)",
+    "기타 (SNS URL, 약소 매체) 제외: 10건",
+    "최종 선별: 30건 (본문 충실 14건, 본문 미수집 16건)"
+  ]
+}

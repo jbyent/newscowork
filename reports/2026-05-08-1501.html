@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-08</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-08 · 15:01 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>전기차 배터리, AI 반도체, 자동차 산업</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 144건 / 후보 12건 / 추천 5건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>非중국 배터리 시장도 中에 밀려…1Q K배터리 점유율 20%대로</h3>
+      <div class="news-meta">
+        <span class="source">이코노믹리뷰</span>
+        <span>·</span>
+        <span>2026-05-07 13:47</span>
+<span>·</span><span>www.econovill.com</span>      </div>
+      <a class="news-link" href="https://www.econovill.com/news/articleView.html?idxno=739649" target="_blank" rel="noopener">https://www.econovill.com/news/articleView.html?idxno=739649</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>SNE리서치 집계 1~3월 비중국 글로벌 EV 배터리 사용량 117.4GWh로 전년 대비 +17.4% 성장했지만 LG엔솔·SK온·삼성SDI 합산 점유율은 29.6%로 8.3%p 하락</li><li>북미 EV 판매 -28.4% 직격탄 — BMW·아우디·리비안·포드·폭스바겐 등 주요 고객사 부진이 K배터리 3사 모두의 사용량 역성장으로 이어져</li><li>CATL은 +32%, BYD +60.6% 성장하며 비중국 시장으로 공급처 확대 (마힌드라·KGM·스즈키·토요타 등 신규 고객 확보)</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: SNE리서치 1분기 통계와 다수 기업 비교를 포함한 시장 구조 분석</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>테슬라, LG 배터리 빼고 자사 4680 탑재했더니…주행거리 52km &#39;뚝&#39; 감소</h3>
+      <div class="news-meta">
+        <span class="source">디지털투데이</span>
+        <span>·</span>
+        <span>2026-05-08 13:30</span>
+<span>·</span><span>www.digitaltoday.co.kr</span>      </div>
+      <a class="news-link" href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=663799" target="_blank" rel="noopener">https://www.digitaltoday.co.kr/news/articleView.html?idxno=663799</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>테슬라가 유럽형 모델Y에 자체 4680 기반 8L 팩 적용 후 WLTP 주행거리 661km→609km(-52km, -8%)로 감소</li><li>기가오스틴 4680 셀 에너지밀도 244Wh/kg으로 파나소닉 2170(269Wh/kg)에 못 미쳐, 급속충전 10→80% 40분으로 2170 대비 10여 분 더 소요</li><li>엘앤에프의 4680 양극재 계약 규모는 29억달러→7,386달러(-99.9%)로 급감, 머스크도 건식전극 공정 난항 인정 — 4680 수직계열화 차질로 K배터리 수혜 가능성</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 성능·계약 변경 등 구체 데이터 기반 보도, K배터리 경쟁력에 직결</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>[단독] 삼성전자 파업 경고한 JP모건…&#34;영업익 최대 12% 감소한다&#34;</h3>
+      <div class="news-meta">
+        <span class="source">뉴스핌</span>
+        <span>·</span>
+        <span>2026-05-08 14:49</span>
+<span>·</span><span>www.newspim.com</span>      </div>
+      <a class="news-link" href="https://www.newspim.com/news/view/20260508000920" target="_blank" rel="noopener">https://www.newspim.com/news/view/20260508000920</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>JP모건 6일자 리포트: 전삼노 18일 총파업(5.21~6.7) 시 2026년 영업이익 7~12% 감소 위험, 인건비+생산차질 합산 영향 최대 26~43조원 추산</li><li>기본급 5%·영업익 10~15% 성과급 시나리오 시 추가 인건비 21~39조원, 18일 파업 시 DS부문 매출 1%(약 4조원) 기회손실 발생 전망</li><li>DRAM -0.9%, NAND -0.5%, 시스템LSI/파운드리 -2.4% 생산 감소 가능성에도 JP모건은 비중확대·목표가 35만원 유지(AI 메모리 수요 견조)</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">특정 브랜드 사실 보도: 글로벌 IB의 구체 수치 기반 분석, AI 반도체 공급망에 직결되는 변수</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>&#34;추론특화 AI칩 &#39;리벨100&#39; 앞세워…엔비디아 독주 끝낼 것&#34; [서울포럼 2026]</h3>
+      <div class="news-meta">
+        <span class="source">서울경제</span>
+        <span>·</span>
+        <span>2026-05-07 17:33</span>
+<span>·</span><span>www.sedaily.com</span>      </div>
+      <a class="news-link" href="https://www.sedaily.com/article/20041390" target="_blank" rel="noopener">https://www.sedaily.com/article/20041390</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>리벨리온이 8천억원+ 자금 확보, 차세대 추론특화 AI칩 &#39;리벨100&#39; 삼성 파운드리 양산 시작 및 IPO 추진</li><li>박성현 대표: 리벨100이 엔비디아 H200 대비 추론 벤치마크 점수·전력효율·가격에서 우위, &#39;국내 유일 서버형 AI 반도체&#39;로 차별화</li><li>추론 특화 전략으로 &#39;K-엔비디아&#39; 자리매김 — 추론 영역 성능 격차 좁아지면 가격·전력효율 경쟁으로 전환될 것 전망</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">신제품·산업 동향: 객관적 사양·경쟁 비교와 산업 구조 전망 포함</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>지리·BYD 해외 공장 &#39;줍줍&#39; 中, 글로벌 車시장 무차별 대공습</h3>
+      <div class="news-meta">
+        <span class="source">뉴스핌</span>
+        <span>·</span>
+        <span>2026-05-08 11:54</span>
+<span>·</span><span>www.newspim.com</span>      </div>
+      <a class="news-link" href="https://www.newspim.com/news/view/20260508000729" target="_blank" rel="noopener">https://www.newspim.com/news/view/20260508000729</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>지리(포드 스페인 발렌시아 차체 라인), BYD(포드 브라질 공장), 장성(GM 태국·벤츠 브라질), 체리(닛산 남아공 부지) — 중국차 글로벌 유휴공장 연쇄 인수</li><li>신규 건설 3~5년 vs 기존 공장 인수 1년 — 속도·비용 우위로 EU 관세·무역장벽 우회하며 &#39;수출→현지 생산&#39;으로 급전환</li><li>2025년 중국 브랜드 해외 판매 900만대 추정, 일본식 글로벌화 경로 따라 2,000만대 목표 — 한국 자동차 산업의 글로벌 입지에 직접 위협</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">산업 동향·전망: 다수 기업 사례와 통계 기반 글로벌 공급망 재편 분석</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.newspim.com/news/view/20260508000821" target="_blank" rel="noopener">KAMA &#34;중국 전기차 생태계 확산…국내 미래차 지원 시급&#34;</a> — 뉴스핌
+<span class="note">(한국자동차모빌리티산업협회 정대진 회장 기자간담회 — 국내생산촉진세제 도입 촉구)</span>      </li>
+      <li>
+        <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=663795" target="_blank" rel="noopener">현대차, 차세대 중형 전기 픽업 윤곽…&#39;바디 온 프레임&#39; 배터리 특허 공개</a> — 디지털투데이
+<span class="note">(현대차 미국 특허청 공개 — 픽업 전동화 신호)</span>      </li>
+      <li>
+        <a href="https://www.ilyo.co.kr/?ac=article_view&amp;entry_id=520410" target="_blank" rel="noopener">전기차 캐즘에 멈춘 투자…배터리업계, ESS·원통형으로 하반기 반등할까</a> — 일요신문
+<span class="note">(K배터리 ESS 전환 동향, 추천 1번 기사와 보완)</span>      </li>
+      <li>
+        <a href="https://www.seoul.co.kr/news/economy/industry/2026/05/08/20260508500125" target="_blank" rel="noopener">오케스트로, 112.5억 규모 국산 AI 반도체 클라우드 R&amp;D 사업 수주</a> — 서울신문
+<span class="note">(국산 NPU 활용 GPU 대안 연구 본격화)</span>      </li>
+      <li>
+        <a href="https://www.ajunews.com/view/20260508144022546" target="_blank" rel="noopener">AI 데이터센터 특별법 통과…디지털 인프라 경쟁</a> — 아주경제
+<span class="note">(정책 동향, AI 반도체 수요 기반 확대)</span>      </li>
+      <li>
+        <a href="https://www.mydaily.co.kr/page/view/2026050813531276830" target="_blank" rel="noopener">[현장] 中 미래차 공세에 위기감 커진 車 업계…&#34;국내생산촉진세제 도입&#34;</a> — 마이데일리
+<span class="note">(추천 5번과 동일 사건군, 현장 르포 시각)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>1</strong>건 스크랩 실패</div>
+      <div><strong>1</strong>건 차단됨</div>
+      <div><strong>1</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 144건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>본문 &lt; 300자 (단신): 28건 제외</li><li>동일 사건 중복 (KAMA/베이징모터쇼·中위협 그룹): 약 12건 통합 → 1건 채택</li><li>동일 사건 중복 (1Q K배터리 실적 그룹): 약 6건 통합 → 1건 채택</li><li>홍보성 보도자료 (단순 출시·계약 통보): 약 18건 제외</li><li>키워드 적합도 부족 (제목·본문에 키워드 미연결): 약 25건 제외</li><li>수집 144건 → 본문 충실 후보 116건 → dedup·홍보성 제외 후 12건 → 최종 추천 5건</li>    </ul>
+    <p>→ 후보 12건 중 5건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-08
+  </footer>
+
+</div>
+</body>
+</html>

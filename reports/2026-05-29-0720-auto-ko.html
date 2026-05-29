@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-29</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .title-en {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 3px;
+    letter-spacing: 0;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-29 · 07:20 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>전기차, 자율주행, 자동차</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 639건 / 후보 393건 / 추천 30건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>K-배터리 &#34;세액공제, 적자엔 무의미&#34;…국내생산촉진세제 도입 촉구<span class="title-en">K-배터리 &#34;세액공제, 적자엔 무의미&#34;…국내생산촉진세제 도입 촉구</span></h3>
+      <div class="news-meta">
+        <span class="source">딜사이트</span>
+        <span>·</span>
+        <span>2026-05-29 07:06</span>
+<span>·</span><span>dealsite.co.kr</span>      </div>
+      <a class="news-link" href="https://dealsite.co.kr/articles/162673" target="_blank" rel="noopener">https://dealsite.co.kr/articles/162673</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>배터리 3사는 수년째 적자 또는 겨우 흑자인데, 한국의 투자세액공제는 법인세 납부 이익이 없으면 이월만 될 뿐 즉시 현금 효과 없음 — 제도 혜택이 사실상 공백</li><li>미국·일본은 생산량 기반 지원(만들수록 지원받는 구조)을 제도화했으나 한국은 투자 금액 기준 공제에 머물러 구조적 불평등 지속</li><li>배터리 업계와 국회가 국내생산촉진세제(직접환급 방식) 도입 촉구하지만, 기재부의 세수 우려로 수년째 논의가 제자리걸음</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">K-배터리 3사의 정책·제도 경쟁력 격차를 수치와 업계 발언으로 구체적으로 지적한 B2B 정책 보도; 산업 동향 (사실 근거)</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>글로벌 완성차의 &#39;EV 속도조절&#39; 요구…배터리 3사, 합작공장 타임라인 조정<span class="title-en">글로벌 완성차의 &#39;EV 속도조절&#39; 요구…배터리 3사, 합작공장 타임라인 조정</span></h3>
+      <div class="news-meta">
+        <span class="source">굿모닝경제</span>
+        <span>·</span>
+        <span>2026-05-29 06:30</span>
+<span>·</span><span>www.goodkyung.com</span>      </div>
+      <a class="news-link" href="https://www.goodkyung.com/news/articleView.html?idxno=287526" target="_blank" rel="noopener">https://www.goodkyung.com/news/articleView.html?idxno=287526</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>포드·GM·스텔란티스·폭스바겐 등 글로벌 OEM이 EV 생산목표를 잇달아 하향·연기하면서 LG에너지솔루션·삼성SDI·SK온의 합작공장(JV) 타임라인이 전면 재조정 중</li><li>SK온-포드 합작 &#39;블루오벌SK&#39;, LG에너지솔루션-스텔란티스 합작 &#39;넥스타에너지&#39; 등 가동 일정에 직접적 나비효과 발생</li><li>시장 패러다임이 &#39;빠른 양산&#39;에서 &#39;생존을 위한 완급 조절&#39;로 전환 — ESS·비EV 시장 다변화가 현실적 대안으로 부상</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 EV 캐즘이 한국 배터리 3사 합작공장 전략에 미치는 구체적 영향을 다수 사례와 업계 데이터로 분석한 산업 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>전기차 캐즘에 막힌 K배터리, 車 밖 시장서 활로 찾는다<span class="title-en">전기차 캐즘에 막힌 K배터리, 車 밖 시장서 활로 찾는다</span></h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-28 22:10</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/view.php?ud=2026052813435426283084322ec9_1" target="_blank" rel="noopener">https://www.g-enews.com/view.php?ud=2026052813435426283084322ec9_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>SK온이 미국 플랫아이언에너지와 7.2GWh 규모 LFP ESS 배터리 공급 계약 체결, 조지아 전기차 배터리 라인 일부를 ESS용으로 전환 계획 — 수요처 다변화 구체화</li><li>LG에너지솔루션·삼성SDI도 로봇·드론·방산·건설기계 등 비자동차 분야로 고객군 확대 속도를 내고 있으나 실제 매출 연결은 초기 단계</li><li>ESS 시장에서는 생산라인 전환 사례가 나왔으나, 로봇·드론 등 신규 시장은 전시·개발 수준에서 실제 납품으로 이어지는 게 관건</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">EV 캐즘 속 K배터리 3사의 수요처 다변화 전략을 구체 계약 수치와 사례로 정리한 산업 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>로봇·자율주행 미래 봤지만…현대차, 5년새 적자만 &#39;2.2조&#39;<span class="title-en">로봇·자율주행 미래 봤지만…현대차, 5년새 적자만 &#39;2.2조&#39;</span></h3>
+      <div class="news-meta">
+        <span class="source">아시아투데이</span>
+        <span>·</span>
+        <span>2026-05-29 07:00</span>
+<span>·</span><span>www.asiatoday.co.kr</span>      </div>
+      <a class="news-link" href="https://www.asiatoday.co.kr/kn/view.php?key=20260528010008586" target="_blank" rel="noopener">https://www.asiatoday.co.kr/kn/view.php?key=20260528010008586</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차그룹 미래사업 3대 핵심 법인(HMG글로벌·모셔널·슈퍼널)의 장부금액 총 4조4084억원 대비 5년 누적 지분법손실 2조2109억원 — 절반 이상이 이미 손실 처리</li><li>모셔널(자율주행) 8885억, 슈퍼널(AAM) 8354억, HMG글로벌(로보틱스) 4870억 순으로 누적 손실 발생 (금감원 전자공시 기준)</li><li>보스턴다이내믹스 2028년까지 연 3만대 아틀라스 양산 등 상용화 청사진 제시 — &#34;적자에도 투자 지속하는 이유는 미래 패권 경쟁 때문&#34;</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">공시 데이터 기반 현대차그룹 미래 모빌리티 사업의 재무 현실을 객관적으로 정리한 사실 보도; 특정 브랜드 실적 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>LG엔솔, 미 에너지 기업과 ESS 배터리 대규모 공급 계약<span class="title-en">LG엔솔, 미 에너지 기업과 ESS 배터리 대규모 공급 계약</span></h3>
+      <div class="news-meta">
+        <span class="source">경향신문</span>
+        <span>·</span>
+        <span>2026-05-28 20:58</span>
+<span>·</span><span>www.khan.co.kr</span>      </div>
+      <a class="news-link" href="https://www.khan.co.kr/article/202605282058005" target="_blank" rel="noopener">https://www.khan.co.kr/article/202605282058005</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>LG에너지솔루션, 미국 미시간주 최대 종합에너지 기업 DTE에너지와 6GWh ESS 배터리 공급 계약 체결 — 총 16억달러(약 2조4000억원), 약 2년 공급</li><li>DTE에너지는 오러클 AI 데이터센터(오픈AI 서비스 지원) 포함 8개 핵심 전력망 사업에 해당 배터리 활용 예정</li><li>전기차 캐즘으로 주춤했던 실적을 ESS 사업으로 돌파하는 전략 구체화 — 미시간 홀랜드 공장 등 북미 5개 ESS 생산거점 가동</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">EV 캐즘 돌파를 위한 ESS 대규모 수주 계약 — AI 인프라 전력 수요와 연계된 새로운 배터리 수요처 확보 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>포스코퓨처엠, LFP 양극재 전용공장 착공<span class="title-en">포스코퓨처엠, LFP 양극재 전용공장 착공</span></h3>
+      <div class="news-meta">
+        <span class="source">디지털투데이</span>
+        <span>·</span>
+        <span>2026-05-28 21:28</span>
+<span>·</span><span>www.digitaltoday.co.kr</span>      </div>
+      <a class="news-link" href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=669945" target="_blank" rel="noopener">https://www.digitaltoday.co.kr/news/articleView.html?idxno=669945</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>포스코퓨처엠-피노-CNGR 합작사 씨앤피신소재, 포항 영일만4산단에 LFP 양극재 전용공장 첫 삽 — 연산 5만t 규모, 2027년 양산 목표</li><li>포항 기존 하이니켈 양극재 라인 일부를 LFP로 전환해 올 하반기 조기 양산도 병행 추진</li><li>ESS 및 전기차 보급형 시장의 LFP 수요 급증에 대응 — NCM 삼원계 위주였던 포스코퓨처엠의 포트폴리오 다변화 신호탄</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">LFP 전환을 위한 대규모 생산 인프라 착공 사실 보도 — 국내 배터리 소재 기업의 포트폴리오 전환 현황</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>이석희 SK온 대표 사임…이용욱 단독 대표 체제로 전환<span class="title-en">이석희 SK온 대표 사임…이용욱 단독 대표 체제로 전환</span></h3>
+      <div class="news-meta">
+        <span class="source">핀포인트뉴스</span>
+        <span>·</span>
+        <span>2026-05-28 23:40</span>
+<span>·</span><span>www.pinpointnews.co.kr</span>      </div>
+      <a class="news-link" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=456077" target="_blank" rel="noopener">https://www.pinpointnews.co.kr/news/articleView.html?idxno=456077</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>이석희 SK온 CEO, 건강 문제를 이유로 5월 말 퇴임 — 2023년 12월 취임 후 약 2년 5개월 만에 사임</li><li>재임 중 포드와의 합작법인 &#39;블루오벌SK&#39; 구조 재편 완료, 미국 테네시 공장을 단독 법인으로 전환 주도 — 약 5조원대 부채 절감 효과 기대</li><li>이용욱 단독 대표 체제로 전환 — EV 배터리 업황 둔화·북미 투자 재편 국면에서 리더십 교체</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 배터리 시장 조정 국면에서 SK온 경영체제 변화를 다룬 특정 기업 인사·사업 변경 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>현대모비스 &#39;SW플랫폼 기업&#39; 전환 속도<span class="title-en">현대모비스 &#39;SW플랫폼 기업&#39; 전환 속도</span></h3>
+      <div class="news-meta">
+        <span class="source">세계일보</span>
+        <span>·</span>
+        <span>2026-05-29 05:55</span>
+<span>·</span><span>www.segye.com</span>      </div>
+      <a class="news-link" href="https://www.segye.com/newsView/20260528515666?OutUrl=naver" target="_blank" rel="noopener">https://www.segye.com/newsView/20260528515666?OutUrl=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대모비스, 이클립스 파운데이션의 SDV 워킹그룹 가입 — 오픈소스 기반 자동차용 운영체제 국제 표준 개발 프로젝트(에스코어)에 참여</li><li>SDV 시대 차량 소프트웨어 플랫폼 표준 선점을 위해 컨테이너 솔루션 기술 공개 예정 — 글로벌 13개 기업 참여 중</li><li>단순 부품 공급사에서 모빌리티 소프트웨어 플랫폼 기업으로 체질 전환 가속 — 테슬라·구글 주도의 SDV 생태계에 대응</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자동차 부품 기업이 SDV 소프트웨어 표준 개발에 참여하는 전략적 전환을 구체 파트너십과 함께 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>혼다 이어 이번엔 스바루...전기차 개발 무기한 연기한 이유는?<span class="title-en">혼다 이어 이번엔 스바루...전기차 개발 무기한 연기한 이유는?</span></h3>
+      <div class="news-meta">
+        <span class="source">데일리카</span>
+        <span>·</span>
+        <span>2026-05-29 06:24</span>
+<span>·</span><span>www.dailycar.co.kr</span>      </div>
+      <a class="news-link" href="https://www.dailycar.co.kr/content/news.html?type=view&amp;autoId=61727" target="_blank" rel="noopener">https://www.dailycar.co.kr/content/news.html?type=view&amp;autoId=61727</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>스바루, 2028년까지 자체 개발 EV 4종 출시 계획 전면 재검토 — 전기차 전용 생산라인도 가솔린·하이브리드 생산에 우선 활용하기로 결정</li><li>최근 영업이익 전년 대비 90% 급감한 401억엔, 순이익 513억엔 적자 전환 — 미국 관세 부담만 2290억엔 직격탄</li><li>혼다에 이어 스바루까지 EV 개발 연기 — 일본 완성차 업체들의 전기차 전략 후퇴가 대세로 굳어지는 추세</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">스바루의 구체적 재무 수치와 관세 영향을 토대로 일본 EV 전략 후퇴를 보도 — 글로벌 완성차 EV 전략 방향성 변화 확인</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>낮엔 베테랑, 저녁엔 초보… &#39;성장통&#39; 거치는 로보택시<span class="title-en">낮엔 베테랑, 저녁엔 초보… &#39;성장통&#39; 거치는 로보택시</span></h3>
+      <div class="news-meta">
+        <span class="source">서울신문</span>
+        <span>·</span>
+        <span>2026-05-29 05:05</span>
+<span>·</span><span>www.seoul.co.kr</span>      </div>
+      <a class="news-link" href="https://www.seoul.co.kr/news/economy/car/2026/05/29/20260529032001?wlog_tag3=naver" target="_blank" rel="noopener">https://www.seoul.co.kr/news/economy/car/2026/05/29/20260529032001?wlog_tag3=naver</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>자율주행차는 정형화된 상황에서 사람 운전자보다 사고 82% 적으나, 야간·복잡 교차로 등 비정형 상황에서는 여전히 취약 — 웨이모·테슬라·바이두 실제 사고 사례 분석</li><li>미국 텍사스 테슬라 로보택시 연석 충돌, 중국 후난 바이두 아폴로고 보행자 사고 등 공개 사례 다수 — &#39;제도권 편입을 위한 성장통&#39;으로 평가하는 시각도</li><li>국내는 자율주행차 사고 시 국가·제조사 책임 기준이 부족 — 법제도 미비가 상용화 걸림돌로 지적됨</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">자율주행 로보택시의 실제 사고 사례와 안전 통계를 비교·분석한 사실 기반 보도; 객관 데이터 중심</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>&#34;중동행 수출입 가위눌렸다&#34;... 호르무즈 해협 폐쇄에 4월 日 자동차 수출 91% &#39;증발&#39;<span class="title-en">&#34;중동행 수출입 가위눌렸다&#34;... 호르무즈 해협 폐쇄에 4월 日 자동차 수출 91% &#39;증발&#39;</span></h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-29 05:26</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/view.php?ud=2026052817155016560c8c1c064d_1" target="_blank" rel="noopener">https://www.g-enews.com/view.php?ud=2026052817155016560c8c1c064d_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>일본 재무성 무역통계 기준, 4월 중동 지역 교역액 수출 55.8%·수입 56.8% 폭락 — 중동행 승용차 -91%, 트럭 -93% &#39;사상 최악&#39; 기록</li><li>중동은 일본 자동차 수출의 13%를 차지하는 핵심 시장; 닛산·미쓰비시 등 인도산 나프타 3배 수혈로 우회 방어선 구축 중</li><li>한국도 유사한 중동 수출·원유 수입 의존도를 가진 만큼 공급망 리스크 확산 우려 — 국내 자동차·에너지 업계 간접 충격 가능성</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">일본 재무성 공식 무역통계로 뒷받침된 자동차 산업 공급망 리스크 보도 — 글로벌 지정학 위기의 실물 파급 효과 수치화</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>고금리·고유가·차값 급등에 美 신차 소비자 100만명 사라져<span class="title-en">고금리·고유가·차값 급등에 美 신차 소비자 100만명 사라져</span></h3>
+      <div class="news-meta">
+        <span class="source">글로벌이코노믹</span>
+        <span>·</span>
+        <span>2026-05-29 04:02</span>
+<span>·</span><span>www.g-enews.com</span>      </div>
+      <a class="news-link" href="https://www.g-enews.com/view.php?ud=20260529000350629a1f309431_1" target="_blank" rel="noopener">https://www.g-enews.com/view.php?ud=20260529000350629a1f309431_1</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 자동차 업계, 2026년 신차 판매량 연간 1600만대 이하 예상 — 팬데믹 이전 1700만대 회복은 2020년대 말 이후로 밀릴 전망 (WSJ)</li><li>평균 신차 가격 약 5만달러(약 7200만원)에 고금리·고유가 삼중고로 약 100만명의 소비자가 신차 시장 이탈</li><li>GM·포드·도요타 등은 SUV·픽업트럭 고가 전략으로 수익성 방어 중이나 트럼프 관세·EV 투자 부담도 병행 안고 있음</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">WSJ 보도 인용 미국 신차 시장의 구조적 수요 위축을 구체 수치와 업체 발언으로 분석한 산업 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>현대차그룹, 아시아 수소 사업 확장 가속…中도 &#39;수소 굴기&#39; 맹추격<span class="title-en">현대차그룹, 아시아 수소 사업 확장 가속…中도 &#39;수소 굴기&#39; 맹추격</span></h3>
+      <div class="news-meta">
+        <span class="source">뉴시스</span>
+        <span>·</span>
+        <span>2026-05-29 06:00</span>
+<span>·</span><span>www.newsis.com</span>      </div>
+      <a class="news-link" href="https://www.newsis.com/view/NISX20260528_0003647646" target="_blank" rel="noopener">https://www.newsis.com/view/NISX20260528_0003647646</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차그룹, 홍콩에서 수소 생태계 구축 다자간 MOU 체결 — 수소연료전지시스템·수소버스·인프라까지 밸류체인 전반 조성 추진</li><li>중국 법인 HTWO 광저우가 중국 수소에너지 선도기업으로 선정 — 중국 현지 입지 강화와 동시에 경쟁도 본격화</li><li>중국 정부가 수소에너지를 차세대 전략산업으로 육성 중 — 전기차에 이어 수소에서도 한중 기술 경쟁 심화 예고</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">수소 사업에서 현대차그룹의 아시아 전략 확장과 중국의 경쟁 구도를 사실 기반으로 보도 — 특정 브랜드 사업 변경 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>중고차 거래, 내수 침체에 수출까지 막혔다...&#34;중고차 딜러 30% 폐업&#34;<span class="title-en">중고차 거래, 내수 침체에 수출까지 막혔다...&#34;중고차 딜러 30% 폐업&#34;</span></h3>
+      <div class="news-meta">
+        <span class="source">라이브비즈</span>
+        <span>·</span>
+        <span>2026-05-29 07:00</span>
+<span>·</span><span>www.livebiz.today</span>      </div>
+      <a class="news-link" href="https://www.livebiz.today/news/articleView.html?idxno=202310" target="_blank" rel="noopener">https://www.livebiz.today/news/articleView.html?idxno=202310</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>2026년 1분기 국내 중고차 거래량 전년 동기 대비 3.4% 감소, 올해 수출 실적은 작년 최고치 대비 60% 미만으로 떨어질 전망 (카이즈유 데이터연구소)</li><li>캐피탈사 딜러 대출 자금 회수로 전국 딜러 약 30%가 폐업한 것으로 추정 — 러시아 금지·중동 전쟁으로 수출 활로도 차단</li><li>수원 등 매매단지에 팔리지 않는 적체 차량 급증 — 현장 전문가 &#34;내수·수출 동반 침체가 장기화 국면&#34;</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국내 중고차 시장의 구체 통계와 현장 르포로 구성된 자동차 유통 산업 위기 보도 — 산업 동향</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>&#34;3년 연속 1위&#34; 현대차 블루링크 EV 앱, 美 JD파워 평가 또 정상<span class="title-en">&#34;3년 연속 1위&#34; 현대차 블루링크 EV 앱, 美 JD파워 평가 또 정상</span></h3>
+      <div class="news-meta">
+        <span class="source">오토데일리</span>
+        <span>·</span>
+        <span>2026-05-29 07:16</span>
+<span>·</span><span>www.autodaily.co.kr</span>      </div>
+      <a class="news-link" href="https://www.autodaily.co.kr/news/articleView.html?idxno=544482" target="_blank" rel="noopener">https://www.autodaily.co.kr/news/articleView.html?idxno=544482</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>현대차 &#39;마이현대 블루링크&#39;, JD파워 2026 미국 OEM EV 앱 리포트 대중 브랜드 부문 1위 — 1000점 만점에 827점, 3년 연속 1위</li><li>전기차 앱 사용자 전반적 만족도 7.7/10으로 상승, 일일 앱 사용 증가·이탈률 역대 최저 기록 (JD파워 리포트)</li><li>빠른 응답 속도·안정성·직관적 사용성이 높은 평가 요인 — 현대차 디지털 서비스 역량의 객관적 검증</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">JD파워 공신력 있는 외부 평가에서 3년 연속 1위 달성 — 특정 브랜드의 사실 기반 디지털 경쟁력 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">16.</span>中 지커(Zeekr) 첫 전기차 7X 주행거리 483km 인증 완료. 내달 사전계약<span class="title-en">中 지커(Zeekr) 첫 전기차 7X 주행거리 483km 인증 완료. 내달 사전계약</span></h3>
+      <div class="news-meta">
+        <span class="source">오토데일리</span>
+        <span>·</span>
+        <span>2026-05-28 21:50</span>
+<span>·</span><span>www.autodaily.co.kr</span>      </div>
+      <a class="news-link" href="https://www.autodaily.co.kr/news/articleView.html?idxno=544476" target="_blank" rel="noopener">https://www.autodaily.co.kr/news/articleView.html?idxno=544476</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>지리그룹 계열 프리미엄 EV 브랜드 지커코리아, 7X 스탠다드·퍼포먼스·롱레인지 3개 트림 기후에너지부 배출가스 인증 완료 — 한국 공식 시장 진출 초읽기</li><li>롱레인지 모델 복합 1회 충전 483km — 테슬라 모델Y 롱레인지(523km)보다 40km 짧음; 가격은 5300만~6500만원 예정</li><li>8월부터 본격 출고 예정 — 중국 프리미엄 EV가 한국 시장에 본격 진입하는 첫 사례로 국내 시장 경쟁 구도 변화 예고</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">사양·가격·인증 정보를 포함한 중국 프리미엄 EV의 한국 시장 공식 진출 신제품 발표 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">17.</span>차세대 하이니켈 배터리의 보호막이 수명 갉아먹는 범인이었다<span class="title-en">차세대 하이니켈 배터리의 보호막이 수명 갉아먹는 범인이었다</span></h3>
+      <div class="news-meta">
+        <span class="source">파이낸셜뉴스</span>
+        <span>·</span>
+        <span>2026-05-29 05:56</span>
+<span>·</span><span>www.fnnews.com</span>      </div>
+      <a class="news-link" href="http://www.fnnews.com/news/202605282320000293" target="_blank" rel="noopener">http://www.fnnews.com/news/202605282320000293</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>전기차 주행거리 연장을 위해 쓰이는 하이니켈 양극재의 코팅 보호막이 장기 충방전 과정에서 오히려 배터리 수명을 저하시키는 원인으로 작용한다는 연구 결과 발표</li><li>한국 연구진이 에너지 분야 국제 저널에 이번 결과를 게재 — 차세대 전기차용 양극재 제조 공정의 핵심 품질 관리 지표로 제시</li><li>(상세 수치 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">전기차 배터리 R&amp;D의 중요한 기술적 발견 — 하이니켈 양극재 제조 공정 개선에 산업적 파급력 있는 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">18.</span>시장 대세 된 LFP 배터리… 韓기업도 본격 참전<span class="title-en">시장 대세 된 LFP 배터리… 韓기업도 본격 참전</span></h3>
+      <div class="news-meta">
+        <span class="source">조선일보</span>
+        <span>·</span>
+        <span>2026-05-29 00:34</span>
+<span>·</span><span>www.chosun.com</span>      </div>
+      <a class="news-link" href="https://www.chosun.com/economy/industry-company/2026/05/29/UX46JZ6VRVCODND6O5NGB3HAQA/" target="_blank" rel="noopener">https://www.chosun.com/economy/industry-company/2026/05/29/UX46JZ6VRVCODND6O5NGB3HAQA/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>LFP 배터리가 ESS 시장 약 90%, 전기차 시장 약 50%를 장악하며 &#39;글로벌 스탠더드&#39;로 부상 — NCM 삼원계 위주 한국 기업에도 전략 전환 압박</li><li>포스코퓨처엠은 포항에 연산 5만t 규모 LFP 배터리용 양극재 공장 착공 — 기존 하이니켈 라인 일부 LFP로 전환도 병행</li><li>LG에너지솔루션·SK온 등도 LFP 배터리 적용 확대 추진 — 중국 의존도 낮추며 한국 기업의 LFP 시장 본격 진입 [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">LFP 배터리 주류화에 대응하는 한국 기업의 전략 전환을 시장 점유율 수치와 함께 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">19.</span>中 나트륨 배터리, 테슬라급 품질 보였다… 리튬 독주 흔들까<span class="title-en">中 나트륨 배터리, 테슬라급 품질 보였다… 리튬 독주 흔들까</span></h3>
+      <div class="news-meta">
+        <span class="source">조선비즈</span>
+        <span>·</span>
+        <span>2026-05-29 00:01</span>
+<span>·</span><span>biz.chosun.com</span>      </div>
+      <a class="news-link" href="https://biz.chosun.com/science-chosun/science/2026/05/29/MMKDJ53TRBG6JHDTCMX2AEEI6E/" target="_blank" rel="noopener">https://biz.chosun.com/science-chosun/science/2026/05/29/MMKDJ53TRBG6JHDTCMX2AEEI6E/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>독일 연구진이 중국 히나(HiNa) 상용 나트륨이온 배터리 셀 120개를 분석 — &#34;품질 편차가 작고 고출력 안정성이 확인됐다&#34;는 결과 발표</li><li>나트륨 배터리는 리튬보다 저렴하고 원자재 제약이 적으나 에너지 밀도 열세 — 이번 연구에서 테슬라급 품질 수준 확인</li><li>전기차·ESS 시장에서 리튬이온 배터리 독주 체제를 흔들 잠재력 주목 — 중국이 나트륨 배터리 양산에서도 선두 [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">나트륨이온 배터리 상용화 품질을 독일 연구진이 객관적으로 검증 — 배터리 기술 경쟁 지형 변화 가능성을 데이터로 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">20.</span>기아 EV3, 獨 전문지의 전기차 비교평가서 &#39;종합 1위&#39;<span class="title-en">기아 EV3, 獨 전문지의 전기차 비교평가서 &#39;종합 1위&#39;</span></h3>
+      <div class="news-meta">
+        <span class="source">조선비즈</span>
+        <span>·</span>
+        <span>2026-05-28 09:59</span>
+<span>·</span><span>biz.chosun.com</span>      </div>
+      <a class="news-link" href="https://biz.chosun.com/industry/car/2026/05/28/2HJQHKPXFFBHDNO3FXQZTJOWJU/" target="_blank" rel="noopener">https://biz.chosun.com/industry/car/2026/05/28/2HJQHKPXFFBHDNO3FXQZTJOWJU/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>기아 EV3가 독일 전문 자동차 매체의 전기차 종합 비교평가에서 1위를 차지 — 동급 경쟁 모델 대비 종합 점수 최고</li><li>독일 전문지 비교평가는 자동차 업계에서 신뢰도 높은 제3자 평가로 통하며, 한국 EV의 글로벌 경쟁력을 객관적으로 검증</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 자동차 전문지의 객관적 비교평가에서 기아 EV3 종합 1위 달성 — 특정 브랜드 신제품 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">21.</span>&#39;전기차 심장&#39; 160㎾급 PE 시스템, 독자 개발 성공<span class="title-en">&#39;전기차 심장&#39; 160㎾급 PE 시스템, 독자 개발 성공</span></h3>
+      <div class="news-meta">
+        <span class="source">조선일보</span>
+        <span>·</span>
+        <span>2026-05-29 00:34</span>
+<span>·</span><span>www.chosun.com</span>      </div>
+      <a class="news-link" href="https://www.chosun.com/economy/industry-company/2026/05/29/IUP4VLP7OZH3XFAWXR5QXWED54/" target="_blank" rel="noopener">https://www.chosun.com/economy/industry-company/2026/05/29/IUP4VLP7OZH3XFAWXR5QXWED54/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>국내 기업이 160㎾급 전기차 파워트레인 핵심 부품(PE·파워일렉트릭스 시스템) 독자 개발에 성공 — 전기차 핵심 부품의 국산화 달성</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">전기차 핵심 부품 독자 개발 성공 사실 보도 — 부품 국산화의 산업적 의미 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">22.</span>한국지엠 대규모 투자, 새로운 도약 알리다<span class="title-en">한국지엠 대규모 투자, 새로운 도약 알리다</span></h3>
+      <div class="news-meta">
+        <span class="source">기호일보</span>
+        <span>·</span>
+        <span>2026-05-29 03:38</span>
+<span>·</span><span>www.kihoilbo.co.kr</span>      </div>
+      <a class="news-link" href="https://www.kihoilbo.co.kr/news/articleView.html?idxno=3024288" target="_blank" rel="noopener">https://www.kihoilbo.co.kr/news/articleView.html?idxno=3024288</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>한국지엠이 대규모 투자 계획을 발표하며 국내 사업 확대 의지를 표명 [본문 미수집]</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">GM Korea 대규모 투자 발표 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">23.</span>BYD, 4나노 자율주행 칩 &#39;쉬안지 A3&#39; 발표 — 사고 제로 목표 선언<span class="title-en">BYD released Xuanji A3 ADAS chip as it aims at accident-free traffic</span></h3>
+      <div class="news-meta">
+        <span class="source">CarNewsChina</span>
+        <span>·</span>
+        <span>2026-05-28 23:10</span>
+<span>·</span><span>carnewschina.com</span>      </div>
+      <a class="news-link" href="https://carnewschina.com/2026/05/28/byd-released-xuanji-a3-adas-chip-as-it-aims-at-accident-free-traffic/" target="_blank" rel="noopener">https://carnewschina.com/2026/05/28/byd-released-xuanji-a3-adas-chip-as-it-aims-at-accident-free-traffic/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>BYD가 L3·L4 수준의 자율주행을 지원하는 자체 개발 4나노 반도체 &#39;쉬안지 A3&#39; 칩 발표 및 양산 돌입 — 왕촨푸 회장은 7000여 명 규모 칩 R&amp;D 팀 운영 공개</li><li>발표 행사에서 &#39;사고 제로&#39; 교통 구현을 장기 목표로 선언 — Mobileye·NVIDIA 의존도를 낮추는 반도체 수직계열화 심화</li><li>해당 칩은 BYD 자사 차량에 탑재되어 자율주행 기능 고도화에 활용 예정 — 글로벌 EV 경쟁사 대비 기술 자립도 차별화 포인트</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 최대 EV 업체의 4나노 자율주행 칩 내재화 — 업계 경쟁 구도에 영향을 줄 수 있는 기술 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">24.</span>도요타, 차세대 렉서스 전기차 개발 중단<span class="title-en">Toyota halts development of next-gen Lexus EV model</span></h3>
+      <div class="news-meta">
+        <span class="source">Nikkei Asia</span>
+        <span>·</span>
+        <span>2026-05-29 02:14</span>
+<span>·</span><span>asia.nikkei.com</span>      </div>
+      <a class="news-link" href="https://asia.nikkei.com/business/automobiles/electric-vehicles/toyota-halts-development-of-next-gen-lexus-ev-model" target="_blank" rel="noopener">https://asia.nikkei.com/business/automobiles/electric-vehicles/toyota-halts-development-of-next-gen-lexus-ev-model</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>도요타가 차세대 렉서스 전기차 모델 개발을 중단했다고 니케이 아시아가 단독 보도 — 글로벌 자동차 1위 업체의 EV 전략 수정 [본문 미수집]</li><li>스바루·혼다에 이어 도요타까지 EV 전략 후퇴 또는 조정 — 일본 완성차 업체들의 EV 속도 조절 흐름이 구조적으로 굳어지는 양상</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">세계 최대 자동차 기업의 EV 전략 변경 — 글로벌 EV 전환 속도와 방향을 가늠하는 핵심 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">25.</span>테슬라 FSD 내부 불신 — 자사 AI 트레이너들도 통근 시 FSD 사용 안 해<span class="title-en">Why Tesla&#39;s AI trainers don&#39;t trust its self-driving tech – or its safety stats</span></h3>
+      <div class="news-meta">
+        <span class="source">Reuters</span>
+        <span>·</span>
+        <span>2026-05-28 19:27</span>
+<span>·</span><span>www.reuters.com</span>      </div>
+      <a class="news-link" href="https://www.reuters.com/investigations/why-teslas-ai-trainers-dont-trust-its-self-driving-tech-or-its-safety-stats-2026-05-28/" target="_blank" rel="noopener">https://www.reuters.com/investigations/why-teslas-ai-trainers-dont-trust-its-self-driving-tech-or-its-safety-stats-2026-05-28/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>로이터 탐사보도 — 테슬라의 FSD(완전자율주행) 개발에 참여하는 AI 트레이너들 스스로 FSD를 신뢰하지 않으며 통근 시 사용하지 않는다고 복수 관계자가 증언 [본문 미수집]</li><li>테슬라가 공개하는 FSD 안전 통계에도 내부에서 회의론이 존재 — 사고율 측정 방법론의 신뢰성에 문제가 제기됨</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">로이터 심층 탐사보도 — 자율주행 안전 통계 신뢰성에 대한 업계 핵심 이슈, 특정 브랜드 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">26.</span>웨이모, 중국산 &#39;오하이&#39; 로보택시 시범 서비스 개시 — 비용 절감형 차세대 차량<span class="title-en">Waymo opens Ojai robotaxis to select riders as company aims to lower cost of fleet expansion</span></h3>
+      <div class="news-meta">
+        <span class="source">CNBC</span>
+        <span>·</span>
+        <span>2026-05-29 00:00</span>
+<span>·</span><span>www.cnbc.com</span>      </div>
+      <a class="news-link" href="https://www.cnbc.com/2026/05/28/waymo-opens-ojai-robotaxis-to-some-riders-aims-to-lower-cost-of-fleet.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/05/28/waymo-opens-ojai-robotaxis-to-some-riders-aims-to-lower-cost-of-fleet.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>웨이모가 새 로보택시 모델 &#39;오하이(Ojai)&#39;를 일부 이용자에게 공개 — 중국 지커(Zeekr) 제조, 6세대 자율주행 시스템 탑재, 플릿 확장 비용 절감 설계 [본문 미수집]</li><li>알파벳 자회사 웨이모가 차량 비용 절감을 위해 중국산 차체를 채택한 것으로 알려져 업계 주목 — 로보택시 경제성 확보 전략</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">알파벳 자회사 웨이모의 새 로보택시 플랫폼 출시 — 자율주행 상용화 비용 구조 변화를 보여주는 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">27.</span>중국 EV 업체들, 내수 부진에 실적 급감 — 기술 경쟁 가속화<span class="title-en">China&#39;s EV leaders slash earnings as domestic sales plunge, cutthroat market speeds tech race</span></h3>
+      <div class="news-meta">
+        <span class="source">Automotive News</span>
+        <span>·</span>
+        <span>2026-05-29 01:26</span>
+<span>·</span><span>www.autonews.com</span>      </div>
+      <a class="news-link" href="https://www.autonews.com/asia/an-china-ev-slowdown-electric-vehicle-byd-geely-xpeng-charging-robotaxi-0528/" target="_blank" rel="noopener">https://www.autonews.com/asia/an-china-ev-slowdown-electric-vehicle-byd-geely-xpeng-charging-robotaxi-0528/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>BYD·지리·샤오펑 등 중국 주요 EV 업체들의 실적이 내수 판매 부진과 가격 경쟁 심화로 급감 [본문 미수집]</li><li>치열한 가격 경쟁 속에서도 기술 혁신 레이스는 오히려 가속화 — 로보택시·자율주행 칩 등 기술 경쟁 심화</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 EV 시장의 가격 경쟁 심화와 실적 악화 추세를 다룬 산업 동향 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">28.</span>샤오펑, 부진한 EV 수요로 분기 매출 전망 예상치 하회<span class="title-en">Xpeng projects quarterly revenue below estimates on weak EV demand</span></h3>
+      <div class="news-meta">
+        <span class="source">Reuters</span>
+        <span>·</span>
+        <span>2026-05-29 00:08</span>
+<span>·</span><span>www.reuters.com</span>      </div>
+      <a class="news-link" href="https://www.reuters.com/business/autos-transportation/xpeng-projects-quarterly-revenue-below-estimates-weak-ev-demand-2026-05-28/" target="_blank" rel="noopener">https://www.reuters.com/business/autos-transportation/xpeng-projects-quarterly-revenue-below-estimates-weak-ev-demand-2026-05-28/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 EV 업체 샤오펑(Xpeng)이 분기 매출 가이던스를 시장 예상치 이하로 제시 — 글로벌 EV 수요 부진 지속 반영 [본문 미수집]</li><li>리오토(Li Auto)도 이번 분기 실적 예상치 하회 — 중국 주요 EV 신흥 업체들의 성장세 둔화 확인</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 주요 EV 업체의 실적 부진을 로이터가 보도 — 글로벌 EV 수요 압박의 기업 재무 파급 사실 보도 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">29.</span>미 NHTSA, 리비안 차량 11만5천 대 후방 서스펜션 결함 조사 착수<span class="title-en">US auto safety regulator opens probe into nearly 115,000 Rivian vehicles</span></h3>
+      <div class="news-meta">
+        <span class="source">Reuters</span>
+        <span>·</span>
+        <span>2026-05-28 22:48</span>
+<span>·</span><span>www.reuters.com</span>      </div>
+      <a class="news-link" href="https://www.reuters.com/business/autos-transportation/us-auto-safety-regulator-opens-probe-into-nearly-115000-rivian-vehicles-2026-05-28/" target="_blank" rel="noopener">https://www.reuters.com/business/autos-transportation/us-auto-safety-regulator-opens-probe-into-nearly-115000-rivian-vehicles-2026-05-28/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 NHTSA가 리비안 R1T·R1S 차량 약 11만5000대의 후방 서스펜션 결함 의혹으로 공식 조사를 개시 — 급작스러운 쏠림 사고 보고 2건 기반 [본문 미수집]</li><li>리비안은 전기 픽업트럭·SUV 시장에서 주목받는 업체로, 이번 조사가 브랜드 신뢰도 및 리콜 가능성에 영향 우려</li><li>(상세 내용 미확보) [본문 미수집]</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">미 규제 당국의 전기차 안전 조사 개시 — 리비안 브랜드 사실 보도, 전기차 안전성 이슈 [본문 미수집]</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">30.</span>글로벌 신차 4대 중 1대 전기차 또는 하이브리드 — 퓨리서치센터 발표<span class="title-en">Worldwide, a quarter of new car sales are electric vehicles or hybrids</span></h3>
+      <div class="news-meta">
+        <span class="source">Pew Research Center</span>
+        <span>·</span>
+        <span>2026-05-29 01:05</span>
+<span>·</span><span>www.pewresearch.org</span>      </div>
+      <a class="news-link" href="https://www.pewresearch.org/short-reads/2026/05/28/worldwide-a-quarter-of-new-car-sales-are-electric-vehicles-or-hybrids/" target="_blank" rel="noopener">https://www.pewresearch.org/short-reads/2026/05/28/worldwide-a-quarter-of-new-car-sales-are-electric-vehicles-or-hybrids/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>퓨리서치센터 집계 기준, 2026년 현재 전 세계 신차 판매의 약 25%가 전기차 또는 하이브리드 — 수년 전 대비 빠른 증가세</li><li>미국 성인 32%는 다음 차로 전기차를 &#39;매우 또는 다소 진지하게 고려&#39;하겠다고 응답, 하이브리드는 44% — 미국 내 관심도 상승세</li><li>국가별 격차 뚜렷 — 노르웨이·중국 등 EV 선도국과 개발도상국 간 보급 속도 차이 크게 벌어지고 있음</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">공신력 있는 퓨리서치센터의 전 세계 EV 시장 보급률 통계 — 글로벌 EV 전환 속도를 데이터로 확인하는 산업 동향 보도</p>
+    </article>
+  </section>
+
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>4</strong>건 스크랩 실패</div>
+      <div><strong>0</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 639건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>수집 총계: 639건 (ko=441, en=198)</li><li>URL·제목 중복 제거 후: 627건</li><li>prefilter (언어별 상한 적용) 후 후보: 393건</li><li>자동차 분야 무관·오프토픽 제외: 다수 (선거, 금융, 부동산 등)</li><li>B2C 홍보성·소비자 구매 유도 제외: 다수 (신차 구매 가이드, 지역 딜러 행사 등)</li><li>편집 기획·칼럼·의견 기사 제외: 다수</li><li>단신 (본문 300자 미만, fetch_status=ok) 제외: 적용</li><li>동일 사건 중복 dedup: 적용 (웨이모 오하이 관련 다수 기사 중 1건 채택 등)</li><li>본문 미수집 (scrape_failed): 4건 — fnnews, reuters×3</li><li>본문 미수집 (paywall/ok 단신): 6건 — biz.chosun×2, chosun×2, nikkei, kihoilbo</li><li>최종 선별: 30건</li>    </ul>
+    <p>→ 후보 393건 중 30건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-29
+  </footer>
+
+</div>
+</body>
+</html>

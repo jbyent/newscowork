@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-15</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-15 · 10:56 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>로봇산업, 휴머노이드</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 94건 / 후보 13건 / 추천 5건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>[현장] 中 휴머노이드, 쿵푸에서 실생활로 &#39;진화&#39;... &#34;선 실행 후 보완&#34;, 시행착오 통해 상용화 &#39;가속&#39;</h3>
+      <div class="news-meta">
+        <span class="source">헬로디디</span>
+        <span>·</span>
+        <span>2026-05-14 18:25</span>
+<span>·</span><span>www.hellodd.com</span>      </div>
+      <a class="news-link" href="https://www.hellodd.com/news/articleView.html?idxno=111783" target="_blank" rel="noopener">https://www.hellodd.com/news/articleView.html?idxno=111783</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 항저우 &#39;제2회 국제 휴머노이드 로봇 전시회(HRTE CHINA 2026)&#39; 현장 — 3만㎡ 규모에 600여 개 기업 참가, 가사·물류·의료 등 실생활 적용 로봇 대거 공개</li><li>유니트리 등 중국 기업들이 &#39;선 실행 후 보완&#39; 전략으로 미완성 로봇을 일단 시장에 투입해 실사용 데이터를 빠르게 축적, 상용화 주기를 획기적으로 단축</li><li>한국이 우위라 여겼던 센서·감속기 등 핵심 소부장 분야에서도 중국이 세계 수준 경쟁력 확보 — 전문가 &#34;우리의 대응 전략을 재검토해야 할 시점&#34;</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국내 산·학·연 연수단이 직접 현장을 방문해 작성한 충실한 산업 현장 르포로, 중국 휴머노이드 산업 생태계 전반을 다수 기업 비교와 함께 심층 분석한 &#39;산업 동향·전망&#39; 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>피겨 AI 로봇, 8시간 무인 작업 성공…일자리 대체 현실화되나</h3>
+      <div class="news-meta">
+        <span class="source">디지털투데이</span>
+        <span>·</span>
+        <span>2026-05-15 10:28</span>
+<span>·</span><span>www.digitaltoday.co.kr</span>      </div>
+      <a class="news-link" href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=666083" target="_blank" rel="noopener">https://www.digitaltoday.co.kr/news/articleView.html?idxno=666083</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>미국 피규어AI(Figure AI)가 F.03 휴머노이드 로봇 3대를 투입해 8시간 동안 사람 개입 없이 택배 바코드 정렬·분류 작업을 자율 수행하는 시연을 유튜브 생중계로 공개 — 원본 영상 조회수 1000만 회 돌파</li><li>CEO 브렛 애드콕은 온보드 헬릭스-02(Helix-02) 소프트웨어로 상자 1개당 약 3초의 인간 수준 처리 속도에 도달했다고 밝히며, 24시간 연속 운영으로 확장하는 계획 제시</li><li>완전 자율성 여부에 대한 논란도 존재하나, 하드웨어·소프트웨어 양면에서 이전 시연 대비 기술 진전이 확인됐다는 평가가 지배적 — 휴머노이드 실제 생산라인 투입 가능성 검증 단계 진입</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 최대 관심 휴머노이드 기업의 사실 기반 상용화 시연 보도로, 구체적 성능 수치·자율성 논란·향후 계획이 충실히 담긴 &#39;신제품 발표(객관 정보 포함)&#39; 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>[특징주] 로봇주 급등…자동차·로봇 융합 기대에 두산로보틱스 29%↑</h3>
+      <div class="news-meta">
+        <span class="source">뉴스핌</span>
+        <span>·</span>
+        <span>2026-05-15 10:39</span>
+<span>·</span><span>www.newspim.com</span>      </div>
+      <a class="news-link" href="https://www.newspim.com/news/view/20260515000305" target="_blank" rel="noopener">https://www.newspim.com/news/view/20260515000305</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>5월 15일 국내 로봇 테마 전반 5.19% 급등 — 두산로보틱스 29.03%(13만7800원 신고가), 로보스타 18.56%, 레인보우로보틱스 17.50% 등 동반 강세</li><li>1차 촉매는 LG전자의 휴머노이드 액추에이터 양산·클로이 PoC 일정 기존 2027년 → 2026년 상반기 조기화 발표; 현대차그룹 보스턴다이내믹스 IPO 기대도 매수세 가세</li><li>다올투자증권 &#34;SDV 전환과 로봇 기술 결합이 새로운 성장 흐름 형성 — 로봇 섹터 전반의 밸류에이션 재평가 진행 중&#34;이라며 섹터 멀티플 격차 해소 전망</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">LG전자·두산로보틱스·보스턴다이내믹스 등 복수 기업의 사실 기반 실적·사업 변화를 증권사 분석과 함께 다룬 &#39;특정 브랜드 사실 보도&#39; + &#39;산업 동향&#39; 복합 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>&#34;사람 움직임 따라 만든다&#34;…위로보틱스, 시리즈B 1000억 투자 유치</h3>
+      <div class="news-meta">
+        <span class="source">머니투데이</span>
+        <span>·</span>
+        <span>2026-05-15 10:14</span>
+<span>·</span><span>www.mt.co.kr</span>      </div>
+      <a class="news-link" href="https://www.mt.co.kr/future/2026/05/15/2026051509575154252" target="_blank" rel="noopener">https://www.mt.co.kr/future/2026/05/15/2026051509575154252</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>국내 로보틱스 스타트업 위로보틱스(WIRobotics)가 950억 원 규모 시리즈B 투자 유치 완료 — JB인베스트먼트 리드, 하나벤처스·스마일게이트·SBVA 등 대형 VC 대거 참여</li><li>자금은 휴머노이드 &#39;ALLEX(알렉스)&#39; 개발에 투입; 엔비디아 &#39;피지컬 AI 펠로우십&#39; 선정·AWS 협업 진행 중이며, 올해 말 연구용 Mobile ALLEX 글로벌 공급 → 내년 말 양산 체계 구축 목표</li><li>웨어러블 로봇 WIM 3000대 판매·실사용 데이터 3년 축적을 통해 휴머노이드 제어 기술 확보 — 매출 2023년 5.6억→2024년 13억→2025년 27.9억원으로 급성장</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국내 대표 휴머노이드 스타트업의 대규모 투자·사업 계획·매출 실적이 구체적 수치와 함께 담긴 &#39;특정 브랜드 사실 보도&#39;로, 국내 휴머노이드 상용화 현황을 가늠하는 핵심 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>[인터뷰] 월가 중국통 조나단 크레인 &#34;글로벌 자본, 차이나 로봇에 투자&#34;</h3>
+      <div class="news-meta">
+        <span class="source">연합인포맥스</span>
+        <span>·</span>
+        <span>2026-05-15 10:06</span>
+<span>·</span><span>news.einfomax.co.kr</span>      </div>
+      <a class="news-link" href="https://news.einfomax.co.kr/news/articleView.html?idxno=4415019" target="_blank" rel="noopener">https://news.einfomax.co.kr/news/articleView.html?idxno=4415019</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>크레인셰어즈 CEO 조나단 크레인 &#34;2~3주 사이 중국 로봇 기술주로 글로벌 자금이 강하게 유입 — 모간스탠리는 2050년까지 지구상 휴머노이드 로봇 10억 대 전망&#34;</li><li>중국이 리더인 이유는 규모의 경제: 자동차 산업과 동일한 패턴으로 대량 생산을 통해 비용을 낮추면서 기술도 동시에 확보, 호텔·병원·학교로 실사용 확산 중</li><li>&#34;하나의 승자만 있는 게임이 아니다&#34; — 한·미·중 모두 공급망의 서로 다른 부분에서 리더가 될 수 있으며, 소프트웨어·반도체 영역은 점차 현지화가 진행될 것</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">월가 ETF 운용사 CEO가 글로벌 자금 흐름·경쟁 구도·시장 전망을 인터뷰 형식으로 구체적으로 밝힌 &#39;산업 동향·전망&#39; 기사로, 데이터와 인용이 충실</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://www.irobotnews.com/news/articleView.html?idxno=38085" target="_blank" rel="noopener">유비테크-日 히타치 &#34;엘리베이터 생산에 휴머노이드 적용&#34;</a> — 로봇신문
+<span class="note">(중국-일본 기업 간 휴머노이드 산업 적용 협약 사실 보도 — 본문 756자로 단신에 가까워 선별에서 제외)</span>      </li>
+      <li>
+        <a href="https://www.engjournal.co.kr/news/articleView.html?idxno=3000" target="_blank" rel="noopener">현장 적용성 높인 로봇 AI 플랫폼, 산업 현장을 바꾸다</a> — 공학저널
+<span class="note">(비정형 환경 적응형 로봇 AI 플랫폼 도입 현황 분석 (3530자) — 특정 기업 없이 일반론 위주라 키워드 직접성이 낮아 제외)</span>      </li>
+      <li>
+        <a href="https://www.etnews.com/20260514000185" target="_blank" rel="noopener">[기고] 휴머노이드 시대, 한국도 표준으로 승부해야</a> — 전자신문
+<span class="note">(표준인증안전학회 학회장 기고 — 국제표준화 전략 제언 (2227자), 사실 기반 보도보다 오피니언 성격이 강해 제외)</span>      </li>
+      <li>
+        <a href="https://www.ajunews.com/view/20260515103628248" target="_blank" rel="noopener">[특징주] 두산로보틱스, 피지컬 AI 기대감에 25% 급등…장중 신고가 경신</a> — 아주뉴스
+<span class="note">(두산로보틱스·레인보우로보틱스 등 로봇주 강세 — 뉴스핌 기사(IDX 37)와 동일 사건 중복으로 제외)</span>      </li>
+      <li>
+        <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=17766" target="_blank" rel="noopener">위로보틱스, 시리즈B 950억 투자 유치…휴머노이드 사업화 본격화</a> — 바이오타임즈
+<span class="note">(위로보틱스 투자 뉴스 — 머니투데이(IDX 85)와 동일 사건 중복으로 제외)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>0</strong>건 스크랩 실패</div>
+      <div><strong>0</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 94건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>수집 총계: 94건 (Google 39건 + Naver 55건)</li><li>본문 &lt; 300자 (단신): 12건 제외</li><li>동일 사건 중복: 11건 제외 (위로보틱스 투자 6건→1건, 두산로보틱스 급등 3건→1건, 피규어AI 택배 2건→1건, DGIST 3건→1건)</li><li>키워드 적합도 부족 (코스피 지수, 선거·부동산·지역 행사 등): 15건 제외</li><li>홍보성 보도자료: 3건 제외 (단순 채용 공고, 지역 행사 통보)</li><li>후보 진입: 13건 → 최종 추천 5건 선정</li>    </ul>
+    <p>→ 후보 13건 중 5건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-15
+  </footer>
+
+</div>
+</body>
+</html>

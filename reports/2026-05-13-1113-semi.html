@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴스 브리핑 — 2026-05-13</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1a1a1a;
+    --text-muted: #666666;
+    --border: #e5e5e0;
+    --accent: #2c5e8a;
+    --accent-soft: #eef3f8;
+    --tag-bg: #f0ede5;
+    --tag-text: #5c4a2a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  header.report-header {
+    padding: 36px 40px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--accent-soft);
+  }
+
+  header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  header .date {
+    margin: 0 0 20px 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .meta-grid dt {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .meta-grid dd {
+    margin: 0;
+    color: var(--text);
+  }
+
+  section {
+    padding: 28px 40px;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  section h2 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
+  .news-item {
+    padding: 20px 0;
+  }
+  .news-item + .news-item {
+    border-top: 1px solid var(--border);
+  }
+  .news-item:first-child {
+    padding-top: 0;
+  }
+  .news-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .news-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .news-item h3 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .news-meta .source {
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .news-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .news-link:hover {
+    text-decoration: underline;
+  }
+
+  .summary-label, .reason-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 12px 0 6px 0;
+  }
+
+  .summary {
+    margin: 0 0 8px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .summary li {
+    margin-bottom: 4px;
+  }
+
+  .reason {
+    margin: 4px 0 0 0;
+    padding: 10px 12px;
+    background: var(--tag-bg);
+    border-left: 3px solid var(--tag-text);
+    color: var(--tag-text);
+    font-size: 13.5px;
+    border-radius: 3px;
+  }
+
+  ul.additional {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+  }
+
+  ul.additional li {
+    margin-bottom: 8px;
+  }
+
+  ul.additional .note {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-style: italic;
+  }
+
+  .errors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .errors strong {
+    color: var(--text);
+  }
+
+  .filter-stats {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .filter-stats ul {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .filter-stats li {
+    margin-bottom: 3px;
+  }
+
+  footer {
+    padding: 16px 40px;
+    background: var(--bg);
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 8px; }
+    header.report-header { padding: 24px 20px 18px; }
+    section { padding: 20px; }
+    footer { padding: 12px 20px; }
+    header h1 { font-size: 22px; }
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .container { border: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="report-header">
+    <h1>뉴스 브리핑</h1>
+    <p class="date">2026-05-13 · 11:13 KST</p>
+    <dl class="meta-grid">
+      <dt>키워드</dt><dd>반도체, AI칩, semiconductor, 半导体, 半導体</dd>
+      <dt>조회 기간</dt><dd>최근 24시간</dd>
+      <dt>처리 건수</dt><dd>총 111건 / 후보 15건 / 추천 15건</dd>
+    </dl>
+  </header>
+
+  <section>
+    <h2>추천 뉴스</h2>
+    <article class="news-item">
+      <h3><span class="num">1.</span>반도체 멈추면 국가경제 흔들린다…삼성 파업, 긴급조정권 발동하나</h3>
+      <div class="news-meta">
+        <span class="source">머니투데이</span>
+        <span>·</span>
+        <span>2026-05-13 11:34</span>
+<span>·</span><span>www.mt.co.kr</span>      </div>
+      <a class="news-link" href="https://www.mt.co.kr/industry/2026/05/13/2026051311125443852" target="_blank" rel="noopener">https://www.mt.co.kr/industry/2026/05/13/2026051311125443852</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성전자 노조가 성과급 협상 결렬로 총파업 예고, 18일 파업 시 직접 손실 30조 원 이상 추산</li><li>반도체가 수출·증시를 떠받치는 국가 기간산업으로 &#39;국민경제 현저히 해할 우려&#39; 요건 충족 시 긴급조정권 발동 가능</li><li>정부, 긴급조정권 카드 검토; 노조는 영업이익 15% 성과급 상한 폐지 요구 고수</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">삼성 반도체 파업 리스크와 정부 개입 가능성을 다룬 사실 기반 보도; 국내 반도체 산업의 최대 현안</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">2.</span>퀄컴 12% 폭락…CPI 충격에 반도체 차익실현, 기술주 투매</h3>
+      <div class="news-meta">
+        <span class="source">v.daum.net</span>
+        <span>·</span>
+        <span>2026-05-13 05:51</span>
+<span>·</span><span>v.daum.net</span>      </div>
+      <a class="news-link" href="https://v.daum.net/v/20260513055100057" target="_blank" rel="noopener">https://v.daum.net/v/20260513055100057</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>퀄컴 주가 12% 급락, CPI 상승으로 인플레 우려 확산되며 반도체·기술주 차익실현 매도 폭발</li><li>필라델피아 반도체 지수 6.8% 급락, 인텔·마이크론·브로드컴 동반 하락</li><li>연내 금리 인하 기대 소멸, 금리 인상 가능성까지 제기되며 고평가 논란 재점화</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">글로벌 반도체 주가 급락의 촉매와 전개를 상세히 다룬 사실 보도; 시장 동향 파악의 핵심 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">3.</span>&#34;반도체 수출 호조&#34;…KDI, 올해 경제성장률 1.9→2.5% 상향</h3>
+      <div class="news-meta">
+        <span class="source">이데일리</span>
+        <span>·</span>
+        <span>2026-05-13 12:03</span>
+<span>·</span><span>www.edaily.co.kr</span>      </div>
+      <a class="news-link" href="http://www.edaily.co.kr/news/newspath.asp?newsid=04349286645448592" target="_blank" rel="noopener">http://www.edaily.co.kr/news/newspath.asp?newsid=04349286645448592</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>KDI, 2026년 성장률 전망치를 1.9%에서 2.5%로 0.6%p 대폭 상향; 반도체 기여도가 0.4%p 차지</li><li>경상수지 연 2,000억 달러 흑자 전망, 반도체 슈퍼사이클은 내년 상반기까지 지속 예상</li><li>중동 전쟁 등 하방 리스크에도 반도체 수출이 성장률을 &#39;상쇄 이상&#39;으로 끌어올렸다는 공식 분석</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">국책연구원이 반도체 수출 호조를 공식 수치로 확인한 정책·거시경제 보도; 산업 사이클 진단에 중요</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">4.</span>젠슨 황, 방중 경제사절단 막판 합류…머스크와 함께 베이징行 비행기 올랐다</h3>
+      <div class="news-meta">
+        <span class="source">중앙일보</span>
+        <span>·</span>
+        <span>2026-05-13 11:52</span>
+<span>·</span><span>www.joongang.co.kr</span>      </div>
+      <a class="news-link" href="https://www.joongang.co.kr/article/25427950" target="_blank" rel="noopener">https://www.joongang.co.kr/article/25427950</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>엔비디아 CEO 젠슨 황이 트럼프 대통령의 중국 방문 사절단에 막판 합류, 에어포스원 탑승</li><li>미·중 AI 반도체 수출 규제 완화·협상에서 황 CEO가 핵심 기술 조언자 역할 예상</li><li>H200 수출 허용 여부가 핵심 변수; 중국 정부는 자국 기업의 엔비디아 칩 구매를 미허용 상태</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">트럼프-시진핑 정상회담에서 AI 반도체 수출 규제 협상이 핵심 의제로 부상한 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">5.</span>삼성전자, 파운드리 선단 공정 풀가동… HBM4·엑시노스 생산 확대</h3>
+      <div class="news-meta">
+        <span class="source">에스저널</span>
+        <span>·</span>
+        <span>2026-05-13 11:34</span>
+<span>·</span><span>www.s-journal.co.kr</span>      </div>
+      <a class="news-link" href="https://www.s-journal.co.kr/news/articleView.html?idxno=41196" target="_blank" rel="noopener">https://www.s-journal.co.kr/news/articleView.html?idxno=41196</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>삼성전자 파운드리, HBM4 베이스다이와 엑시노스2600 생산 확대로 선단 공정 가동률 회복</li><li>2나노 공정 안정화 및 생산 역량 확대 가속; AI 반도체 수요 증가가 풀가동 배경</li><li>HBM4 베이스다이는 AI 서버용 고대역폭 메모리의 핵심 부품으로 수요 급증 중</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">삼성 파운드리 가동률 회복과 차세대 HBM4·2나노 공정 현황을 다룬 기업 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">6.</span>(단독)한국행 엔비디아 GPU 운송에 &#39;대한항공&#39;</h3>
+      <div class="news-meta">
+        <span class="source">뉴스토마토</span>
+        <span>·</span>
+        <span>2026-05-13 11:06</span>
+<span>·</span><span>www.newstomato.com</span>      </div>
+      <a class="news-link" href="http://www.newstomato.com/ReadNews.aspx?no=1300757&amp;inflow=N" target="_blank" rel="noopener">http://www.newstomato.com/ReadNews.aspx?no=1300757&amp;inflow=N</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>대한항공이 정부의 &#39;AI 3대 강국&#39; 전략에 따른 대규모 엔비디아 GPU 한국 운송을 전담</li><li>고부가 특수 화물인 AI 반도체 수주로 화물 운임 전년 대비 24.7% 급증</li><li>고유가·고환율 부담 속에서도 반도체 화물이 항공 물류 실적을 견인</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">단독 보도; AI 반도체 국내 대규모 도입 현황을 구체적으로 확인한 공급망 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">7.</span>어플라이드·TSMC, EPIC 센터서 AI 칩 스케일링 한계 넘는다</h3>
+      <div class="news-meta">
+        <span class="source">더에이아이</span>
+        <span>·</span>
+        <span>2026-05-12 16:37</span>
+<span>·</span><span>www.newstheai.com</span>      </div>
+      <a class="news-link" href="https://www.newstheai.com/news/articleView.html?idxno=20668" target="_blank" rel="noopener">https://www.newstheai.com/news/articleView.html?idxno=20668</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>어플라이드 머티어리얼즈·TSMC, AI 칩 기술 가속화를 위한 EPIC 센터 혁신 파트너십 공식 체결</li><li>미국 반도체 R&amp;D 거점 EPIC 센터에서 재료·공정 공동 체계 구축, 초기 연구→양산 기간 단축 목표</li><li>30년 협력 관계를 제도화; AI 칩 물리적 스케일링 한계 극복에 공동 대응</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">반도체 소재·장비 분야 글로벌 선도 기업 간 전략적 R&amp;D 파트너십 체결 사실 보도</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">8.</span>중국 반도체 기술 자립, 또 하나의 &#39;이정표&#39;</h3>
+      <div class="news-meta">
+        <span class="source">초이스경제</span>
+        <span>·</span>
+        <span>2026-05-13 11:14</span>
+<span>·</span><span>www.choicenews.co.kr</span>      </div>
+      <a class="news-link" href="http://www.choicenews.co.kr/news/articleView.html?idxno=165199" target="_blank" rel="noopener">http://www.choicenews.co.kr/news/articleView.html?idxno=165199</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 룽신(龍芯)테크, 자국산 데스크톱 CPU 출하량 100만 개 돌파로 반도체 자립 새 이정표</li><li>미국의 첨단 반도체·칩 설계 소프트웨어 수출 통제 속에서도 본격 상용화 단계 진입</li><li>GPU 중심 AI 붐 속에서 CPU 자립이 중국 AI 인프라 독립의 기반으로 주목</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">미·중 반도체 패권 경쟁 속 중국 기술 자립 진전을 구체적 수치로 보도한 산업 동향 기사</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">9.</span>Parabolic Semiconductor Rally Is Pricing In 2028 Already</h3>
+      <div class="news-meta">
+        <span class="source">Real Investment Advice</span>
+        <span>·</span>
+        <span>2026-05-13 00:44</span>
+<span>·</span><span>realinvestmentadvice.com</span>      </div>
+      <a class="news-link" href="https://realinvestmentadvice.com/resources/blog/parabolic-semiconductor-rally-is-pricing-in-2028-already/" target="_blank" rel="noopener">https://realinvestmentadvice.com/resources/blog/parabolic-semiconductor-rally-is-pricing-in-2028-already/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>The semiconductor index rally has gone parabolic, with current valuations pricing in 2028 earnings</li><li>Technical analysis shows the rally has crossed historical lines that typically precede corrections</li><li>AI euphoria is driving momentum well beyond fundamentals; investor caution warranted</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">In-depth technical and valuation analysis of the semiconductor rally cycle by an independent research firm; key market perspective ahead of the correction</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">10.</span>Tech stocks today: Semiconductor stocks sell off, Sam Altman to take stand in OpenAI v. Musk trial</h3>
+      <div class="news-meta">
+        <span class="source">Yahoo Finance</span>
+        <span>·</span>
+        <span>2026-05-13 08:05</span>
+<span>·</span><span>finance.yahoo.com</span>      </div>
+      <a class="news-link" href="https://finance.yahoo.com/sectors/technology/live/tech-stocks-today-semiconductor-stocks-sell-off-sam-altman-to-take-stand-in-openai-v-musk-trial-100000148.html" target="_blank" rel="noopener">https://finance.yahoo.com/sectors/technology/live/tech-stocks-today-semiconductor-stocks-sell-off-sam-altman-to-take-stand-in-openai-v-musk-trial-100000148.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>Semiconductor stocks sold off sharply following hot CPI data that reignited inflation fears</li><li>Philadelphia Semiconductor Index dropped as much as 6.8% intraday; Qualcomm, Intel, Micron led declines</li><li>Rate cut expectations evaporated as markets reassess AI chip valuations; sector-wide correction underway</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">Live market coverage of the semiconductor sector sell-off with breadth of data; key reference for the CPI-triggered global correction</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">11.</span>清晰的方向：半导体！</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 09:02</span>
+<span>·</span><span>cj.sina.cn</span>      </div>
+      <a class="news-link" href="https://cj.sina.cn/articles/view/5170894003/1343594b3019017fk2" target="_blank" rel="noopener">https://cj.sina.cn/articles/view/5170894003/1343594b3019017fk2</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>중국 반도체 장비 1위 北方华创 심층 분석: 식각기·PVD·CVD 등 핵심 공정 장비 전 분야 커버</li><li>ASML·TEL·AMAT 등 해외 의존 탈피 국산화 전략의 핵심 플레이어로 부상</li><li>식각기는 광식각기 다음 왕관의 보석 포지션, 국산화 완성도가 핵심 투자 포인트</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 반도체 장비 선도 기업 北方华创에 대한 심층 산업 분석 기사; 중국 반도체 자립 전략의 핵심 플레이어 파악</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">12.</span>开盘：三大指数集体低开 半导体、存储芯片板块跌幅居前</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 11:06</span>
+<span>·</span><span>finance.sina.cn</span>      </div>
+      <a class="news-link" href="https://finance.sina.cn/stock/dpps/2026-05-13/detail-inhxteis9473323.d.html" target="_blank" rel="noopener">https://finance.sina.cn/stock/dpps/2026-05-13/detail-inhxteis9473323.d.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>5월 13일 A주 3대 지수 일제히 하락 출발, 반도체·저장 칩 섹터 낙폭 선두</li><li>상하이지수 -0.53%, 선전지수 -0.70%, 창업판 -0.87%; 글로벌 CPI 충격이 중국 시장으로 전이</li><li>CPO·메모리·광섬유 약세, 금·전력 강세 대조; 반도체 ETF 과열에 대한 경계심 반영</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">A주 반도체 섹터 동향을 시장 데이터와 함께 전달하는 사실 보도; 글로벌 반도체 조정의 중국 파급 확인</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">13.</span>大幅溢价！两只ETF，明日停牌一小时</h3>
+      <div class="news-meta">
+        <span class="source">新浪财经</span>
+        <span>·</span>
+        <span>2026-05-13 10:45</span>
+<span>·</span><span>finance.sina.cn</span>      </div>
+      <a class="news-link" href="https://finance.sina.cn/2026-05-12/detail-inhxrwqm5173839.d.html" target="_blank" rel="noopener">https://finance.sina.cn/2026-05-12/detail-inhxrwqm5173839.d.html</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>A주 반도체 ETF 8개가 상승률 상위 10위 안에 포함, 올해 상승률 40% 이상</li><li>중한 반도체 ETF(513310)·글로벌 칩 LOF(501225) 프리미엄 급등으로 13일 30분 거래 정지 예정</li><li>반도체 섹터 과열 속 ETF 수급 불균형이 대규모 프리미엄 형성; 당국 주의보</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">중국 반도체 ETF 과열과 수급 왜곡을 보여주는 시장 지표 기사; 중국 반도체 투자 열기의 단면</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">14.</span>【市況】日経平均 大引け｜3日ぶり反発、AI・半導体関連の一角が牽引</h3>
+      <div class="news-meta">
+        <span class="source">株探</span>
+        <span>·</span>
+        <span>2026-05-12 16:38</span>
+<span>·</span><span>kabutan.jp</span>      </div>
+      <a class="news-link" href="https://kabutan.jp/news/marketnews/?b=n202605121392" target="_blank" rel="noopener">https://kabutan.jp/news/marketnews/?b=n202605121392</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>닛케이 평균주가 3거래일 만에 반등, AI·반도체 관련주 일부가 상승 견인; 종가 62,742엔(+324엔, +0.52%)</li><li>매매대금 활발; 미국 반도체주 회복세가 일본 시장 심리 개선에 기여</li><li>전날까지의 하락 흐름에서 AI·반도체 섹터가 최초 반전 신호를 보인 날</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">AI·반도체 섹터가 일본 지수 반등을 이끈 시황 보도; 글로벌 반도체 주가 흐름의 일본 시장 반영</p>
+    </article>
+    <article class="news-item">
+      <h3><span class="num">15.</span>決算：ローム、パワー半導体で減損1936億円 26年3月期の最終赤字1584億円</h3>
+      <div class="news-meta">
+        <span class="source">日本経済新聞</span>
+        <span>·</span>
+        <span>2026-05-12 15:45</span>
+<span>·</span><span>www.nikkei.com</span>      </div>
+      <a class="news-link" href="https://www.nikkei.com/article/DGXZQOUF120TN0S6A510C2000000/" target="_blank" rel="noopener">https://www.nikkei.com/article/DGXZQOUF120TN0S6A510C2000000/</a>
+
+      <span class="summary-label">요약</span>
+      <ul class="summary">
+<li>로움(ローム), 파워 반도체 사업에서 1,936억 엔 감손 처리; 26년 3월기 최종 적자 1,584억 엔</li><li>도시바·미쓰비시전기와 파워 반도체 사업 통합 협의 진행 중; 데놀소와도 아날로그 파트너십 구축</li><li>파워 반도체 업황 부진 속 3사 연합으로 &#39;강한 연합&#39; 구축을 목표</li>      </ul>
+
+      <span class="reason-label">추천 이유</span>
+      <p class="reason">일본 파워 반도체 업계 재편을 알리는 기업 실적·M&amp;A 사실 보도; 글로벌 파워 반도체 지형 변화의 핵심 뉴스</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>추가 후보</h2>
+    <ul class="additional">
+      <li>
+        <a href="https://zdnet.co.kr/view/?no=20260512165831" target="_blank" rel="noopener">LG, &#39;가전 너머 반도체로&#39;...AI 소부장 생태계 강화</a> — 지디넷코리아
+<span class="note">(LG이노텍 반도체 기판 사업 성과 및 AI 소부장 전략 심화, 본문 충실)</span>      </li>
+      <li>
+        <a href="https://www.sedaily.com/article/20043290?ref=naver" target="_blank" rel="noopener">지질연, 희토류 가공 K-플랜트 개발 착수…中 독점 공급망 재편할 것</a> — 서울경제
+<span class="note">(반도체·배터리 원재료 희토류의 국내 자립 추진; 공급망 재편 중요 이슈)</span>      </li>
+      <li>
+        <a href="https://media.monex.co.jp/articles/-/29338" target="_blank" rel="noopener">【日本株】半導体株の急騰と長期金利の高止まり</a> — マネクリ
+<span class="note">(일본 반도체주 급등과 장기금리 고착의 상충 관계 분석)</span>      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>처리 실패 항목</h2>
+    <div class="errors">
+      <div><strong>0</strong>건 디코딩 실패</div>
+      <div><strong>12</strong>건 스크랩 실패</div>
+      <div><strong>3</strong>건 차단됨</div>
+      <div><strong>0</strong>건 도메인 제외</div>
+    </div>
+  </section>
+
+  <section class="filter-stats">
+    <h2>참고 — Claude 단계 필터링 통계</h2>
+    <p>수집 111건 → Claude 단계에서 다음 사유로 후보 탈락:</p>
+    <ul>
+<li>본문 &lt; 300자 (단신): 18건</li><li>scrape 실패 / 본문 없음: 15건</li><li>중복 기사 (KDI 성장률 관련 다수 매체 동시 보도): 12건</li><li>홍보성 보도자료 (프레스릴리즈): 3건</li><li>최종 선별: 15건 (ko×8, en×2, zh×3, ja×2)</li>    </ul>
+    <p>→ 후보 15건 중 15건 추천 선정.</p>
+  </section>
+
+  <footer>
+    Generated by News Cowork · 2026-05-13
+  </footer>
+
+</div>
+</body>
+</html>

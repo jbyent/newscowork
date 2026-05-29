@@ -1,0 +1,245 @@
+{
+  "date": "2026-05-18",
+  "time": "15:02 KST",
+  "keywords": ["전기차", "자율주행", "자동차", "electric vehicle", "autonomous driving", "automotive", "电动车", "自动驾驶", "新能源汽车", "電気自動車", "自動運転", "EV"],
+  "hours": 24,
+  "total": 148,
+  "candidates": 38,
+  "articles": [
+    {
+      "title": "BYD는 아래서, 지커는 위에서…中 전기차, 韓 안방 공략 확산",
+      "source_name": "매일일보",
+      "domain": "www.m-i.kr",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=1373823",
+      "published_at": "2026-05-18 13:42",
+      "summary": [
+        "BYD는 가격 경쟁력으로 대중형 전기차 시장을 공략하고, 지커·샤오펑은 프리미엄·SDV 전략으로 한국 상위 시장을 동시 공략",
+        "중국 전기차 브랜드가 저가·프리미엄·소프트웨어 등 다각적 전략으로 한국 시장 공략을 전방위 확산",
+        "현대차·기아는 배터리 구독 서비스·자율주행 실증 확대로 중국 브랜드에 맞불 전략"
+      ],
+      "reason": "복수 중국 전기차 브랜드의 한국 시장 진출 전략을 브랜드별로 비교 분석한 산업 동향 기사; 우선 기준 '산업 동향·전망(사실 근거)' 해당"
+    },
+    {
+      "title": "엘앤에프, 대구서 LFP 양극재 양산 시동…'비중국 공급망' 선점 나선다",
+      "source_name": "매일신문",
+      "domain": "www.imaeil.com",
+      "url": "https://www.imaeil.com/page/view/2026051814513239296",
+      "published_at": "2026-05-18 14:52",
+      "summary": [
+        "엘앤에프플러스 공장 준공, 국내 최초 LFP 양극재 2026년 3분기 본격 양산 착수 예정",
+        "SNE리서치 집계 기준 글로벌 EV 배터리 양극재 중 LFP 비중이 62%로 확대됐으나, 시장은 중국 기업이 독점에 가까운 지배",
+        "비중국 LFP 공급망 공백을 공략해 완성차·배터리 셀 제조사 대상 수주 활동을 본격화할 계획"
+      ],
+      "reason": "SNE리서치 수치를 인용한 LFP 배터리 소재 공급망 재편 사실 보도; 우선 기준 '특정 브랜드 사실 보도(투자·사업 변경)' 및 '산업 동향(통계 근거)' 해당"
+    },
+    {
+      "title": "현대차·기아, 인도 최고 공과대학 7곳과 전기차 핵심기술 공동 개발",
+      "source_name": "서울경제",
+      "domain": "www.sedaily.com",
+      "url": "https://www.sedaily.com/article/20045366",
+      "published_at": "2026-05-18 14:34",
+      "summary": [
+        "인도 7개 최상위 공과대학(IIT 하이데라바드·칸푸르 포함)과 전기차 배터리·전동화 핵심기술 공동 연구체계를 인도 전역으로 확대",
+        "현대 혁신센터(Hyundai CoE) 참여 대학을 3개교에서 7개교로 늘려 39건 산학 과제 수행 중",
+        "현지 맞춤형 기술 개발과 우수 인재 확보를 통해 글로벌 전동화 경쟁력 강화를 목표로 제시"
+      ],
+      "reason": "현대차·기아의 인도 시장 전동화 R&D 전략 확대를 다룬 사실 보도; 우선 기준 '특정 브랜드 사실 보도(사업 변경·M&A 성격 제휴)' 해당"
+    },
+    {
+      "title": "日 자동차 7개사 실적 명암… 토요타 등 4개사 감익·스즈키 역대 최고 '2위 등극'",
+      "source_name": "글로벌이코노믹",
+      "domain": "www.g-enews.com",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/05/202605180915553838e7e8286d56_1",
+      "published_at": "2026-05-18 09:29",
+      "summary": [
+        "일본 7개 자동차사 FY2025 결산: 토요타·마즈다 등 4개사 미국 관세 여파로 감익, 혼다·닛산은 적자 전환",
+        "인도 시장 호조를 바탕으로 스즈키만 유일하게 영업이익 증가, 판매 계획 기준으로 혼다를 제치고 일본 내 2위 부상 예고",
+        "중동 정세 불안 등 불확실성 속에서 EV 전환 대응력 차이가 각 사의 업적 분화를 가르는 핵심 변수로 부상"
+      ],
+      "reason": "복수 기업의 결산 실적 데이터를 비교 분석한 사실 기반 산업 동향 기사; 우선 기준 '산업 동향·전망(통계, 복수 기업 실적 비교)' 해당"
+    },
+    {
+      "title": "인천공항, 고객 체크인 돕는 자율주행 로봇 '첫 상용화'",
+      "source_name": "뉴스웍스",
+      "domain": "www.newsworks.co.kr",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=841071",
+      "published_at": "2026-05-18 11:16",
+      "summary": [
+        "인천국제공항공사가 셀프체크인·안내·순찰·도슨트 자율주행 로봇 3종 31대를 세계 최초로 공항에서 상용 도입",
+        "기존에는 이용객이 키오스크를 직접 찾아가야 했으나, 새 로봇이 승객에게 이동해 수속을 지원하는 방식으로 전환",
+        "AI·LLM 기반 도슨트 로봇도 포함, 체크인 구역 전반에 자율주행 기반 서비스가 본격 확장"
+      ],
+      "reason": "자율주행 로봇의 공항 서비스 세계 최초 상용화 사실 보도; 우선 기준 '신제품·신서비스 발표(객관 정보 포함)' 해당"
+    },
+    {
+      "title": "Can electric trucks win over Australia's fossil fuel diehards? Or is diesel here for the long haul?",
+      "source_name": "The Guardian",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/environment/2026/may/18/can-electric-trucks-win-over-australias-fossil-fuel-die-hards-or-is-diesel-here-for-the-long-haul",
+      "published_at": "2026-05-18 00:05",
+      "summary": [
+        "Chinese Windrose electric prime mover outperformed diesel counterparts in Australian field trials, according to operators",
+        "Heavy freight operators face real-world barriers: limited range, sparse charging infrastructure, and high upfront costs despite better running economics",
+        "Australia's freight sector remains dominated by diesel, but improving EV truck economics are accelerating pressure on operators to switch"
+      ],
+      "reason": "실제 운용 데이터를 바탕으로 호주 전기 트럭 시장 전환 가능성을 분석한 사실 기반 심층 보도; 우선 기준 '산업 동향(실사용 데이터 근거)' 해당"
+    },
+    {
+      "title": "Absurdly Fast EV Chargers Are Coming To America, But Cars Aren't Ready",
+      "source_name": "InsideEVs",
+      "domain": "insideevs.com",
+      "url": "https://insideevs.com/news/796063/megawatt-ev-chargers-america-alpitronic-abb-kempower/",
+      "published_at": "2026-05-17 21:20",
+      "summary": [
+        "Alpitronic, ABB, and Kempower are deploying megawatt-class (1MW+) EV chargers in the US — far faster than current 400kW hardware",
+        "No production passenger EVs can yet accept megawatt-level charging — a vehicle-hardware readiness gap that limits near-term utility",
+        "Infrastructure is being deployed ahead of vehicle capability, positioning early operators for the next generation of ultra-fast-capable EVs"
+      ],
+      "reason": "복수 제조사 이름·기술 수치를 명시한 충전 인프라 동향 사실 보도; 우선 기준 '산업 동향(기술·데이터 근거)' 해당"
+    },
+    {
+      "title": "Robotaxis coming to London pose a threat to traditional cabbies who memorize 25,000 streets to earn licenses",
+      "source_name": "CBS News",
+      "domain": "www.cbsnews.com",
+      "url": "https://www.cbsnews.com/news/london-black-cab-robotaxi-ai-60-minutes/",
+      "published_at": "2026-05-18 08:17",
+      "summary": [
+        "Robotaxi companies are expanding plans to enter the London market, posing a direct competitive threat to Black Cab drivers",
+        "London Black Cab licensing requires memorizing 25,000 streets — a uniquely rigorous standard that autonomous vehicles could bypass",
+        "London regulators are weighing how to integrate self-driving taxi services while protecting the iconic licensed-taxi industry"
+      ],
+      "reason": "런던 로보택시 진출의 사회·경쟁 영향을 사실 기반으로 다룬 심층 보도; 우선 기준 '산업 동향·특정 브랜드(Waymo 등) 사실 보도' 해당"
+    },
+    {
+      "title": "中国电动车出口占比超40%，全球汽车市场格局正如何被重塑？",
+      "source_name": "新浪新闻",
+      "domain": "news.sina.cn",
+      "url": "https://news.sina.cn/bignews/insight/2026-05-17/detail-inhyezxm3568424.d.html",
+      "published_at": "2026-05-17 21:15",
+      "summary": [
+        "2025년 중국 자동차 수출 709.8만대 중 신에너지차(NEV) 비중이 36.8%(261.5만대)로, EV 전체 수출 점유율이 40%를 돌파",
+        "기술 혁신·시장 재구성·규칙 재작성 3가지 동력으로 글로벌 자동차 산업이 '중국 주도 재편' 국면에 진입했다는 분석",
+        "중국이 '추격자'에서 '규칙 제정자'로 부상하면서 전통 자동차 강국과의 경쟁 구도가 근본적으로 변화 중"
+      ],
+      "reason": "구체적 수출 통계 데이터(709.8만대, 36.8%)로 뒷받침된 중국 EV 수출 급증 산업 동향 분석; 우선 기준 '산업 동향·전망(시장조사 수치 근거)' 해당"
+    },
+    {
+      "title": "新能源车OTA“锁电”何解？",
+      "source_name": "新浪财经(中国经营报)",
+      "domain": "finance.sina.cn",
+      "url": "https://finance.sina.cn/2026-05-18/detail-inhyhckx3077860.d.html?vt=4&cid=76675&node_id=76675",
+      "published_at": "2026-05-18 05:34",
+      "summary": [
+        "전기차 OTA 업데이트를 통한 잠금(锁电) 논란 및 8개 차업체 당국 소환설이 소셜미디어에서 확산",
+        "중국자동차공업협회(中汽协)가 공식 부인: 소문에 공식 출처 없으며 사실과 크게 다름",
+        "중汽协는 차업체들이 배터리 관리 시스템(BMS) 업그레이드 시 사용자에게 투명하게 정보를 공개할 것을 촉구"
+      ],
+      "reason": "신에너지차 OTA 잠금 논란의 배경·업계 반응·협회 공식 입장을 사실 기반으로 보도; 우선 기준 '산업 동향(규제·정책 쟁점)' 해당"
+    },
+    {
+      "title": "“分化”格局显现 新能源车企蓄力向上",
+      "source_name": "湖南红网",
+      "domain": "economy.rednet.cn",
+      "url": "https://economy.rednet.cn/content/646049/52/15923334.html",
+      "published_at": "2026-05-18 10:35",
+      "summary": [
+        "집계 대상 13개 신에너지차 상장사 중 10개사(77%)가 2025년 매출 증가 기록; 레앱(零跑)·샤오펑은 100% 이상 성장",
+        "규모 확대와 수익 압박이 동시에 나타나는 이중 구조: 매출 성장과 이익 개선이 동시에 이뤄지는 사례는 소수",
+        "기술·채널·브랜드 투자를 통한 경쟁력 강화가 향후 생존의 핵심 과제로 지목"
+      ],
+      "reason": "13개 신에너지차 기업의 2025년 연간 재무 데이터를 집계한 사실 기반 산업 동향 분석; 우선 기준 '산업 동향(복수 기업 실적 비교)' 해당"
+    },
+    {
+      "title": "ホンダはHEVで四輪事業を再構築、中国勢に対抗する「トリプルハーフ」とは何か",
+      "source_name": "Yahoo!ニュース(MONOist)",
+      "domain": "news.yahoo.co.jp",
+      "url": "https://news.yahoo.co.jp/articles/c7219caab76e8e131518991b65a043e1dcbc9cd2",
+      "published_at": "2026-05-18 06:00",
+      "summary": [
+        "혼다가 '2026 비즈니스 업데이트'로 EV/FCV 100% 판매 목표를 공식 철회, HEV 중심으로 4륜 사업을 재편",
+        "트리플 하프 전략: 2030년대 판매 비중을 HEV·EV(BEV)·ICE(내연기관) 각 1/3로 배분할 계획",
+        "중국 현지 개발 역량 강화를 병행, 급성장하는 현지 신흥 제조사와의 경쟁에 대응"
+      ],
+      "reason": "혼다의 전동화 전략 공식 발표 내용을 구체적 수치와 함께 정리한 사실 보도; 우선 기준 '특정 브랜드 사실 보도(전략 변경)' 해당"
+    },
+    {
+      "title": "ニデックが中国合弁解消へ EV駆動装置、永守氏の「拡大路線」転換",
+      "source_name": "日本経済新聞",
+      "domain": "www.nikkei.com",
+      "url": "https://www.nikkei.com/article/DGXZQOUF148AT0U6A510C2000000/",
+      "published_at": "2026-05-18 11:00",
+      "summary": [
+        "니덱(Nidec)이 EV용 e액슬(구동 장치) 사업에서 중국 기업과의 합작을 해소할 것이라고 닛케이가 보도",
+        "창업자 나가모리 시게노부 전 회장의 '확대 노선'에서 전환, 기시다 미쓰요 현 사장 체제의 전략 구조 재편",
+        "중국 EV 시장 경쟁 심화에 따른 합작 수익성 악화가 배경으로 지목"
+      ],
+      "reason": "일본 대형 전장 부품사의 중국 합작 사업 해소에 관한 닛케이 단독 사실 보도; 우선 기준 '특정 브랜드 사실 보도(M&A·사업 변경)' 해당"
+    },
+    {
+      "title": "オートバックスが中国・奇瑞と組んでEV新ブランドを始動！ 日産リーフ開発者との共闘、2029年までに「4車種」投入どうなる",
+      "source_name": "au Webポータル",
+      "domain": "article.auone.jp",
+      "url": "https://article.auone.jp/detail/1/3/6/211_6_r_20260518_1779052862469691",
+      "published_at": "2026-05-18 06:21",
+      "summary": [
+        "오토벡스세븐과 일본 투자자들이 중국 치리(奇瑞)자동차와 합작해 일본 시장용 EV 신규 브랜드를 출범",
+        "닛산 리프 개발에 관여한 엔지니어가 참여, 2027년부터 일본에서 중국산 EV를 판매할 계획",
+        "2029년까지 4개 차종 투입 목표, 일본 유통·중국 제조를 결합한 새로운 수평 분업 모델 제시"
+      ],
+      "reason": "일본 자동차 유통 기업과 중국 완성차 메이커의 합작 신규 브랜드 출시 계획; 구체적 일정·차종수 포함한 사실 보도. 우선 기준 '신제품 발표(객관 정보 포함)' 해당"
+    },
+    {
+      "title": "「自動運転バス」全走行距離の８３％、降雪を障害物と誤認して停止も…今秋に２度目の実証運行",
+      "source_name": "読売新聞",
+      "domain": "www.yomiuri.co.jp",
+      "url": "https://www.yomiuri.co.jp/local/kansai/news/20260518-GYO1T00055/",
+      "published_at": "2026-05-18 10:58",
+      "summary": [
+        "자율주행 버스 실증 운행에서 전체 주행거리의 83%를 완료했으나, 강설(雪)을 장애물로 오인해 정지하는 사례 발생",
+        "기상 조건 대응 한계로 100% 완주 미달성, 올 가을 2차 실증 운행 예정으로 기술 보완 계속",
+        "강설·안개 등 악기상 조건 인식 능력이 자율주행 상용화의 핵심 과제로 재확인"
+      ],
+      "reason": "자율주행 버스 실증 운행 결과 데이터(83%)와 기술적 과제를 정리한 사실 보도; 우선 기준 '산업 동향(실사용 데이터 포함)' 해당"
+    }
+  ],
+  "additional": [
+    {
+      "title": "쏘카, 자율주행 기대 속 흑자 행진…주가는 출렁",
+      "url": "https://www.sedaily.com/article/20044975",
+      "source": "서울경제",
+      "note": "7개 분기 연속 영업흑자 기록, 자율주행 사업 성과가 향후 주가 관건이라는 사실 보도. 한국 자율주행 관련 기업 실적으로 의미 있으나 메인 선별 15건에 포함하지 않음"
+    },
+    {
+      "title": "AI-Governed EV Charging Could Extend Battery Life Nearly 23%",
+      "url": "https://www.thedrive.com/news/ai-governed-ev-charging-could-extend-battery-life-nearly-23",
+      "source": "The Drive",
+      "note": "AI 기반 충전 제어로 배터리 수명 23% 연장 가능하다는 연구 결과 보도. InsideEVs 충전 인프라 기사와 함께 읽으면 보완적"
+    },
+    {
+      "title": "中国の自動運転EVトラック「DeepWay」、プレIPOで累計3.1億ドル調達 異例の国際資本が集結",
+      "url": "https://news.yahoo.co.jp/articles/21564b07b06dfa443f911e2112ac416b402cc48d",
+      "source": "Yahoo!ニュース",
+      "note": "중국 자율주행 EV 트럭 메이커 DeepWay가 UAE 등 국제 자본 포함 3.1억 달러 조달. 자율주행 트럭 분야 투자 동향으로 추가 참고 가치"
+    },
+    {
+      "title": "매립가스로 수소 만든다…현대차그룹, 홍콩 수소 생태계 구축 추진",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=357191",
+      "source": "중소기업신문",
+      "note": "현대차그룹이 홍콩에서 매립지 가스 활용 수소 밸류체인(생산→충전→모빌리티) 구축 추진. 수소 전략 사실 보도이나 자동차 분야보다는 에너지 분야 비중이 높음"
+    }
+  ],
+  "errors": {
+    "decode_failed": 0,
+    "scrape_failed": 23,
+    "blocked": 1,
+    "excluded_by_domain": 0
+  },
+  "filter_stats": [
+    "단신(본문 300자 미만): 약 26건",
+    "B2C 홍보성·시민 대상 정책 안내(전기차 보조금 지원 등): 약 8건",
+    "동일 사건 중복(제목 유사도 기반 dedup): 약 20건",
+    "주제 부적합(자동차·EV·자율주행 관련도 낮음): 약 11건",
+    "언론사 기획성 칼럼·해설(구체적 데이터 부재): 약 5건",
+    "본문 스크랩 실패(scrape_failed·blocked): 24건"
+  ]
+}

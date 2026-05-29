@@ -1,0 +1,18 @@
+
+=== keyword: 전기차 (lang=ko) ===
+  google rss entries: 102
+  google collected: 95
+  naver api items: 100
+  naver collected: 95
+
+=== keyword: 자율주행 (lang=ko) ===
+  google rss entries: 107
+  google collected: 51
+  naver api items: 100
+  naver collected: 79
+
+=== keyword: 자동차 (lang=ko) ===
+  google rss entries: 110
+  google collected: 77
+  naver api items: 100
+  naver collected: 79
